@@ -417,9 +417,9 @@
    "bar": "luke32",
    "band": "Joe Barron",
    "start": "22:00",
-   "end": "02:00",
+   "end": "01:00",
    "stage": "Bank Floor Stage",
-   "source": "Artist-provided schedule (Joe Barron's November flyer, posted in a comment on our TikTok, Nov 3 2026)"
+   "source": "Artist-provided schedule (Joe Barron's November flyer, posted in a comment on our TikTok, Nov 3 2026); end time corrected to 01:00 per Luke's 32 Bridge own website https://lukes32bridge.com/live-music/, seen Nov 28 2026"
   },
   {
    "date": "2026-11-28",
@@ -19312,10 +19312,11 @@
   {
    "date": "2026-11-30",
    "bar": "kanebrown",
-   "band": "Selena Brills",
+   "band": "Noah Ferrell and The Northern Lights Band",
    "start": "20:00",
    "end": "00:00",
-   "source": "Bar own website: https://kanebrownsonbroadway.com/live-music/ (listing for 11/30, seen Nov 24 2026)"
+   "stage": null,
+   "source": "Kane Brown's On Broadway own calendar https://kanebrownsonbroadway.com/live-music/ (Strumn feed), seen Nov 28 2026"
   },
   {
    "date": "2026-11-27",
@@ -23172,6 +23173,60 @@
    "end": "02:30",
    "stage": null,
    "source": "Legends Corner own calendar widget data: Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://legendscorner.com/calendar/), seen Nov 27 2026"
+  },
+  {
+   "date": "2026-12-03",
+   "bar": "kanebrown",
+   "band": "Adia Clark Lay",
+   "start": "12:00",
+   "end": "16:00",
+   "stage": null,
+   "source": "Kane Brown's On Broadway own calendar https://kanebrownsonbroadway.com/live-music/ (Strumn feed), seen Nov 28 2026"
+  },
+  {
+   "date": "2026-12-03",
+   "bar": "kanebrown",
+   "band": "Cami Nyx",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Kane Brown's On Broadway own calendar https://kanebrownsonbroadway.com/live-music/ (Strumn feed), seen Nov 28 2026"
+  },
+  {
+   "date": "2026-12-01",
+   "bar": "boogiebar",
+   "band": "Sean Kirkland",
+   "start": "16:00",
+   "end": "20:00",
+   "stage": null,
+   "source": "Hank Williams Jr.'s Boogie Bar own website https://www.hanksnash.com/live-music (JamJuice feed), seen Nov 28 2026"
+  },
+  {
+   "date": "2026-11-30",
+   "bar": "bootleggers",
+   "band": "Robert Meza",
+   "start": "12:00",
+   "end": "16:00",
+   "stage": null,
+   "source": "Bootleggers Inn own website https://www.bootleggersnashville.com event-details page for Robert Meza (Nov 30 2026), seen Nov 28 2026"
+  },
+  {
+   "date": "2026-11-30",
+   "bar": "bootleggers",
+   "band": "Scott Dorman",
+   "start": "15:00",
+   "end": "19:00",
+   "stage": null,
+   "source": "Bootleggers Inn own website https://www.bootleggersnashville.com event-details page for Scott Dorman (Nov 30 2026), seen Nov 28 2026"
+  },
+  {
+   "date": "2026-11-30",
+   "bar": "bootleggers",
+   "band": "Elio and the Hank Sinatra Band",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Bootleggers Inn own website https://www.bootleggersnashville.com event-details page for Elio and the Hank Sinatra Band (Nov 30 2026), seen Nov 28 2026"
   }
  ],
  "closures": [
