@@ -23344,6 +23344,519 @@
    "end": "22:00",
    "stage": null,
    "source": "Artist's own schedule willclarkcountry.com/schedule (verified Nov 29, 2026)"
+  },
+  {
+   "date": "2026-12-01",
+   "bar": "bootbarn",
+   "band": "Easton Hamlin",
+   "start": "10:00",
+   "end": "14:15",
+   "stage": null,
+   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://thestageonbroadway.com/main-floor-calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-12-01",
+   "bar": "bootbarn",
+   "band": "Sarah Montgomery",
+   "start": "14:45",
+   "end": "18:15",
+   "stage": null,
+   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://thestageonbroadway.com/main-floor-calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-12-01",
+   "bar": "bootbarn",
+   "band": "Matthew Davidson",
+   "start": "18:45",
+   "end": "22:15",
+   "stage": null,
+   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://thestageonbroadway.com/main-floor-calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-12-01",
+   "bar": "legends",
+   "band": "Blake Dixon",
+   "start": "18:45",
+   "end": "22:15",
+   "stage": null,
+   "source": "Legends Corner own calendar widget data: Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://legendscorner.com/calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-12-01",
+   "bar": "bootbarn",
+   "band": "Cory Farley",
+   "start": "22:45",
+   "end": "02:30",
+   "stage": null,
+   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://thestageonbroadway.com/main-floor-calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-12-02",
+   "bar": "bootbarn",
+   "band": "Easton Hamlin",
+   "start": "10:00",
+   "end": "14:15",
+   "stage": null,
+   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://thestageonbroadway.com/main-floor-calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-12-02",
+   "bar": "bootbarn",
+   "band": "Mac Watts",
+   "start": "14:45",
+   "end": "18:15",
+   "stage": null,
+   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://thestageonbroadway.com/main-floor-calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-12-02",
+   "bar": "bootbarn",
+   "band": "Chris Weaver",
+   "start": "18:45",
+   "end": "22:15",
+   "stage": null,
+   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://thestageonbroadway.com/main-floor-calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-12-02",
+   "bar": "bootbarn",
+   "band": "Zach Westcott",
+   "start": "22:45",
+   "end": "02:30",
+   "stage": null,
+   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://thestageonbroadway.com/main-floor-calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-12-03",
+   "bar": "bootbarn",
+   "band": "Reckless Sidemen",
+   "start": "10:00",
+   "end": "14:15",
+   "stage": null,
+   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://thestageonbroadway.com/main-floor-calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-12-03",
+   "bar": "bootbarn",
+   "band": "Matthew Barringer",
+   "start": "14:45",
+   "end": "18:15",
+   "stage": null,
+   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://thestageonbroadway.com/main-floor-calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-12-03",
+   "bar": "bootbarn",
+   "band": "Mike Kindel",
+   "start": "16:30",
+   "end": "20:15",
+   "stage": "Rooftop",
+   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://thestageonbroadway.com/rooftop-calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-12-03",
+   "bar": "bootbarn",
+   "band": "Jered Ames",
+   "start": "18:45",
+   "end": "22:15",
+   "stage": null,
+   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://thestageonbroadway.com/main-floor-calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-12-03",
+   "bar": "bootbarn",
+   "band": "Tanglewood",
+   "start": "20:45",
+   "end": "00:30",
+   "stage": "Rooftop",
+   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://thestageonbroadway.com/rooftop-calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-12-03",
+   "bar": "bootbarn",
+   "band": "Mike Coll",
+   "start": "22:45",
+   "end": "02:30",
+   "stage": null,
+   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://thestageonbroadway.com/main-floor-calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "bootbarn",
+   "band": "Samantha Stroh",
+   "start": "10:00",
+   "end": "14:15",
+   "stage": null,
+   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://thestageonbroadway.com/main-floor-calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "bootbarn",
+   "band": "The John Tocco Band",
+   "start": "10:00",
+   "end": "14:15",
+   "stage": "Rooftop",
+   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://thestageonbroadway.com/rooftop-calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "legends",
+   "band": "The Taylors",
+   "start": "10:00",
+   "end": "14:15",
+   "stage": null,
+   "source": "Legends Corner own calendar widget data: Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://legendscorner.com/calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "bootbarn",
+   "band": "Chad Caprio",
+   "start": "14:45",
+   "end": "18:15",
+   "stage": null,
+   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://thestageonbroadway.com/main-floor-calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "bootbarn",
+   "band": "Mo Rose",
+   "start": "14:45",
+   "end": "18:15",
+   "stage": "Rooftop",
+   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://thestageonbroadway.com/rooftop-calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "legends",
+   "band": "Blaine Bunting",
+   "start": "14:45",
+   "end": "18:15",
+   "stage": null,
+   "source": "Legends Corner own calendar widget data: Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://legendscorner.com/calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "bootbarn",
+   "band": "Ben Law",
+   "start": "17:45",
+   "end": "21:15",
+   "stage": "2nd Floor",
+   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://thestageonbroadway.com/second-floor-calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "bootbarn",
+   "band": "Conner Sweet Band",
+   "start": "18:45",
+   "end": "22:15",
+   "stage": null,
+   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://thestageonbroadway.com/main-floor-calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "bootbarn",
+   "band": "Kristine Kabbes and the Skallywags",
+   "start": "18:45",
+   "end": "22:15",
+   "stage": "Rooftop",
+   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://thestageonbroadway.com/rooftop-calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "legends",
+   "band": "Jered Ames",
+   "start": "18:45",
+   "end": "22:15",
+   "stage": null,
+   "source": "Legends Corner own calendar widget data: Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://legendscorner.com/calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "bootbarn",
+   "band": "Sam Paul Hayes",
+   "start": "21:45",
+   "end": "01:30",
+   "stage": "2nd Floor",
+   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://thestageonbroadway.com/second-floor-calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "bootbarn",
+   "band": "Matthew Davidson",
+   "start": "22:45",
+   "end": "02:30",
+   "stage": null,
+   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://thestageonbroadway.com/main-floor-calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "bootbarn",
+   "band": "Aaron Patrick",
+   "start": "22:45",
+   "end": "02:30",
+   "stage": "Rooftop",
+   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://thestageonbroadway.com/rooftop-calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-12-05",
+   "bar": "bootbarn",
+   "band": "The John Tocco Band",
+   "start": "10:00",
+   "end": "14:15",
+   "stage": "Rooftop",
+   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://thestageonbroadway.com/rooftop-calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-12-05",
+   "bar": "legends",
+   "band": "Mark Hatt",
+   "start": "10:00",
+   "end": "14:15",
+   "stage": null,
+   "source": "Legends Corner own calendar widget data: Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://legendscorner.com/calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-12-05",
+   "bar": "bootbarn",
+   "band": "Kristine Kabbes and the Skallywags",
+   "start": "14:45",
+   "end": "18:15",
+   "stage": null,
+   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://thestageonbroadway.com/main-floor-calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-12-05",
+   "bar": "bootbarn",
+   "band": "Rachael Turner",
+   "start": "14:45",
+   "end": "18:15",
+   "stage": "Rooftop",
+   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://thestageonbroadway.com/rooftop-calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-12-05",
+   "bar": "legends",
+   "band": "Garrett Browning",
+   "start": "14:45",
+   "end": "18:15",
+   "stage": null,
+   "source": "Legends Corner own calendar widget data: Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://legendscorner.com/calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-12-05",
+   "bar": "bootbarn",
+   "band": "Annie Gavin",
+   "start": "17:45",
+   "end": "21:15",
+   "stage": "2nd Floor",
+   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://thestageonbroadway.com/second-floor-calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-12-05",
+   "bar": "bootbarn",
+   "band": "Conner Sweet Band",
+   "start": "18:45",
+   "end": "22:15",
+   "stage": null,
+   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://thestageonbroadway.com/main-floor-calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-12-05",
+   "bar": "bootbarn",
+   "band": "Jason McPhail",
+   "start": "18:45",
+   "end": "22:15",
+   "stage": "Rooftop",
+   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://thestageonbroadway.com/rooftop-calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-12-05",
+   "bar": "legends",
+   "band": "Matthew Davidson",
+   "start": "18:45",
+   "end": "22:15",
+   "stage": null,
+   "source": "Legends Corner own calendar widget data: Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://legendscorner.com/calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-12-05",
+   "bar": "bootbarn",
+   "band": "Aaron Patrick",
+   "start": "21:45",
+   "end": "01:30",
+   "stage": "2nd Floor",
+   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://thestageonbroadway.com/second-floor-calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-12-05",
+   "bar": "bootbarn",
+   "band": "Troy Woods",
+   "start": "22:41",
+   "end": "02:30",
+   "stage": null,
+   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://thestageonbroadway.com/main-floor-calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-12-05",
+   "bar": "bootbarn",
+   "band": "Mike Coll",
+   "start": "22:45",
+   "end": "02:30",
+   "stage": "Rooftop",
+   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://thestageonbroadway.com/rooftop-calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-12-05",
+   "bar": "legends",
+   "band": "Charlie McNeal",
+   "start": "22:45",
+   "end": "02:30",
+   "stage": null,
+   "source": "Legends Corner own calendar widget data: Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://legendscorner.com/calendar/), seen Nov 29 2026"
+  },
+  {
+   "date": "2026-11-29",
+   "bar": "luckybastard",
+   "band": "Michael Lynch",
+   "start": "10:00",
+   "end": "12:00",
+   "stage": null,
+   "source": "Lucky Bastard Saloon own Instagram story @luckybastardsaloon Main Stage story dated Nov 29, seen Nov 29 2026"
+  },
+  {
+   "date": "2026-11-29",
+   "bar": "luckybastard",
+   "band": "Tyson Hanes",
+   "start": "12:00",
+   "end": "16:00",
+   "stage": null,
+   "source": "Lucky Bastard Saloon own Instagram story @luckybastardsaloon Main Stage story dated Nov 29, seen Nov 29 2026"
+  },
+  {
+   "date": "2026-11-29",
+   "bar": "luckybastard",
+   "band": "Mathew Barringer",
+   "start": "16:00",
+   "end": "20:00",
+   "stage": null,
+   "source": "Lucky Bastard Saloon own Instagram story @luckybastardsaloon Main Stage story dated Nov 29, seen Nov 29 2026"
+  },
+  {
+   "date": "2026-11-29",
+   "bar": "luckybastard",
+   "band": "Ricky Rooker",
+   "start": "20:00",
+   "end": "00:00",
+   "stage": null,
+   "source": "Lucky Bastard Saloon own Instagram story @luckybastardsaloon Main Stage story dated Nov 29, seen Nov 29 2026"
+  },
+  {
+   "date": "2026-11-29",
+   "bar": "rippys",
+   "band": "Lucas / John / Lily",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Sunday column), seen Nov 29 2026; sheet header still shows an old 2020 week date"
+  },
+  {
+   "date": "2026-11-29",
+   "bar": "rippys",
+   "band": "Zach / Ahren / John",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Sunday column), seen Nov 29 2026; sheet header still shows an old 2020 week date"
+  },
+  {
+   "date": "2026-11-29",
+   "bar": "rippys",
+   "band": "Tim Andrews",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Sunday column), seen Nov 29 2026; sheet header still shows an old 2020 week date"
+  },
+  {
+   "date": "2026-11-29",
+   "bar": "rippys",
+   "band": "Lillie O'Hearn",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Sunday column), seen Nov 29 2026; sheet header still shows an old 2020 week date"
+  },
+  {
+   "date": "2026-11-29",
+   "bar": "rippys",
+   "band": "Jody / Will / James",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Sunday column), seen Nov 29 2026; sheet header still shows an old 2020 week date"
+  },
+  {
+   "date": "2026-11-29",
+   "bar": "rippys",
+   "band": "Dylan Stulley / Justin B",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Sunday column), seen Nov 29 2026; sheet header still shows an old 2020 week date"
+  },
+  {
+   "date": "2026-11-29",
+   "bar": "rippys",
+   "band": "Donavin",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Sunday column), seen Nov 29 2026; sheet header still shows an old 2020 week date"
+  },
+  {
+   "date": "2026-11-29",
+   "bar": "rippys",
+   "band": "Benny and the Jets",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Sunday column), seen Nov 29 2026; sheet header still shows an old 2020 week date"
+  },
+  {
+   "date": "2026-11-29",
+   "bar": "rippys",
+   "band": "Ken / Milo / Cameron",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": "3rd Floor",
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Sunday column), seen Nov 29 2026; sheet header still shows an old 2020 week date"
+  },
+  {
+   "date": "2026-11-29",
+   "bar": "rippys",
+   "band": "Eric / Anthony / Cameron",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "3rd Floor",
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Sunday column), seen Nov 29 2026; sheet header still shows an old 2020 week date"
+  },
+  {
+   "date": "2026-11-29",
+   "bar": "rippys",
+   "band": "Cameron",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "3rd Floor",
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Sunday column), seen Nov 29 2026; sheet header still shows an old 2020 week date"
+  },
+  {
+   "date": "2026-11-29",
+   "bar": "rippys",
+   "band": "Dexter",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "3rd Floor",
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Sunday column), seen Nov 29 2026; sheet header still shows an old 2020 week date"
   }
  ],
  "closures": [
