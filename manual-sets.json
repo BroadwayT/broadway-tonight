@@ -23236,6 +23236,33 @@
    "end": "22:00",
    "stage": null,
    "source": "Artist's own website https://www.sweetlizzyproject.com Tour Dates: Nov 28, 2026 Margaritaville - Nashville; 6 PM start per the artist's Bandsintown event https://www.bandsintown.com/e/109158158-sweet-lizzy-project-at-margaritaville-restaurant-nashville; seen Nov 28 2026"
+  },
+  {
+   "date": "2026-11-30",
+   "bar": "bootleggers",
+   "band": "John Hibbard and the Haybirds",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "https://www.bootleggersnashville.com/event-details/john-hibbard-and-the-haybirds-2026-11-30-22-00 (Bootleggers Inn own event-details page)"
+  },
+  {
+   "date": "2026-11-30",
+   "bar": "luckybastard",
+   "band": "Samantha Stroh",
+   "start": "16:30",
+   "end": "20:00",
+   "stage": null,
+   "source": "https://samanthastroh.com/shows (Artist's own shows page samanthastroh.com/shows)"
+  },
+  {
+   "date": "2026-11-30",
+   "bar": "flp",
+   "band": "Nathan Belt w/ Matheus Canteri",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "https://nathanbelt.com (Artist's own page nathanbelt.com; end not printed, so the 10:00-14:00 grid window end)"
   }
  ],
  "closures": [
