@@ -34,8 +34,7 @@ function seedFeaturedIfMissing(){
 }
 seedFeaturedIfMissing();
 const BAR_ENGAGE_NOTE='Bands that follow us, comment or send us a DM get spotlighted sooner.';
-const SPOT_ENGAGE_NOTE="Want to be featured? Follow us, like or comment on our posts, or send us a DM, and we'll feature you sooner.";
-const blankFeatured=()=>({_note:'',barOfTheWeek:{barId:'',blurb:'',history:'',offers:[],website:'',sourceUrl:'',image:'',imageCredit:'',handle:'',weekOf:'',bands:[],engageNote:BAR_ENGAGE_NOTE},bandSpotlight:{name:'',photo:'',photoCredit:'',story:'',nextBroadwaySets:[],instagram:'',tiktok:'',website:'',video:null,engageNote:SPOT_ENGAGE_NOTE},hotRightNow:{barId:'',band:'',line:''}});
+const blankFeatured=()=>({_note:'',barOfTheWeek:{barId:'',blurb:'',history:'',offers:[],website:'',sourceUrl:'',image:'',imageCredit:'',handle:'',weekOf:'',bands:[],engageNote:BAR_ENGAGE_NOTE},bandSpotlight:{name:'',photo:'',photoCredit:'',story:'',nextBroadwaySets:[],instagram:'',tiktok:'',website:'',video:null,engageNote:''},hotRightNow:{barId:'',band:'',line:''}});
 function readFeatured(){
   let raw={};try{raw=JSON.parse(fs.readFileSync(FEATURED_PATH,'utf8'));}catch(e){}
   const b=blankFeatured();
@@ -161,7 +160,7 @@ function publicPicks(){
   const spotName=clip(s.name,80);
   const photo=clip(s.photo,400);
   let video=null;try{video=cleanVideo(s.video);}catch(e){video=null;}
-  const spot=spotName?{name:spotName,slug:bandLinkFor(spotName),photo:siteImage(photo)?photo:'',photoCredit:clip(s.photoCredit,140),story:clip(s.story,700),instagram:clip(s.instagram,40).replace(/^@/,''),tiktok:clip(s.tiktok,40).replace(/^@/,''),website:httpsUrl(s.website)?s.website:'',video,engageNote:engageCopy(s.engageNote,SPOT_ENGAGE_NOTE),nextSets:nextSetsFor(spotName)}:null;
+  const spot=spotName?{name:spotName,slug:bandLinkFor(spotName),photo:siteImage(photo)?photo:'',photoCredit:clip(s.photoCredit,140),story:clip(s.story,700),instagram:clip(s.instagram,40).replace(/^@/,''),tiktok:clip(s.tiktok,40).replace(/^@/,''),website:httpsUrl(s.website)?s.website:'',video,engageNote:clip(s.engageNote,360),nextSets:nextSetsFor(spotName)}:null;
   return {barOfTheWeek:botw,hotRightNow:hot,bandSpotlight:spot};
 }
 function writeFeatured(body){
@@ -180,7 +179,7 @@ function writeFeatured(body){
   if(body.bandSpotlight){
     const s=body.bandSpotlight,photo=clip(s.photo,400);
     if(photo&&!siteImage(photo)){const e=new Error('photo must be an https URL or a site path');e.code=400;throw e;}
-    cur.bandSpotlight={name:clip(s.name,80),photo,photoCredit:clip(s.photoCredit,140),story:clip(s.story,700),nextBroadwaySets:Array.isArray(s.nextBroadwaySets)?s.nextBroadwaySets.slice(0,6):[],instagram:clip(s.instagram,40).replace(/^@/,''),tiktok:clip(s.tiktok,40).replace(/^@/,''),website:mustHttps(s.website,'website'),video:cleanVideo(s.video),engageNote:engageCopy(s.engageNote,SPOT_ENGAGE_NOTE)};
+    cur.bandSpotlight={name:clip(s.name,80),photo,photoCredit:clip(s.photoCredit,140),story:clip(s.story,700),nextBroadwaySets:Array.isArray(s.nextBroadwaySets)?s.nextBroadwaySets.slice(0,6):[],instagram:clip(s.instagram,40).replace(/^@/,''),tiktok:clip(s.tiktok,40).replace(/^@/,''),website:mustHttps(s.website,'website'),video:cleanVideo(s.video),engageNote:clip(s.engageNote,360)};
   }
   fs.mkdirSync(path.dirname(FEATURED_PATH),{recursive:true});
   fs.writeFileSync(FEATURED_PATH,JSON.stringify(cur,null,2)+'\n');

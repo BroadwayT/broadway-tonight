@@ -95,8 +95,6 @@ details.earlier[open] summary:before{content:"▾ "}
 .week-history{margin-top:8px;font-size:14px;line-height:1.45}
 .offers{margin-top:12px;display:grid;gap:8px}
 .offers .label{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--neon);font-weight:800}
-.engage-note{margin:0;font-size:14px;line-height:1.45;font-weight:500;color:#d7d0e2}
-.spot .engage-note{padding:10px 16px 12px}
 .playing-here{margin-top:14px}
 .playing-here .offers{margin-top:8px}
 .spot-set-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
@@ -691,8 +689,7 @@ function spotCard(s){
     s.website?`<a href="${esc(s.website)}" target="_blank" rel="noopener">Website</a>`:''
   ].filter(Boolean).join('');
   return `<div class="card spot" id="spotCard">
-    <div class="on-now-kicker" style="padding:14px 16px 0" id="band-spotlight">Band spotlight</div>
-    <p class="engage-note">${esc(s.engageNote||'')}</p>
+    <div class="on-now-kicker" style="padding:14px 16px 12px" id="band-spotlight">Band spotlight</div>
     ${media}
     ${s.photoCredit?`<p class="spot-credit">${esc(s.photoCredit)}</p>`:''}
     <div class="spot-body">
