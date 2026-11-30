@@ -24000,6 +24000,456 @@
    "stage": "Redemption Bar – 5th Floor",
    "source": "Chief's on Broadway own website House Artists page https://www.chiefsonbroadway.com/house-artists (Tuesdays; page notes lineup subject to change; checked Nov 30 2026)",
    "note": "Subject to change"
+  },
+  {
+   "date": "2026-12-06",
+   "bar": "bootbarn",
+   "band": "Mark Hatt",
+   "start": "10:00",
+   "end": "14:15",
+   "stage": null,
+   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://thestageonbroadway.com/main-floor-calendar/), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "bar": "legends",
+   "band": "Los Honky Tonkers",
+   "start": "10:00",
+   "end": "14:15",
+   "stage": null,
+   "source": "Legends Corner own calendar widget data: Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://legendscorner.com/calendar/), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "bar": "bootbarn",
+   "band": "Annie Gavin",
+   "start": "14:30",
+   "end": "18:15",
+   "stage": "Rooftop",
+   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://thestageonbroadway.com/main-floor-calendar/), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "bar": "bootbarn",
+   "band": "Conner Sweet Band",
+   "start": "14:45",
+   "end": "18:15",
+   "stage": null,
+   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://thestageonbroadway.com/main-floor-calendar/), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "bar": "legends",
+   "band": "Blaine Bunting",
+   "start": "14:45",
+   "end": "18:15",
+   "stage": null,
+   "source": "Legends Corner own calendar widget data: Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://legendscorner.com/calendar/), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "bar": "bootbarn",
+   "band": "Robert Abernathy",
+   "start": "18:45",
+   "end": "22:15",
+   "stage": null,
+   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://thestageonbroadway.com/main-floor-calendar/), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "bar": "bootbarn",
+   "band": "Partners In Crime",
+   "start": "18:45",
+   "end": "22:15",
+   "stage": "Rooftop",
+   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://thestageonbroadway.com/main-floor-calendar/), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "bar": "legends",
+   "band": "Jered Ames",
+   "start": "18:45",
+   "end": "22:15",
+   "stage": null,
+   "source": "Legends Corner own calendar widget data: Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://legendscorner.com/calendar/), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "bar": "bootbarn",
+   "band": "Aaron Patrick",
+   "start": "22:45",
+   "end": "02:30",
+   "stage": null,
+   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://thestageonbroadway.com/main-floor-calendar/), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "bar": "legends",
+   "band": "Nate Murphy",
+   "start": "22:45",
+   "end": "02:30",
+   "stage": null,
+   "source": "Legends Corner own calendar widget data: Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (the feed embedded on https://legendscorner.com/calendar/), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "olered",
+   "band": "MC3",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "olered",
+   "band": "Megan Wilder",
+   "start": "11:00",
+   "end": "14:30",
+   "stage": null,
+   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "olered",
+   "band": "Cash Crawford",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "olered",
+   "band": "Mitch Clark",
+   "start": "14:30",
+   "end": "17:30",
+   "stage": null,
+   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "olered",
+   "band": "Space Radio",
+   "start": "17:30",
+   "end": "20:30",
+   "stage": null,
+   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "olered",
+   "band": "Hudson Valley",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "olered",
+   "band": "Scotty Mac Band",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-05",
+   "bar": "olered",
+   "band": "Ben Law",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-05",
+   "bar": "olered",
+   "band": "Josh Gallagher",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-05",
+   "bar": "olered",
+   "band": "Paige Rose",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": null,
+   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-05",
+   "bar": "olered",
+   "band": "Alex Smith & The Mobile Homeboys",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-05",
+   "bar": "olered",
+   "band": "The Huffer Brothers",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-05",
+   "bar": "olered",
+   "band": "The Overall Protocol",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "bar": "olered",
+   "band": "Matt Ferranti",
+   "start": "11:00",
+   "end": "15:00",
+   "stage": null,
+   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "bar": "olered",
+   "band": "Renata The Band",
+   "start": "11:00",
+   "end": "15:00",
+   "stage": null,
+   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "bar": "olered",
+   "band": "Bellim",
+   "start": "15:00",
+   "end": "19:00",
+   "stage": null,
+   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "bar": "olered",
+   "band": "Mathew Barringer",
+   "start": "15:30",
+   "end": "19:30",
+   "stage": null,
+   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "bar": "olered",
+   "band": "Alex Brown",
+   "start": "19:00",
+   "end": "23:00",
+   "stage": null,
+   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "bar": "olered",
+   "band": "The Overall Protocol",
+   "start": "20:00",
+   "end": "00:00",
+   "stage": null,
+   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "wildhorse",
+   "band": "Mark Box",
+   "start": "11:00",
+   "end": "15:00",
+   "stage": null,
+   "source": "Luke Combs' Category 10 own calendar https://www.category10.com/nashville/calendar/ (cat_10_get_calendar feed), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "wildhorse",
+   "band": "The Messy Boyz",
+   "start": "11:00",
+   "end": "14:15",
+   "stage": null,
+   "source": "Luke Combs' Category 10 own calendar https://www.category10.com/nashville/calendar/ (cat_10_get_calendar feed), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "wildhorse",
+   "band": "Ben Chase",
+   "start": "14:45",
+   "end": "18:30",
+   "stage": null,
+   "source": "Luke Combs' Category 10 own calendar https://www.category10.com/nashville/calendar/ (cat_10_get_calendar feed), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "wildhorse",
+   "band": "Whiskey Cash and Roses",
+   "start": "19:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Luke Combs' Category 10 own calendar https://www.category10.com/nashville/calendar/ (cat_10_get_calendar feed), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "wildhorse",
+   "band": "Jason Cross",
+   "start": "22:30",
+   "end": "01:00",
+   "stage": null,
+   "source": "Luke Combs' Category 10 own calendar https://www.category10.com/nashville/calendar/ (cat_10_get_calendar feed), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-05",
+   "bar": "wildhorse",
+   "band": "Alex Graham",
+   "start": "11:00",
+   "end": "14:15",
+   "stage": null,
+   "source": "Luke Combs' Category 10 own calendar https://www.category10.com/nashville/calendar/ (cat_10_get_calendar feed), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-05",
+   "bar": "wildhorse",
+   "band": "Byrdie Wilson",
+   "start": "11:00",
+   "end": "15:00",
+   "stage": null,
+   "source": "Luke Combs' Category 10 own calendar https://www.category10.com/nashville/calendar/ (cat_10_get_calendar feed), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-05",
+   "bar": "wildhorse",
+   "band": "Amber Leigh",
+   "start": "14:45",
+   "end": "18:30",
+   "stage": null,
+   "source": "Luke Combs' Category 10 own calendar https://www.category10.com/nashville/calendar/ (cat_10_get_calendar feed), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-05",
+   "bar": "wildhorse",
+   "band": "Landon Wall",
+   "start": "19:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Luke Combs' Category 10 own calendar https://www.category10.com/nashville/calendar/ (cat_10_get_calendar feed), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-05",
+   "bar": "wildhorse",
+   "band": "The Huffer Brothers",
+   "start": "22:30",
+   "end": "01:00",
+   "stage": null,
+   "source": "Luke Combs' Category 10 own calendar https://www.category10.com/nashville/calendar/ (cat_10_get_calendar feed), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "bar": "wildhorse",
+   "band": "Ty Gregory",
+   "start": "11:00",
+   "end": "15:00",
+   "stage": null,
+   "source": "Luke Combs' Category 10 own calendar https://www.category10.com/nashville/calendar/ (cat_10_get_calendar feed), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "bar": "wildhorse",
+   "band": "Grace West",
+   "start": "11:00",
+   "end": "14:30",
+   "stage": null,
+   "source": "Luke Combs' Category 10 own calendar https://www.category10.com/nashville/calendar/ (cat_10_get_calendar feed), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "bar": "wildhorse",
+   "band": "Reckless Bound",
+   "start": "15:00",
+   "end": "18:15",
+   "stage": null,
+   "source": "Luke Combs' Category 10 own calendar https://www.category10.com/nashville/calendar/ (cat_10_get_calendar feed), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "bar": "wildhorse",
+   "band": "Andrea Guess",
+   "start": "15:30",
+   "end": "19:30",
+   "stage": null,
+   "source": "Luke Combs' Category 10 own calendar https://www.category10.com/nashville/calendar/ (cat_10_get_calendar feed), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "bar": "wildhorse",
+   "band": "Skyelor Anderson",
+   "start": "18:45",
+   "end": "22:00",
+   "stage": null,
+   "source": "Luke Combs' Category 10 own calendar https://www.category10.com/nashville/calendar/ (cat_10_get_calendar feed), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "bar": "wildhorse",
+   "band": "Lucas John",
+   "start": "20:00",
+   "end": "00:00",
+   "stage": null,
+   "source": "Luke Combs' Category 10 own calendar https://www.category10.com/nashville/calendar/ (cat_10_get_calendar feed), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-11-30",
+   "bar": "flp",
+   "band": "Cash Crawford",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Friends in Low Places Instagram story (@friendsbarnash, 'TODAY AT, MONDAY, NOVEMBER 30' slide), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-11-30",
+   "bar": "flp",
+   "band": "Tera Fister",
+   "start": "17:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Friends in Low Places Instagram story (@friendsbarnash, 'TODAY AT, MONDAY, NOVEMBER 30' slide), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-11-30",
+   "bar": "flp",
+   "band": "Liam Coleman",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Friends in Low Places Instagram story (@friendsbarnash, 'TODAY AT, MONDAY, NOVEMBER 30' slide), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-05",
+   "bar": "jbjs",
+   "band": "Samantha Stroh",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Artist's own schedule https://samanthastroh.com/shows (Sat Dec 5 10:00AM-2:00PM, 'Jon Bon Jovi’s, Nashville, TN'), seen Nov 30 2026"
+  },
+  {
+   "date": "2026-12-06",
+   "bar": "flp",
+   "band": "Samantha Stroh",
+   "start": "18:30",
+   "end": "22:00",
+   "stage": null,
+   "source": "Artist's own schedule https://samanthastroh.com/shows (Sun Dec 6 6:30PM-10:00PM, 'Friends in Low Places, Nashville, TN'), seen Nov 30 2026"
   }
  ],
  "closures": [
