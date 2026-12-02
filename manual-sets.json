@@ -28756,6 +28756,247 @@
    "start": "22:00",
    "stage": null,
    "source": "Whiskey Bent's own Line Up page https://www.whiskeybentnash.com/live-music?date=2026-12-01 (Tuesday Dec 1), seen 2026-12-01"
+  },
+  {
+   "date": "2026-12-03",
+   "bar": "bootleggers",
+   "band": "Mark Hatt",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Bootleggers Inn official event page https://www.bootleggersnashville.com/event-details/mark-hatt-2026-12-03-10-00"
+  },
+  {
+   "date": "2026-12-03",
+   "bar": "bootleggers",
+   "band": "Levi Orr Band",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Bootleggers Inn official event page https://www.bootleggersnashville.com/event-details/levi-orr-band-2026-12-03-22-00"
+  },
+  {
+   "date": "2026-12-03",
+   "bar": "flp",
+   "band": "Lucas John Caccetta",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "Honky Tonk",
+   "source": "Friends In Low Places official Live Music Schedule https://www.friendsbarnashville.com/events (site's own /api/schedule feed, Thu 12/3 2 pm - 6 pm, Honky Tonk)"
+  },
+  {
+   "date": "2026-12-03",
+   "bar": "flp",
+   "band": "Isaac Harris",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "Honky Tonk",
+   "source": "Friends In Low Places official Live Music Schedule https://www.friendsbarnashville.com/events (site's own /api/schedule feed, Thu 12/3 6 pm - 10 pm, Honky Tonk)"
+  },
+  {
+   "date": "2026-12-03",
+   "bar": "flp",
+   "band": "Frankie Rae",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "Honky Tonk",
+   "source": "Friends In Low Places official Live Music Schedule https://www.friendsbarnashville.com/events (site's own /api/schedule feed, Thu 12/3 10 pm - 2 am, Honky Tonk)"
+  },
+  {
+   "date": "2026-12-03",
+   "bar": "flp",
+   "band": "Anna Scott",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": "Oasis",
+   "source": "Friends In Low Places official Live Music Schedule https://www.friendsbarnashville.com/events (site's own /api/schedule feed, Thu 12/3 12 pm - 3 pm, Oasis)",
+   "note": "Oasis stage; not in the open TBA slots but unlisted on API"
+  },
+  {
+   "date": "2026-12-03",
+   "bar": "flp",
+   "band": "Myles Baker",
+   "start": "15:00",
+   "end": "19:00",
+   "stage": "Oasis",
+   "source": "Friends In Low Places official Live Music Schedule https://www.friendsbarnashville.com/events (site's own /api/schedule feed, Thu 12/3 3 pm - 7 pm, Oasis)",
+   "note": "Oasis stage; not in the open TBA slots but unlisted on API"
+  },
+  {
+   "date": "2026-12-03",
+   "bar": "redneckriviera",
+   "band": "Jake Holder",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": null,
+   "source": "Redneck Riviera official events page https://redneckrivieranashville.com/events/ (Thursday 12/03, 10am; https://redneckrivieranashville.com/event/jake-holder-2/)",
+   "note": "End not printed; 3h assumed (house convention)"
+  },
+  {
+   "date": "2026-12-03",
+   "bar": "redneckriviera",
+   "band": "Megan Golden",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": null,
+   "source": "Redneck Riviera official events page https://redneckrivieranashville.com/events/ (Thursday 12/03, 12pm; https://redneckrivieranashville.com/event/megan-golden-4/)",
+   "note": "End not printed; 3h assumed"
+  },
+  {
+   "date": "2026-12-03",
+   "bar": "redneckriviera",
+   "band": "Ashley Lynn",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "Redneck Riviera official events page https://redneckrivieranashville.com/events/ (Thursday 12/03, 6pm; https://redneckrivieranashville.com/event/ashley-lynn-2/)",
+   "note": "End not printed; 3h assumed"
+  },
+  {
+   "date": "2026-12-03",
+   "bar": "redneckriviera",
+   "band": "Shannon Willis",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "Redneck Riviera official events page https://redneckrivieranashville.com/events/ (Thursday 12/03, 10pm; https://redneckrivieranashville.com/event/shannon-willis-4/)",
+   "note": "End not printed; 3h assumed"
+  },
+  {
+   "date": "2026-12-03",
+   "bar": "whiskeybent",
+   "band": "Jon Sachar Band",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Whiskey Bent official site https://whiskeybentnash.com/live-music (schedule data the page loads, Thu Dec 3, 11:00 lineup)",
+   "note": "Printed as \"Jon Sachar Band - Trio\"; end not printed, 3h assumed"
+  },
+  {
+   "date": "2026-12-03",
+   "bar": "whiskeybent",
+   "band": "Tyler Stokes",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": null,
+   "source": "Whiskey Bent official site https://whiskeybentnash.com/live-music (schedule data the page loads, Thu Dec 3, 14:00 lineup)",
+   "note": "Printed as \"Tyler Stokes - Duo\"; end not printed, 3h assumed"
+  },
+  {
+   "date": "2026-12-03",
+   "bar": "whiskeybent",
+   "band": "Jessie Cain Band",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "Whiskey Bent official site https://whiskeybentnash.com/live-music (schedule data the page loads, Thu Dec 3, 22:00 lineup)",
+   "note": "End not printed; 3h assumed"
+  },
+  {
+   "date": "2026-12-02",
+   "bar": "flp",
+   "band": "Chris Monhollen",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": "Honky Tonk",
+   "source": "Friends In Low Places official Live Music Schedule https://www.friendsbarnashville.com/events (site's own /api/schedule feed, Wed 12/2 11 am - 2 pm, Honky Tonk)"
+  },
+  {
+   "date": "2026-12-02",
+   "bar": "flp",
+   "band": "Lydia Simonds",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "Honky Tonk",
+   "source": "Friends In Low Places official Live Music Schedule https://www.friendsbarnashville.com/events (site's own /api/schedule feed, Wed 12/2 2 pm - 6 pm, Honky Tonk)"
+  },
+  {
+   "date": "2026-12-02",
+   "bar": "flp",
+   "band": "Mac Watts",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "Honky Tonk",
+   "source": "Friends In Low Places official Live Music Schedule https://www.friendsbarnashville.com/events (site's own /api/schedule feed, Wed 12/2 6 pm - 10 pm, Honky Tonk)"
+  },
+  {
+   "date": "2026-12-02",
+   "bar": "flp",
+   "band": "Ben Law",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "Honky Tonk",
+   "source": "Friends In Low Places official Live Music Schedule https://www.friendsbarnashville.com/events (site's own /api/schedule feed, Wed 12/2 10 pm - 2 am, Honky Tonk)"
+  },
+  {
+   "date": "2026-12-02",
+   "bar": "redneckriviera",
+   "band": "Megan Golden",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Redneck Riviera official events page https://redneckrivieranashville.com/events/ (Wednesday 12/02, 11am; https://redneckrivieranashville.com/event/megan-golden/)",
+   "note": "End not printed; 3h assumed"
+  },
+  {
+   "date": "2026-12-02",
+   "bar": "redneckriviera",
+   "band": "I Love You Goodbye",
+   "start": "15:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Redneck Riviera official events page https://redneckrivieranashville.com/events/ (Wednesday 12/02, 3pm; https://redneckrivieranashville.com/event/i-love-you-goodbye/)",
+   "note": "End not printed; 3h assumed"
+  },
+  {
+   "date": "2026-12-02",
+   "bar": "redneckriviera",
+   "band": "Megan Ruger",
+   "start": "19:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Redneck Riviera official events page https://redneckrivieranashville.com/events/ (Wednesday 12/02, 7pm; https://redneckrivieranashville.com/event/megan-ruger/)",
+   "note": "End not printed; 3h assumed"
+  },
+  {
+   "date": "2026-12-02",
+   "bar": "whiskeybent",
+   "band": "Bill Roemer",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": null,
+   "source": "Whiskey Bent official site https://whiskeybentnash.com/live-music (schedule data the page loads, Wed Dec 2, 12:00 lineup)",
+   "note": "Printed as \"Bill Roemer - Solo Artist\"; end not printed, 3h assumed"
+  },
+  {
+   "date": "2026-12-02",
+   "bar": "whiskeybent",
+   "band": "Isaac Mathews",
+   "start": "15:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Whiskey Bent official site https://whiskeybentnash.com/live-music (schedule data the page loads, Wed Dec 2, 15:00 lineup)",
+   "note": "Printed as \"Isaac Mathews - Solo Artist\"; end not printed, 3h assumed"
+  },
+  {
+   "date": "2026-12-02",
+   "bar": "whiskeybent",
+   "band": "The Garrett Browning Band",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "Whiskey Bent official site https://whiskeybentnash.com/live-music (schedule data the page loads, Wed Dec 2, 18:00 lineup)",
+   "note": "Printed as \"The Garrett Browning band\"; end not printed, 3h assumed"
+  },
+  {
+   "date": "2026-12-02",
+   "bar": "whiskeybent",
+   "band": "Redneck Rodeo Band",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "Whiskey Bent official site https://whiskeybentnash.com/live-music (schedule data the page loads, Wed Dec 2, 22:00 lineup)",
+   "note": "End not printed; 3h assumed"
   }
  ],
  "closures": [
