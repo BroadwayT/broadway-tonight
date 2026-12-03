@@ -29302,6 +29302,195 @@
    "end": "17:00",
    "stage": null,
    "source": "Roderick August's Bandsintown event https://www.bandsintown.com/e/109225616-roderick-august-at-category-10 (Wed, Dec 2, 2026, 3:00 PM at Category 10), seen 2026-12-02"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "bootleggers",
+   "band": "Jesse Cain Band",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Bootleggers Inn official event page https://www.bootleggersnashville.com/event-details/jesse-cain-band-2026-12-04-18-00"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "bootleggers",
+   "band": "Layken Urie Band",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Bootleggers Inn official event page https://www.bootleggersnashville.com/event-details/layken-urie-band (Fri Dec 4, 10:00 PM-2:00 AM on https://www.bootleggersnashville.com/event-list)"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "flp",
+   "band": "The Other Guys",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": "Honky Tonk",
+   "source": "Friends In Low Places official Live Music Schedule https://www.friendsbarnashville.com/events (site's own /api/schedule feed, Fri 12/4 11 am - 2 pm, Honky Tonk)"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "flp",
+   "band": "Addison Simmons",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "Honky Tonk",
+   "source": "Friends In Low Places official Live Music Schedule https://www.friendsbarnashville.com/events (site's own /api/schedule feed, Fri 12/4 2 pm - 6 pm, Honky Tonk)"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "flp",
+   "band": "Cullen Greer",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "Honky Tonk",
+   "source": "Friends In Low Places official Live Music Schedule https://www.friendsbarnashville.com/events (site's own /api/schedule feed, Fri 12/4 6 pm - 10 pm, Honky Tonk)"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "flp",
+   "band": "Liam Coleman",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "Honky Tonk",
+   "source": "Friends In Low Places official Live Music Schedule https://www.friendsbarnashville.com/events (site's own /api/schedule feed, Fri 12/4 10 pm - 2 am, Honky Tonk)"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "flp",
+   "band": "James Carothers",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": "Oasis",
+   "source": "Friends In Low Places official Live Music Schedule https://www.friendsbarnashville.com/events (site's own /api/schedule feed, Fri 12/4 10 am - 2 pm, Oasis)"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "flp",
+   "band": "Garret Browning",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "Oasis",
+   "source": "Friends In Low Places official Live Music Schedule https://www.friendsbarnashville.com/events (site's own /api/schedule feed, Fri 12/4 2 pm - 6 pm, Oasis)"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "flp",
+   "band": "Rod Youree",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "Oasis",
+   "source": "Friends In Low Places official Live Music Schedule https://www.friendsbarnashville.com/events (site's own /api/schedule feed, Fri 12/4 10 pm - 2 am, Oasis)"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "redneckriviera",
+   "band": "Buck McCoy",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": null,
+   "source": "Redneck Riviera official events page https://redneckrivieranashville.com/events/ (Friday 12/04, 10am)"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "redneckriviera",
+   "band": "Megan Golden",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": null,
+   "source": "Redneck Riviera official events page https://redneckrivieranashville.com/events/ (Friday 12/04, 12pm)"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "redneckriviera",
+   "band": "Andy Gibbons",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": null,
+   "source": "Redneck Riviera official events page https://redneckrivieranashville.com/events/ (Friday 12/04, 2pm)"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "redneckriviera",
+   "band": "Rachel Hall",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": null,
+   "source": "Redneck Riviera official events page https://redneckrivieranashville.com/events/ (Friday 12/04, 2pm)"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "redneckriviera",
+   "band": "Loraine Moxham",
+   "start": "16:00",
+   "end": "19:00",
+   "stage": null,
+   "source": "Redneck Riviera official events page https://redneckrivieranashville.com/events/ (Friday 12/04, 4pm)"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "redneckriviera",
+   "band": "The Handsome Hangovers",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "Redneck Riviera official events page https://redneckrivieranashville.com/events/ (Friday 12/04, 6pm)"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "redneckriviera",
+   "band": "Shannon Willis",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "Redneck Riviera official events page https://redneckrivieranashville.com/events/ (Friday 12/04, 6pm)"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "redneckriviera",
+   "band": "Ashley Lynn",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "Redneck Riviera official events page https://redneckrivieranashville.com/events/ (Friday 12/04, 10pm)"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "redneckriviera",
+   "band": "Noah Ferrell",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "Redneck Riviera official events page https://redneckrivieranashville.com/events/ (Friday 12/04, 10pm)"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "whiskeybent",
+   "band": "Bill Roemer",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": null,
+   "source": "Whiskey Bent official site https://whiskeybentnash.com/live-music (schedule data the page loads, Fri Dec 4, 10:00 lineup)"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "whiskeybent",
+   "band": "Tyler Stokes",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": null,
+   "source": "Whiskey Bent official site https://whiskeybentnash.com/live-music (schedule data the page loads, Fri Dec 4, 14:00 lineup)"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "whiskeybent",
+   "band": "Jessie Cain Band",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "Whiskey Bent official site https://whiskeybentnash.com/live-music (schedule data the page loads, Fri Dec 4, 22:00 lineup)"
   }
  ],
  "closures": [
