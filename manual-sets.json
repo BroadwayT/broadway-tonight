@@ -31642,6 +31642,78 @@
    "end": "22:00",
    "stage": null,
    "source": "Madeline James's Bandsintown event https://www.bandsintown.com/e/109202333-madeline-james-at-rippy's-honky-tonk (Fri Dec 4 2026 6:00 PM, Rippy's Honky Tonk; end time not printed, 4h slot assumed)"
+  },
+  {
+   "date": "2026-12-04",
+   "bar": "tootsies",
+   "band": "Jackson Capps",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "Rooftop",
+   "source": "Artist DM (Jackson Capps @jacksoncapps, Instagram DM to Broadway Tonight Dec 4 2026: Fri/Sat Tootsie's rooftop 6-10 PM, Sun/Mon Kid Rock's main stage 2-6 PM); matches Honky Tonk School sheet slot"
+  },
+  {
+   "date": "2026-12-05",
+   "bar": "tootsies",
+   "band": "Jackson Capps",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "Rooftop",
+   "source": "Artist DM (Jackson Capps @jacksoncapps, Instagram DM to Broadway Tonight Dec 4 2026: Fri/Sat Tootsie's rooftop 6-10 PM, Sun/Mon Kid Rock's main stage 2-6 PM); matches Honky Tonk School sheet slot"
+  },
+  {
+   "date": "2026-12-11",
+   "bar": "tootsies",
+   "band": "Jackson Capps",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "Rooftop",
+   "source": "Artist DM (Jackson Capps @jacksoncapps, Instagram DM to Broadway Tonight Dec 4 2026: Fri/Sat Tootsie's rooftop 6-10 PM, Sun/Mon Kid Rock's main stage 2-6 PM); matches Honky Tonk School sheet slot"
+  },
+  {
+   "date": "2026-12-12",
+   "bar": "tootsies",
+   "band": "Jackson Capps",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "Rooftop",
+   "source": "Artist DM (Jackson Capps @jacksoncapps, Instagram DM to Broadway Tonight Dec 4 2026: Fri/Sat Tootsie's rooftop 6-10 PM, Sun/Mon Kid Rock's main stage 2-6 PM); matches Honky Tonk School sheet slot"
+  },
+  {
+   "date": "2026-12-06",
+   "bar": "kidrock",
+   "band": "Jackson Capps",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Artist DM (Jackson Capps @jacksoncapps, Instagram DM to Broadway Tonight Dec 4 2026: Fri/Sat Tootsie's rooftop 6-10 PM, Sun/Mon Kid Rock's main stage 2-6 PM); matches Honky Tonk School sheet slot"
+  },
+  {
+   "date": "2026-12-07",
+   "bar": "kidrock",
+   "band": "Jackson Capps",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Artist DM (Jackson Capps @jacksoncapps, Instagram DM to Broadway Tonight Dec 4 2026: Fri/Sat Tootsie's rooftop 6-10 PM, Sun/Mon Kid Rock's main stage 2-6 PM); matches Honky Tonk School sheet slot"
+  },
+  {
+   "date": "2026-12-13",
+   "bar": "kidrock",
+   "band": "Jackson Capps",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Artist DM (Jackson Capps @jacksoncapps, Instagram DM to Broadway Tonight Dec 4 2026: Fri/Sat Tootsie's rooftop 6-10 PM, Sun/Mon Kid Rock's main stage 2-6 PM); matches Honky Tonk School sheet slot"
+  },
+  {
+   "date": "2026-12-14",
+   "bar": "kidrock",
+   "band": "Jackson Capps",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Artist DM (Jackson Capps @jacksoncapps, Instagram DM to Broadway Tonight Dec 4 2026: Fri/Sat Tootsie's rooftop 6-10 PM, Sun/Mon Kid Rock's main stage 2-6 PM); matches Honky Tonk School sheet slot"
   }
  ],
  "closures": [
