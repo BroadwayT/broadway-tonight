@@ -32,6 +32,7 @@ const BARS=[
  ['tootsies',"Tootsie's Orchid Lounge",'422 Broadway','https://www.tootsies.net'],
  ['legends','Legends Corner','428 Broadway','https://legendscorner.com'],
  ['rippys',"Rippy's Smokin' Bar & Grill",'429 Broadway','https://www.rippyshonkytonk.com'],
+ ['teddys',"Teddy's Tavern",'104 Rep. John Lewis Way S','https://teddystaverntn.com'],
 ];
 const STREET_ORDER=Object.fromEntries(BARS.map((b,i)=>[b[0],i+1]));
 // Nashville Underground closed May 31, 2026. Drop it (and its sets) on startup so an

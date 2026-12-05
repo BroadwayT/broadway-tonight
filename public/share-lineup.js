@@ -52,7 +52,8 @@
     ajs: "AJ's",
     tootsies: "Tootsie's",
     legends: 'Legends Corner',
-    rippys: "Rippy's"
+    rippys: "Rippy's",
+    teddys: "Teddy's"
   };
 
   function shortBarName(set) {
