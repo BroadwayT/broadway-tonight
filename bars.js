@@ -1,6 +1,10 @@
 // Canonical Lower Broadway bar list (idempotent upsert on startup). Street order = river (1st Ave) -> 5th Ave.
 const BARS=[
+ ['hardrock','Hard Rock Cafe Nashville','100 Broadway','https://cafe.hardrock.com/nashville/'],
  ['acme',"Acme Feed & Seed",'101 Broadway','https://www.acmefeedandseed.com'],
+ ['whiskeyriver','Whiskey River Saloon','111 Broadway','https://www.whiskeyriversaloon.com/'],
+ ['dochollidays',"Doc Holliday's Saloon",'112 2nd Ave N','https://www.dochollidaysnashville.com/'],
+ ['stillery','The Stillery Downtown','113 2nd Ave N','https://www.thestillery.com/locations/downtown-nashville/'],
  ['wildhorse',"Luke Combs' Category 10",'120 2nd Ave N','https://www.category10.com'],
  ['chiefs',"Eric Church's Chief's",'200 Broadway','https://www.chiefsonbroadway.com'],
  ['bootleggers','Bootleggers Inn','207 Broadway','https://www.bootleggersnashville.com'],
