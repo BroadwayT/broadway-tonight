@@ -163,6 +163,13 @@ function applyManual(fromDate){let n=0;for(const d of new Set(MANUAL.map(m=>m.da
   const held=db.prepare('SELECT set_end,source FROM sets WHERE id=?').get(mid);
   if(held){if(held.source!=='owner'){const setEnd=chosenEnd(end,held.set_end);if(setEnd!==held.set_end)db.prepare('UPDATE sets SET set_end=? WHERE id=?').run(setEnd,mid);}continue;}
   n+=db.prepare("INSERT OR IGNORE INTO sets(id,bar_id,band_id,date,set_start,set_end,set_window_id,source,source_url) VALUES(?,?,?,?,?,?,?,'manual',NULL)").run(mid,m.bar,bid,m.date,m.start,chosenEnd(end,null),`${m.date}-slot${si}`).changes;}})();applyClosures(fromDate);collapseManualDupes(fromDate);dropRemovedManual(fromDate);dropCoveredTba(fromDate);stampManualNotes(fromDate);return n;}
+// Bars whose source is flagged skipDJ (Ole Red, Whiskey Row): scraped DJ rows already stored (tonight's refresh never deletes) go away. Grid-slot rows revert to TBA. Rated rows stay.
+function dropSkippedDJs(d){const bars=Object.keys(SRC.SOURCES).filter(b=>SRC.SOURCES[b].some(x=>x.skipDJ));if(!bars.length)return 0;let n=0;
+ for(const r of db.prepare(`SELECT s.id,s.bar_id,b.name FROM sets s JOIN bands b ON b.id=s.band_id WHERE s.date=? AND s.source=? AND s.bar_id IN (${bars.map(()=>'?').join(',')}) AND s.id NOT IN (SELECT DISTINCT set_id FROM ratings WHERE set_id IS NOT NULL)`).all(d,BAR_SOURCE,...bars)){
+  if(!SRC.DJ.test(r.name))continue;const gm=String(r.id).match(new RegExp('^'+d+'-'+r.bar_id+'-([0-3])$'));
+  if(gm){const sl=SLOTS[+gm[1]];n+=db.prepare("UPDATE sets SET band_id=?,set_start=?,set_end=?,stage=NULL,source='grid',source_url=NULL WHERE id=?").run(TBA_ID,sl[0],sl[1],r.id).changes;}
+  else n+=db.prepare('DELETE FROM sets WHERE id=?').run(r.id).changes;}
+ return n;}
 // Pull listings for one or more nights; owner-edited sets are never overwritten.
 let running=null,last=null;
 async function refresh(dates){if(running)return running;running=(async()=>{const res={at:new Date().toISOString(),dates,bars:{},errors:[]};
@@ -171,7 +178,8 @@ async function refresh(dates){if(running)return running;running=(async()=>{const
   // placeholder listings like "TBD-Stage" are not real acts
   db.prepare("DELETE FROM sets WHERE date=? AND id GLOB '*-x*' AND band_id IN (SELECT id FROM bands WHERE name LIKE 'TBD%' OR name LIKE 'TBA%') AND band_id<>? AND id NOT IN (SELECT DISTINCT set_id FROM ratings WHERE set_id IS NOT NULL)").run(d,TBA_ID);
   db.prepare("DELETE FROM sets WHERE date=? AND id GLOB '*-x*' AND id NOT IN (SELECT DISTINCT set_id FROM ratings WHERE set_id IS NOT NULL) AND EXISTS (SELECT 1 FROM sets t WHERE t.bar_id=sets.bar_id AND t.date=sets.date AND t.band_id=sets.band_id AND t.set_start=sets.set_start AND t.id<sets.id)").run(d);
-  db.prepare("UPDATE sets SET band_id=?,source='grid',source_url=NULL WHERE date=? AND band_id IN (SELECT id FROM bands WHERE name LIKE 'TBD%' OR name LIKE 'TBA%') AND band_id<>?").run(TBA_ID,d,TBA_ID);}
+  db.prepare("UPDATE sets SET band_id=?,source='grid',source_url=NULL WHERE date=? AND band_id IN (SELECT id FROM bands WHERE name LIKE 'TBD%' OR name LIKE 'TBA%') AND band_id<>?").run(TBA_ID,d,TBA_ID);
+  dropSkippedDJs(d);}
  const bars=db.prepare('SELECT id,name FROM bars').all();
  for(const b of bars){const per={},used0={};let src=null,diags=[];
   for(const d of dates){let r;try{r=await SRC.barEvents(b.id,d)}catch(e){res.errors.push(b.id+': '+e.message);continue;}
@@ -201,4 +209,4 @@ function start(){const tick=()=>{try{const n=S.ctNight();purgeRetiredListings(n)
  tick();setInterval(tick,5*60e3); // night flip at 3 AM CT: grid for the new night appears within 5 min (and a day ahead)
  const run=()=>{const n=S.ctNight();refresh([n,nextNight(n)]).catch(e=>console.error('[lineup] refresh',e));};
  setTimeout(run,15e3);setInterval(run,H);} // hourly while awake; also runs ~15s after every boot/wake
-module.exports={applyManual,applyClosures,collapseManualDupes,dropRemovedManual,dropCoveredTba,purgeRetiredListings,dedupeManual,preferManual,isBarOwnSource,isAggregatorSource,isClosed,ensureDay,refresh,start,clearSampleBands,nextNight,status:()=>last,BAR_SOURCE};
+module.exports={dropSkippedDJs,applyManual,applyClosures,collapseManualDupes,dropRemovedManual,dropCoveredTba,purgeRetiredListings,dedupeManual,preferManual,isBarOwnSource,isAggregatorSource,isClosed,ensureDay,refresh,start,clearSampleBands,nextNight,status:()=>last,BAR_SOURCE};
