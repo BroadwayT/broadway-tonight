@@ -1,0 +1,997 @@
+{
+  "_note": "TikTok handles for Lower Broadway artists, Oct 25 2026. 'verified' = public profile ties to the artist via own site, bio, or videos naming their Broadway bar. 'likely' = exact name + Nashville musician bio only; not added to the follow list. Keyed by lowercase lineup name like handles.json.",
+  "bands": {
+    "charlie mcneal": {
+      "name": "Charlie McNeal",
+      "tiktok": "@charliemcnealmusic",
+      "followers": 10300,
+      "videos": 105,
+      "verified_by": "Videos plug his singles 'Human Jukebox'/'Bar Friend' and Bar Friends club (all on charliemcneal.com) + #broadway Nashville"
+    },
+    "zach westcott": {
+      "name": "Zach Westcott",
+      "tiktok": "@zachwestcottmusic",
+      "followers": 3641,
+      "videos": 233,
+      "verified_by": "Linked from zachwestcott.com"
+    },
+    "sarah gayle meech": {
+      "name": "Sarah Gayle Meech",
+      "tiktok": "@sarahgaylemeech",
+      "followers": 309,
+      "videos": 16,
+      "verified_by": "Bio names her album 'Easin' On' (on sarahgaylemeech.com)"
+    },
+    "father jumanji": {
+      "name": "Father Jumanji",
+      "tiktok": "@fatherjumanji",
+      "followers": 73,
+      "videos": 9,
+      "verified_by": "Videos promote their Basement show w/ Holy Roller (matches Do615 + band site)"
+    },
+    "bobby mcclendon": {
+      "name": "Bobby McClendon",
+      "tiktok": "@bobbymcclendonmusic",
+      "followers": 13100,
+      "videos": 305,
+      "verified_by": "Linked from bobbymcclendon.com; 22 videos mention his own bars"
+    },
+    "jason mcphail": {
+      "name": "Jason McPhail",
+      "tiktok": "@jasonmcphailmusic",
+      "followers": 20200,
+      "videos": 520,
+      "verified_by": "Linked from jasonmcphailmusic.com; videos name Layla's on Broadway"
+    },
+    "riane cates": {
+      "name": "Riane Cates",
+      "tiktok": "@i.am.riane",
+      "followers": 24100,
+      "videos": 1472,
+      "verified_by": "Bio links linktr.ee/Lizziecatesmusic (her former name); handle = her IG @i.am.riane"
+    },
+    "brandon birkedahl & beer joint jumpers": {
+      "name": "Brandon Birkedahl & Beer Joint Jumpers",
+      "tiktok": "@brandon.birkedahl",
+      "followers": 69,
+      "videos": 12,
+      "verified_by": "Bio: Fri & Sat nights @Robert's Western World, Beer Joint Jumpin'"
+    },
+    "griffin sinclair": {
+      "name": "Griffin Sinclair",
+      "tiktok": "@griffinsinclairmusic",
+      "followers": 2357,
+      "videos": 58,
+      "verified_by": "Bio link linktr.ee/griffinsinclair (same as his YouTube); Broadway Nashville videos"
+    },
+    "los honky tonkers": {
+      "name": "Los Honky Tonkers",
+      "tiktok": "@los.honky.tonkers",
+      "followers": 2258,
+      "videos": 147,
+      "verified_by": "Bio links loshonkytonkers.com; 'Live from Legends Corner' videos"
+    },
+    "sofia nargentino": {
+      "name": "Sofia Nargentino",
+      "tiktok": "@sofianargentino",
+      "followers": 1189,
+      "videos": 148,
+      "verified_by": "Bio: plays Chief's on Broadway every Saturday"
+    },
+    "josh paige": {
+      "name": "Josh Paige",
+      "tiktok": "@joshpaigemusic",
+      "followers": 8465,
+      "videos": 429,
+      "verified_by": "Bio: 'singer on Broadway in Nashville'"
+    },
+    "garrett browning": {
+      "name": "Garrett Browning",
+      "tiktok": "@garrettbrowningmusic",
+      "followers": 418,
+      "videos": 15,
+      "verified_by": "Bio: plays Broadway in Nashville; videos name Legends Corner"
+    },
+    "3eachhouse": {
+      "name": "3eachhouse",
+      "tiktok": "@3eachhouse",
+      "followers": 178,
+      "videos": 35,
+      "verified_by": "Bio: 'DJ on Broadway, Nashville'; videos name Whiskey Row"
+    },
+    "ryan jacobs": {
+      "name": "Ryan Jacobs",
+      "tiktok": "@ryanjacobsmusic",
+      "followers": 408,
+      "videos": 206,
+      "verified_by": "Bio links ryanjacobsmusic.com"
+    },
+    "jered ames": {
+      "name": "Jered Ames",
+      "tiktok": "@jeredames",
+      "followers": 2096,
+      "videos": 34,
+      "verified_by": "Bio links jeredames.com; honky-tonk/Broadway videos"
+    },
+    "eva maxine": {
+      "name": "Eva Maxine",
+      "tiktok": "@iamevamaxine",
+      "followers": 1693,
+      "videos": 204,
+      "verified_by": "Bio link EvaMaxine.com, Nashville"
+    },
+    "dj dustin c": {
+      "name": "DJ Dustin C",
+      "tiktok": "@djdustinc",
+      "followers": 2548,
+      "videos": 268,
+      "verified_by": "Bio links djdustinc.com; video DJing Kane Brown's KB on Broadway opening"
+    },
+    "bøøm": {
+      "name": "BøøM",
+      "tiktok": "@iamboommusic",
+      "followers": 437,
+      "videos": 155,
+      "verified_by": "Display name BøøM, Nashville DJ, videos DJing on Broadway"
+    },
+    "annie b band": {
+      "name": "Annie B Band",
+      "tiktok": "@theanniebband",
+      "followers": 2049,
+      "videos": 223,
+      "verified_by": "24 videos name their bars (Margaritaville etc.)"
+    },
+    "ariel mcreynolds": {
+      "name": "Ariel McReynolds",
+      "tiktok": "@arielmcreynolds",
+      "followers": 3500,
+      "videos": 191,
+      "verified_by": "Nashville artist; video from her show at Bell Bottoms Up"
+    },
+    "ben law": {
+      "name": "Ben Law",
+      "tiktok": "@benlawmusic",
+      "followers": 86,
+      "videos": 20,
+      "verified_by": "Nashville native; videos name his own bar"
+    },
+    "christian stolz": {
+      "name": "Christian Stolz",
+      "tiktok": "@christianstolzmusic",
+      "followers": 31500,
+      "videos": 98,
+      "verified_by": "Nashville fiddler; video 'playing at Whiskey Row on Broadway'"
+    },
+    "dj bbooney": {
+      "name": "DJ BBooney",
+      "tiktok": "@dj.bbooney",
+      "followers": 148,
+      "videos": 39,
+      "verified_by": "Nashville; video DJing opening of Kane Brown's bar"
+    },
+    "dj big red": {
+      "name": "DJ Big Red",
+      "tiktok": "@iamdjbigred",
+      "followers": 2741,
+      "videos": 112,
+      "verified_by": "Nashville resident DJ; Broadway videos (not @dj.big.red)"
+    },
+    "dj mason edwards": {
+      "name": "DJ Mason Edwards",
+      "tiktok": "@djmasonedwards",
+      "followers": 202,
+      "videos": 39,
+      "verified_by": "Nashville DJ; 24 Broadway videos (Pushing Daisies)"
+    },
+    "dj nick at nite": {
+      "name": "DJ Nick at Nite",
+      "tiktok": "@djnickatnite",
+      "followers": 19400,
+      "videos": 26,
+      "verified_by": "Bio: Nashville DJ; Broadway party videos"
+    },
+    "dalles jacobus": {
+      "name": "Dalles Jacobus",
+      "tiktok": "@dallesjacobusmusic",
+      "followers": 12900,
+      "videos": 121,
+      "verified_by": "Videos tagged #broadwaynashville singing"
+    },
+    "dan burnell band": {
+      "name": "Dan Burnell Band",
+      "tiktok": "@danburnellbandofficial",
+      "followers": 3542,
+      "videos": 103,
+      "verified_by": "46 honky-tonk/Broadway videos, names his bar"
+    },
+    "devon beck": {
+      "name": "Devon Beck",
+      "tiktok": "@devonbeckofficial",
+      "followers": 4766,
+      "videos": 115,
+      "verified_by": "Video: Bell Bottoms Up opening night, #broadwaynashville"
+    },
+    "hudson valley": {
+      "name": "Hudson Valley",
+      "tiktok": "@officialhudsonvalley",
+      "followers": 1419,
+      "videos": 168,
+      "verified_by": "Nashville band; 'see us at Ole Red every Friday'"
+    },
+    "hype creek": {
+      "name": "Hype Creek",
+      "tiktok": "@hypecreekband",
+      "followers": 400,
+      "videos": 66,
+      "verified_by": "Bio: party band based in Nashville; Tin Roof videos"
+    },
+    "isaac cole": {
+      "name": "Isaac Cole",
+      "tiktok": "@isaaccolemusic",
+      "followers": 11700,
+      "videos": 164,
+      "verified_by": "Fiddle cowboy; videos at Honky Tonk School Nashville, honky tonk"
+    },
+    "isaac harris": {
+      "name": "Isaac Harris",
+      "tiktok": "@isaacharrismusic",
+      "followers": 3077,
+      "videos": 72,
+      "verified_by": "Videos tagged #nashville #broadway"
+    },
+    "ivey andrews": {
+      "name": "Ivey Andrews",
+      "tiktok": "@iveyandrews",
+      "followers": 1761,
+      "videos": 97,
+      "verified_by": "Video: 'Playing Tin Roof Broadway tonight'"
+    },
+    "jabe burgess": {
+      "name": "Jabe Burgess",
+      "tiktok": "@jabe_burgess",
+      "followers": 1214,
+      "videos": 181,
+      "verified_by": "Bio: Arkansas-Nashville; 12 Broadway videos"
+    },
+    "jara ward": {
+      "name": "Jara Ward",
+      "tiktok": "@jaraward",
+      "followers": 1493,
+      "videos": 661,
+      "verified_by": "Video lists her Casa Rosa Rooftop + Jason Aldean's sets"
+    },
+    "jessie wilson": {
+      "name": "Jessie Wilson",
+      "tiktok": "@jessiewilsonmusic",
+      "followers": 8420,
+      "videos": 315,
+      "verified_by": "Nashville; videos from Bell Bottoms Up"
+    },
+    "joe barron": {
+      "name": "Joe Barron",
+      "tiktok": "@joebarronmusic",
+      "followers": 5930,
+      "videos": 151,
+      "verified_by": "Nashville-based; videos name his bar"
+    },
+    "justin bryan": {
+      "name": "Justin Bryan",
+      "tiktok": "@justinbryanmusic",
+      "followers": 1455,
+      "videos": 13,
+      "verified_by": "Video tagged #lukes32bridge"
+    },
+    "kyle elliott": {
+      "name": "Kyle Elliott",
+      "tiktok": "@thekyleelliott",
+      "followers": 3039,
+      "videos": 66,
+      "verified_by": "Videos on Broadway incl. Luke Bryan's bar requests"
+    },
+    "lauren rose thayer": {
+      "name": "Lauren Rose Thayer",
+      "tiktok": "@laurenrosethayer",
+      "followers": 9278,
+      "videos": 275,
+      "verified_by": "Music City based; videos at Redneck Riviera Nashville"
+    },
+    "levi orr": {
+      "name": "Levi Orr",
+      "tiktok": "@leviorrofficial",
+      "followers": 7517,
+      "videos": 128,
+      "verified_by": "Nashville; videos at Redneck Riviera Nashville"
+    },
+    "lexie laplante": {
+      "name": "Lexie Laplante",
+      "tiktok": "@lexielaplante",
+      "followers": 19100,
+      "videos": 697,
+      "verified_by": "Nashville; 50 Broadway videos incl. Bell Bottoms Up"
+    },
+    "lexie rut": {
+      "name": "Lexie Rut",
+      "tiktok": "@lexierutmusic",
+      "followers": 307,
+      "videos": 52,
+      "verified_by": "Singer; #broadway #nashville videos"
+    },
+    "makenzie schriner": {
+      "name": "Makenzie Schriner",
+      "tiktok": "@makenzieschriner",
+      "followers": 49400,
+      "videos": 521,
+      "verified_by": "Video 'LIVE from Ole Red in Nashville'"
+    },
+    "matt marinchick": {
+      "name": "Matt Marinchick",
+      "tiktok": "@mattmarinchick",
+      "followers": 280,
+      "videos": 129,
+      "verified_by": "Nashville; videos at Margaritaville"
+    },
+    "monique smaz": {
+      "name": "Monique Smaz",
+      "tiktok": "@moniquesmaz",
+      "followers": 1296,
+      "videos": 207,
+      "verified_by": "Nashville; videos at Redneck Riviera Nashville"
+    },
+    "nick walker": {
+      "name": "Nick Walker",
+      "tiktok": "@nickwalkerofficial",
+      "followers": 4905,
+      "videos": 860,
+      "verified_by": "Nashville Broadway videos (bio points to new acct @nickwalksintoabar, which didn't load)"
+    },
+    "noah garner": {
+      "name": "Noah Garner",
+      "tiktok": "@noahgarnermusic",
+      "followers": 56100,
+      "videos": 816,
+      "verified_by": "Nashville; video thanks his Whiskey Row Nashville family"
+    },
+    "noah silver": {
+      "name": "Noah Silver",
+      "tiktok": "@noahsilvermusic",
+      "followers": 4950,
+      "videos": 268,
+      "verified_by": "Nashville-based; #broadwaynashville videos"
+    },
+    "paul juneau": {
+      "name": "Paul Juneau",
+      "tiktok": "@pauljuneaumusic",
+      "followers": 790,
+      "videos": 199,
+      "verified_by": "105 Broadway videos, 21 naming his bar"
+    },
+    "rachael blount": {
+      "name": "Rachael Blount",
+      "tiktok": "@rachaelblountmusic",
+      "followers": 43100,
+      "videos": 384,
+      "verified_by": "Video: 'every Monday @TheStage' #broadway"
+    },
+    "rachael turner": {
+      "name": "Rachael Turner",
+      "tiktok": "@rachaelturnermusic",
+      "followers": 2126,
+      "videos": 240,
+      "verified_by": "Videos about Broadway gigs and Legends Corner"
+    },
+    "reagan woodside": {
+      "name": "Reagan Woodside",
+      "tiktok": "@reaganwoodsidemusic",
+      "followers": 1484,
+      "videos": 123,
+      "verified_by": "Video: 'See yall Friday @ Posty's'"
+    },
+    "rob riser": {
+      "name": "Rob Riser",
+      "tiktok": "@robrisermusic",
+      "followers": 302,
+      "videos": 33,
+      "verified_by": "Nashville; 19 Broadway videos"
+    },
+    "ryan ernest": {
+      "name": "Ryan Ernest",
+      "tiktok": "@ryanernestmusic",
+      "followers": 1511,
+      "videos": 129,
+      "verified_by": "Nashville; videos name his bar (Jason Aldean's)"
+    },
+    "sarah jade": {
+      "name": "Sarah Jade",
+      "tiktok": "@sarahjademusic",
+      "followers": 3431,
+      "videos": 279,
+      "verified_by": "Bio: 'Pro Broadway Girl'; Tin Roof Broadway videos"
+    },
+    "scotty mac band": {
+      "name": "Scotty Mac Band",
+      "tiktok": "@scottymacband",
+      "followers": 4530,
+      "videos": 134,
+      "verified_by": "Nashville; 34 videos from Ole Red"
+    },
+    "shannon willis": {
+      "name": "Shannon Willis",
+      "tiktok": "@shannonwillismusic",
+      "followers": 400,
+      "videos": 40,
+      "verified_by": "Nashville singer; 'downtown Broadway tonight' videos"
+    },
+    "tj watson": {
+      "name": "TJ Watson",
+      "tiktok": "@tjwatsonmusic",
+      "followers": 2710,
+      "videos": 318,
+      "verified_by": "Nashville; 'Played 12hrs on Broadway'"
+    },
+    "tanglewood": {
+      "name": "Tanglewood",
+      "tiktok": "@tanglewoodofficial",
+      "followers": 393,
+      "videos": 17,
+      "verified_by": "Nashville country rock band; video names their bar"
+    },
+    "the beasley brothers": {
+      "name": "The Beasley Brothers",
+      "tiktok": "@thebeasleybrothers",
+      "followers": 8239,
+      "videos": 532,
+      "verified_by": "Nashville duo; videos at Luke's 32 Bridge"
+    },
+    "the overall protocol": {
+      "name": "The Overall Protocol",
+      "tiktok": "@theoverallprotocol",
+      "followers": 165,
+      "videos": 13,
+      "verified_by": "Bio: Nashville all-request country band; Broadway videos"
+    },
+    "the tyson hanes band": {
+      "name": "The Tyson Hanes Band",
+      "tiktok": "@tysonhanes",
+      "followers": 580,
+      "videos": 47,
+      "verified_by": "Bio IG TysonHanesMusic; #nashville #broadway videos"
+    },
+    "troy woods": {
+      "name": "Troy Woods",
+      "tiktok": "@iamtroywoods",
+      "followers": 2360,
+      "videos": 30,
+      "verified_by": "Nashville country artist; honky-tonk/Broadway videos"
+    },
+    "vikki nova": {
+      "name": "Vikki Nova",
+      "tiktok": "@vikkinovamusic",
+      "followers": 2109,
+      "videos": 17,
+      "verified_by": "Nashville; videos from Tin Roof"
+    },
+    "weston robinson": {
+      "name": "Weston Robinson",
+      "tiktok": "@westonrobinson_music",
+      "followers": 768,
+      "videos": 128,
+      "verified_by": "Nashville; #BroadwayNashville videos"
+    },
+    "matt bennett": {
+      "name": "matt bennett",
+      "tiktok": "@mattbennettband",
+      "followers": 20200,
+      "videos": 23,
+      "verified_by": "#broadwaynashville videos"
+    },
+    "bear redell": {
+      "name": "Bear Redell",
+      "tiktok": "@bearredell",
+      "followers": 1142,
+      "videos": 48,
+      "verified_by": "#broadway #thisbar Nashville videos (alt acct @officialbearredell)"
+    },
+    "landon parker": {
+      "name": "Landon Parker",
+      "tiktok": "@landonparkermusic",
+      "followers": 25200,
+      "videos": 650,
+      "verified_by": "NC->TN country singer; #broadwaynashville videos"
+    },
+    "todd cameron": {
+      "name": "Todd Cameron",
+      "tiktok": "@toddcameronmusic",
+      "followers": 482300,
+      "videos": 1193,
+      "verified_by": "WV->Nashville; #broadwaynashville story videos"
+    },
+    "trey lewis": {
+      "name": "Trey Lewis",
+      "tiktok": "@treylewismusic",
+      "followers": 590900,
+      "videos": 2027,
+      "verified_by": "Video: 'I've got a platinum song and I still play on Broadway'"
+    },
+    "rylan fowler": {
+      "name": "Rylan Fowler",
+      "tiktok": "@rylanfowlermusic",
+      "followers": 4927,
+      "videos": 18,
+      "verified_by": "Fiddle videos tagged #BroadwayNashville (site rylanfowlermusic.com)"
+    },
+    "rob carter": {
+      "name": "Rob Carter",
+      "tiktok": "@robcartermusic",
+      "followers": 157,
+      "videos": 10,
+      "verified_by": "Nashville artist; #nashville #broadway videos"
+    },
+    "gina owens": {
+      "name": "Gina Owens",
+      "tiktok": "@ginaowensmusic",
+      "followers": 320,
+      "videos": 7,
+      "verified_by": "Nashville; video at Tootsie's #broadwaynashville"
+    },
+    "amber delacruz": {
+      "name": "Amber DeLaCruz",
+      "tiktok": "@amberdelacruz",
+      "followers": 2203,
+      "videos": 46,
+      "verified_by": "Video at Casa Rosa #broadwaynashville"
+    },
+    "aly cutter": {
+      "name": "Aly Cutter",
+      "tiktok": "@alycutter",
+      "followers": 250,
+      "videos": 28,
+      "verified_by": "Video: 'we play the Casa Rosa rooftop Thursdays 6-9pm'"
+    },
+    "zach zurcher": {
+      "name": "Zach Zurcher",
+      "tiktok": "@zachzurchermusic",
+      "followers": 464,
+      "videos": 14,
+      "verified_by": "#nashville #broadway performance videos"
+    },
+    "nick west": {
+      "name": "Nick West",
+      "tiktok": "@nickwestcountry",
+      "followers": 575,
+      "videos": 19,
+      "verified_by": "Video: 'Whiskey Row knows how to party'"
+    },
+    "cami nyx": {
+      "name": "Cami Nyx",
+      "tiktok": "@thecaminyx",
+      "followers": 6400,
+      "videos": 956,
+      "verified_by": "Videos 'just another day on broad' #nashville #broadway"
+    },
+    "ross livermore": {
+      "name": "Ross Livermore",
+      "tiktok": "@ross.livermore",
+      "followers": 1638,
+      "videos": 1076,
+      "verified_by": "Bio links rosslivermore.com; Nashville full-time artist"
+    },
+    "renata the band": {
+      "name": "Renata The Band",
+      "tiktok": "@renatatheband",
+      "followers": 6455,
+      "videos": 275,
+      "verified_by": "Linked from renatatheband.com (Nashville sibling trio, Ole Red)"
+    },
+    "the magi": {
+      "name": "The Magi",
+      "tiktok": "@themagimusic",
+      "verified_by": "Band uses @themagimusic on all socials (themagimusic.com); videos tag Damien Horne, #nashville"
+    },
+    "conner sweet band": {
+      "name": "Conner Sweet Band",
+      "tiktok": "@connersweetmusic",
+      "verified_by": "His own TikTok (tiktok.com/@connersweetmusic, Broadway honky-tonk videos, same handle as IG/connersweet.com); replied to our TikTok comment Oct 24-25"
+    },
+    "Haley Bundy": {
+      "name": "Haley Bundy",
+      "tiktok": "@haleybundymusic",
+      "verified_by": "Linked from official site haleybundy.com (checked Nov 26 2026)"
+    },
+    "Pete's Diary": {
+      "name": "Pete's Diary",
+      "tiktok": "@petesdiary",
+      "verified_by": "Linked from official site petesdiary.com (checked Nov 26 2026)"
+    },
+    "stephen st.clair": {
+      "name": "Stephen St.Clair",
+      "tiktok": "@stephenstclairmusic",
+      "followers": 24800,
+      "videos": 40,
+      "verified_by": "Fetched tiktok.com/@stephenstclairmusic Dec 5 2026: display name Stephen St.Clair Music, bio says Nashville TN and THIS IS MY ONLY ACCOUNT, 24.8K followers, 40 videos of country covers and originals"
+    },
+    "dalton black": {
+      "name": "Dalton Black",
+      "tiktok": "@daltonblackafterdark",
+      "followers": 2649,
+      "videos": 783,
+      "verified_by": "Fetched tiktok.com/@daltonblackafterdark Dec 6 2026: display name daltonblackafterdark, bio 'New album available now / based in Nashville, TN / No fear in Jesus name', 2,649 followers, 783 videos. Same 'No fear in Jesus name' line as his Facebook page. He commented on Broadway Tonight's TikTok lineup as this handle, Dec 5/6 2026."
+    }
+  },
+  "likely": {
+    "bri aspen": {
+      "name": "Bri Aspen",
+      "tiktok": "@briaspen",
+      "followers": 152600,
+      "videos": 1384,
+      "verified_by": "Nashville singer-songwriter, exact name"
+    },
+    "nathan wilson": {
+      "name": "Nathan Wilson",
+      "tiktok": "@nathanwilsonmusic",
+      "followers": 54300,
+      "videos": 530,
+      "verified_by": "Nashville, exact name"
+    },
+    "ryan spencer": {
+      "name": "Ryan Spencer",
+      "tiktok": "@ryanspencermusic",
+      "followers": 30300,
+      "videos": 89,
+      "verified_by": "Songwriter, Nashville"
+    },
+    "justin peterich": {
+      "name": "Justin Peterich",
+      "tiktok": "@justinpeterich",
+      "followers": 31400,
+      "videos": 114,
+      "verified_by": "Nashville country singer"
+    },
+    "audra mclaughlin": {
+      "name": "Audra McLaughlin",
+      "tiktok": "@audramclaughlin",
+      "followers": 17000,
+      "videos": 656,
+      "verified_by": "The Voice S6 country artist"
+    },
+    "blaine bunting": {
+      "name": "Blaine Bunting",
+      "tiktok": "@blainebunting",
+      "followers": 14500,
+      "videos": 11,
+      "verified_by": "Midway GA > Nashville"
+    },
+    "matt rogers": {
+      "name": "Matt Rogers",
+      "tiktok": "@mattrogerscountry",
+      "followers": 8457,
+      "videos": 1207,
+      "verified_by": "Nashville country artist"
+    },
+    "rachel horter": {
+      "name": "Rachel Horter",
+      "tiktok": "@rachelhorter",
+      "followers": 5328,
+      "videos": 4,
+      "verified_by": "Nashville pop/R&B artist"
+    },
+    "michael simeon": {
+      "name": "Michael Simeon",
+      "tiktok": "@michaelsimeonmusic",
+      "followers": 5733,
+      "videos": 175,
+      "verified_by": "Nashville singer"
+    },
+    "jon byrd": {
+      "name": "Jon Byrd",
+      "tiktok": "@jonbyrdmusic",
+      "followers": 4679,
+      "videos": 39,
+      "verified_by": "Country singer, no location in bio"
+    },
+    "mitch carter": {
+      "name": "Mitch Carter",
+      "tiktok": "@mitchcarterofficial",
+      "followers": 3466,
+      "videos": 26,
+      "verified_by": "Colorado/Tennessee singer"
+    },
+    "alex graham": {
+      "name": "Alex Graham",
+      "tiktok": "@alexgraham_music",
+      "followers": 1322,
+      "videos": 0,
+      "verified_by": "Nashville, 0 public videos"
+    },
+    "emma storm": {
+      "name": "Emma Storm",
+      "tiktok": "@emma.storm",
+      "followers": 1077,
+      "videos": 98,
+      "verified_by": "Iowa > Nashville singer"
+    },
+    "mike coll": {
+      "name": "Mike Coll",
+      "tiktok": "@mikecollmusic",
+      "followers": 914,
+      "videos": 18,
+      "verified_by": "Matches the IG lead in band-contacts.csv"
+    },
+    "cash crawford": {
+      "name": "Cash Crawford",
+      "tiktok": "@iamcashcrawford",
+      "followers": 754,
+      "videos": 12,
+      "verified_by": "Nashville country artist"
+    },
+    "johnny cochran": {
+      "name": "Johnny Cochran",
+      "tiktok": "@thejohnnycochran",
+      "followers": 694,
+      "videos": 193,
+      "verified_by": "Bio: johnnycochran.co"
+    },
+    "ashley christensen": {
+      "name": "Ashley Christensen",
+      "tiktok": "@ashleychristensenmusic",
+      "followers": 455,
+      "videos": 41,
+      "verified_by": "Nashville singer"
+    },
+    "amanda gene rowland": {
+      "name": "Amanda Gene Rowland",
+      "tiktok": "@amandagenerowland",
+      "followers": 414,
+      "videos": 7,
+      "verified_by": "Nashville, IG @itsamandarowland"
+    },
+    "cameron merrell": {
+      "name": "Cameron Merrell",
+      "tiktok": "@cameronmerrellmusic",
+      "followers": 307,
+      "videos": 20,
+      "verified_by": "Nashville artist"
+    },
+    "brian thomas": {
+      "name": "Brian Thomas",
+      "tiktok": "@brianthomas_music",
+      "followers": 217,
+      "videos": 3,
+      "verified_by": "Nashville country singer (common name)"
+    },
+    "andrew mack": {
+      "name": "Andrew Mack",
+      "tiktok": "@andrewmackmusic",
+      "followers": 176,
+      "videos": 41,
+      "verified_by": "PA->TN country artist, honky-tonk song"
+    },
+    "john keathley": {
+      "name": "John Keathley",
+      "tiktok": "@johnkeathleymusic",
+      "followers": 1061,
+      "videos": 29,
+      "verified_by": "Musician, no location"
+    },
+    "the hi-jivers": {
+      "name": "The Hi-Jivers",
+      "tiktok": "@thehijivers",
+      "followers": 102,
+      "videos": 0,
+      "verified_by": "Nashville rock n' roll, 0 videos"
+    },
+    "trey o’dell": {
+      "name": "Trey O’Dell",
+      "tiktok": "@treyodellmusic",
+      "followers": 62,
+      "videos": 8,
+      "verified_by": "The Voice, Nashville"
+    },
+    "sheyna gee": {
+      "name": "Sheyna Gee",
+      "tiktok": "@sheynagee_music",
+      "followers": 4,
+      "videos": 3,
+      "verified_by": "Independent country artist"
+    }
+  },
+  "no_tiktok_found": [
+    "4 Dudes 1 Fiddle",
+    "Aaron Patrick",
+    "Adam Bruno",
+    "Adam Lee Duo",
+    "Addison Simmons",
+    "Amanda Accardi",
+    "Anna McElroy",
+    "Annie Gavin",
+    "Ashley Chapman",
+    "Ashley Lynn",
+    "Ashton Smith Duo",
+    "Austin John",
+    "Bellim",
+    "Brandon Birkedahl",
+    "Bryan Schaffer",
+    "Buck McCoy",
+    "Carli Loo",
+    "Casey Jamerson",
+    "Charles \"Wigg\" Walker",
+    "Chase Ryan",
+    "Chloe Lawson",
+    "Chris Casello Trio",
+    "Christopher Knagge",
+    "Chuck Mead",
+    "Cory Farley",
+    "D-Wake",
+    "Dennis Drummond",
+    "Devan Sanders",
+    "DJ Boom [Premier]",
+    "DJ Eric Fortin",
+    "DJ Leezus",
+    "DJ Nick",
+    "DJ OSH",
+    "DJ Road",
+    "DJ TennStarr",
+    "DJ Travie",
+    "Dominique Hutchinson",
+    "Donnie",
+    "Donny Lee",
+    "Emily Kate Duo",
+    "Emily Kidd",
+    "Erik Parian",
+    "Evan Cyote",
+    "Feelz",
+    "FOXHOLE FRIENDS",
+    "Gravity Rally",
+    "Haden Carpenter",
+    "Heath Bennett",
+    "Henry Martin",
+    "I Love You Goodbye",
+    "J. Hartley",
+    "Jake Holder",
+    "Jake Holder and The Misfits",
+    "Jannelle Means",
+    "Jason Craig",
+    "JesseLee Jones & Brazilbilly",
+    "Jessica Rose",
+    "Jessie Rose & The Blue Collar Boys",
+    "John England & The Western Swingers",
+    "John Pate",
+    "Johnson Jay",
+    "Jordan Barry",
+    "Justbekaz",
+    "Kaley & Co.",
+    "Kasey",
+    "Kelley’s Heroes",
+    "Lake & Lyndale",
+    "Lazer & Levi",
+    "Liz Labelle",
+    "Logan Garrett",
+    "Logan Layman",
+    "Lucy Spotts",
+    "Magnolia Trace",
+    "Maniac",
+    "Mark Hatt",
+    "Mathew Barringer",
+    "Matt Poling",
+    "Matthew Davidson",
+    "MC3",
+    "Meg Rilley / Meg & The Boys",
+    "Megan Golden",
+    "Megan Ruger",
+    "Melanie Lenau",
+    "Mike Beach",
+    "Mike Lawson & Friends",
+    "Millie",
+    "Mitch Clark",
+    "Mo Hoffmeyer",
+    "MOJO",
+    "NashvilleSidePiece",
+    "Nate Murphy",
+    "Nathan Kalish & His Derechos",
+    "No Good Deed Band",
+    "Noelle Goodin",
+    "Papa Bear & The Love Den",
+    "Partners In Crime",
+    "Peter Buonaiuto",
+    "Phillips Family Electric",
+    "Rachel Hall",
+    "Rachel Schumacher",
+    "Radio Fever",
+    "RATILLA",
+    "Ricky Rooker",
+    "Robert Abernathy",
+    "Ryan Lee",
+    "Sam Doyle",
+    "Sam Paul Hayes",
+    "Sara Avalos / The Handsome Hangovers",
+    "Sean Donovan",
+    "Sevv [Premier]",
+    "Siska Music",
+    "Space Radio",
+    "T.J. Powers",
+    "TANNER",
+    "Tanner Olsen",
+    "Taylor Shuck",
+    "The Cowpokes",
+    "The John Tocco Band",
+    "The Stolen Faces",
+    "This Band Today",
+    "Timbo",
+    "Tomlinson and Taylor",
+    "Toppers Lite",
+    "Troy White",
+    "Tyler Barron",
+    "Tyler Cannon Band",
+    "Walker Wilson"
+  ],
+  "bars": {
+    "olered": {
+      "tiktok": "@officialolered",
+      "source": "docs/tiktok-follow-list.md (Oct 24, profile checked; tied to the venue via its site/bio)"
+    },
+    "wildhorse": {
+      "tiktok": "@officialcategory10",
+      "source": "docs/tiktok-follow-list.md (Oct 24, profile checked; tied to the venue via its site/bio)"
+    },
+    "thisbar": {
+      "tiktok": "@mwthisbar",
+      "source": "docs/tiktok-follow-list.md (Oct 24, profile checked; tied to the venue via its site/bio)"
+    },
+    "casarosa": {
+      "tiktok": "@casarosanashville",
+      "source": "docs/tiktok-follow-list.md (Oct 24, profile checked; tied to the venue via its site/bio)"
+    },
+    "bellbottomsup": {
+      "tiktok": "@bellbottomsupbar",
+      "source": "docs/tiktok-follow-list.md (Oct 24, profile checked; tied to the venue via its site/bio)"
+    },
+    "flp": {
+      "tiktok": "@friendsbarnash",
+      "source": "docs/tiktok-follow-list.md (Oct 24, profile checked; tied to the venue via its site/bio)"
+    },
+    "luke32": {
+      "tiktok": "@lukes32bridge",
+      "source": "docs/tiktok-follow-list.md (Oct 24, profile checked; tied to the venue via its site/bio)"
+    },
+    "jbjs": {
+      "tiktok": "@jbjsnash",
+      "source": "docs/tiktok-follow-list.md (Oct 24, profile checked; tied to the venue via its site/bio)"
+    },
+    "redneckriviera": {
+      "tiktok": "@redneckrivieranashville",
+      "source": "docs/tiktok-follow-list.md (Oct 24, profile checked; tied to the venue via its site/bio)"
+    },
+    "postys": {
+      "tiktok": "@postysbar",
+      "source": "docs/tiktok-follow-list.md (Oct 24, profile checked; tied to the venue via its site/bio)"
+    },
+    "kidrock": {
+      "tiktok": "@kidrocksbigasshonkytonk",
+      "source": "docs/tiktok-follow-list.md (Oct 24, profile checked; tied to the venue via its site/bio)"
+    },
+    "acme": {
+      "tiktok": "@acmenashville",
+      "source": "docs/tiktok-follow-list.md (Oct 24, profile checked; tied to the venue via its site/bio)"
+    },
+    "roberts": {
+      "tiktok": "@robertswesternworld",
+      "source": "docs/tiktok-follow-list.md (Oct 24, profile checked; tied to the venue via its site/bio)"
+    },
+    "nudies": {
+      "tiktok": "@nudieshonkytonk",
+      "source": "docs/tiktok-follow-list.md (Oct 24, profile checked; tied to the venue via its site/bio)"
+    },
+    "bootbarn": {
+      "tiktok": "@thestageonbroadway",
+      "source": "docs/tiktok-follow-list.md (Oct 24, profile checked; tied to the venue via its site/bio)"
+    },
+    "whiskeyrow": {
+      "tiktok": "@whiskeyrownashville",
+      "source": "docs/tiktok-follow-list.md (Oct 24, profile checked; tied to the venue via its site/bio)"
+    },
+    "bootleggers": {
+      "tiktok": "@bootleggersinn",
+      "source": "docs/tiktok-follow-list.md (Oct 24, profile checked; tied to the venue via its site/bio)"
+    }
+  },
+  "_note_bars": "bars = verified bar TikToks keyed by site bar_id (from docs/tiktok-follow-list.md). Only 'bands' and 'bars' are used on images; 'likely' is never printed."
+}
