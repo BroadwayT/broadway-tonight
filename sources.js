@@ -5,7 +5,7 @@ const MON=['January','February','March','April','May','June','July','August','Se
 const SOURCES={
  acme:[{type:'sqsphtml',url:'https://www.acmefeedandseed.com/calendar'}],
  redneckriviera:[{type:'redneck',url:'https://redneckrivieranashville.com/events/'}],
- olered:[{type:'olered',url:'https://olered.com/nashville/calendar/'}],
+ olered:[{type:'olered',url:'https://olered.com/nashville/calendar/',skipDJ:true}],
  luke32:[{type:'lukes',url:'https://lukes32bridge.com/live-music/'}],
  casarosa:[{type:'casarosa',url:'https://casarosanashville.com/music/'}],
  bellbottomsup:[{type:'bellb',url:'https://bellbottomsupbar.com/music/'}],
@@ -17,7 +17,7 @@ const SOURCES={
  // Bars whose own websites embed the Strumn schedule widget (public JSON API behind it)
  kanebrown:[{type:'strumn',url:'https://kanebrownsonbroadway.com/live-music/',venueIds:'198'}],
  tinroof:[{type:'strumn',url:'https://tinroofbroadway.com/live-music-events/',venueIds:'185'}],
- whiskeyrow:[{type:'strumn',url:'https://dierkswhiskeyrow.com/nashville-tn/live-music/',venueIds:'75,105,78'}],
+ whiskeyrow:[{type:'strumn',url:'https://dierkswhiskeyrow.com/nashville-tn/live-music/',venueIds:'75,105,78',skipDJ:true}],
  goodnight:[{type:'strumn',url:'https://goodnightnashville.com/',city:'Nashville',venueName:/goodnight nashville/i}],
  // Hank Williams Jr.'s Boogie Bar embeds a JamJuice schedule
  boogiebar:[{type:'jamjuice',url:'https://www.hanksnash.com/live-music',org:'69c2cfb8c12fc93411dfbda9'}],
@@ -57,6 +57,9 @@ const ctParts=ms=>{const f=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Ch
 const nightOfMs=ms=>ctParts(ms-3*3600e3).date;
 const TIME='(\\d{1,2}(?::\\d{2})?\\s?[AaPp]\\.?[Mm]\\.?)';
 const NONMUSIC=/watch party|pilates|yoga|line danc|trivia|bingo|closed|private event|comedy|one man show/i;
+// Sources flagged skipDJ (Ole Red Nashville, Whiskey Row) list DJs beside the bands; those are not live-band sets.
+const DJ=/\bDJ\b/i;
+const keepAct=(src,e)=>!(src.skipDJ&&DJ.test((e.raw||'')+' '+e.name));
 function seg(t,startRe,endRe){const m=t.match(startRe);if(!m)return '';const rest=t.slice(m.index+m[0].length);const e=rest.search(endRe);return e<0?rest.slice(0,20000):rest.slice(0,e);}
 function walk(x,out){if(Array.isArray(x))x.forEach(v=>walk(v,out));else if(x&&typeof x==='object'){if(/Event/.test(String(x['@type']))&&x.startDate)out.push(x);Object.values(x).forEach(v=>walk(v,out));}}
 function ldEvents(h){const out=[];for(const m of h.matchAll(/<script[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/g)){try{walk(JSON.parse(m[1]),out)}catch(e){}}return out;}
@@ -87,7 +90,7 @@ const P={
 async function fetchSource(src,d){const diag={type:src.type,url:src.url};
  if(!(await robotsOk(src.url))){diag.status='robots-disallow';return {diag,events:[]};}
  if(API[src.type]){let ev=[];try{ev=await API[src.type](src,d,diag)}catch(e){diag.status='error: '+e.message;return {diag,events:[]};}
-  ev=ev.filter(e=>e.start&&e.name&&e.name.length<=80&&!NONMUSIC.test(e.raw||e.name)&&!/^(tbd|tba)\b/i.test(e.name)).map(e=>({...e,end:e.end||plus3(e.start),url:e.url||src.url}));
+  ev=ev.filter(e=>e.start&&e.name&&e.name.length<=80&&!NONMUSIC.test(e.raw||e.name)&&!/^(tbd|tba)\b/i.test(e.name)&&keepAct(src,e)).map(e=>({...e,end:e.end||plus3(e.start),url:e.url||src.url}));
   const seen=new Set();ev=ev.filter(e=>{const k=e.start+e.name.toLowerCase();if(seen.has(k))return false;seen.add(k);return true;});diag.status='ok';diag.events=ev.length;return {diag,events:ev};}
  let r,h;try{r=await fetch(src.url,{headers:{'User-Agent':UA,'Accept':src.type==='squarespace'?'application/json':'text/html'},redirect:'follow',signal:AbortSignal.timeout(25000)});h=await r.text();}
  catch(e){diag.status='error: '+e.message;return {diag,events:[]};}
@@ -95,10 +98,10 @@ async function fetchSource(src,d){const diag={type:src.type,url:src.url};
  if(/One moment, please|cf-chl|Just a moment\.\.\.|captcha-delivery|Attention Required/i.test(h)&&h.length<60000){diag.status='blocked (bot challenge)';return {diag,events:[]};}
  if(!r.ok){diag.status='http '+r.status;return {diag,events:[]};}
  let ev=[];try{ev=P[src.type](h,d)}catch(e){diag.status='parse error: '+e.message;return {diag,events:[]};}
- ev=ev.filter(e=>e.start&&e.name&&e.name.length<=80&&!NONMUSIC.test(e.raw||e.name)&&!/^(tbd|tba)\b/i.test(e.name)).map(e=>({...e,end:e.end||plus3(e.start),url:e.url||src.url}));
+ ev=ev.filter(e=>e.start&&e.name&&e.name.length<=80&&!NONMUSIC.test(e.raw||e.name)&&!/^(tbd|tba)\b/i.test(e.name)&&keepAct(src,e)).map(e=>({...e,end:e.end||plus3(e.start),url:e.url||src.url}));
  const seen=new Set();ev=ev.filter(e=>{const k=e.start+e.name.toLowerCase();if(seen.has(k))return false;seen.add(k);return true;});
  diag.status='ok';diag.events=ev.length;return {diag,events:ev};}
 async function barEvents(barId,d){const list=SOURCES[barId]||[];const diags=[];
  for(const s of list){const r=await fetchSource(s,d);diags.push(r.diag);if(r.events.length)return {source:s,events:r.events,diags};await new Promise(r=>setTimeout(r,1500));}
  return {source:null,events:[],diags};}
-module.exports={SOURCES,barEvents,fetchSource,robotsOk,P,toText};
+module.exports={SOURCES,barEvents,fetchSource,robotsOk,P,toText,DJ,keepAct};

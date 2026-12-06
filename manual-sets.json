@@ -24346,15 +24346,6 @@
   {
    "date": "2026-12-06",
    "bar": "wildhorse",
-   "band": "Andrea Guess",
-   "start": "15:30",
-   "end": "19:30",
-   "stage": null,
-   "source": "Luke Combs' Category 10 own calendar https://www.category10.com/nashville/calendar/ (cat_10_get_calendar feed), seen Nov 30 2026"
-  },
-  {
-   "date": "2026-12-06",
-   "bar": "wildhorse",
    "band": "Skyelor Anderson",
    "start": "18:45",
    "end": "22:00",
@@ -27107,10 +27098,10 @@
   {
    "date": "2026-12-06",
    "bar": "tinroof",
-   "band": "Trey Lewis",
+   "band": "Hype Creek",
    "start": "22:30",
    "end": "02:30",
-   "source": "Tin Roof Broadway own calendar (Strumn feed) https://tinroofbroadway.com/live-music-events/ (Sunday 12/06/2026), seen 2026-12-01"
+   "source": "Tin Roof Broadway own calendar (Strumn feed) https://tinroofbroadway.com/live-music-events/ ('Late Night Set' Sunday 12/06/2026 22:30-02:30 CT), seen Dec 6 2026"
   },
   {
    "date": "2026-12-07",
@@ -27319,29 +27310,11 @@
   {
    "date": "2026-12-06",
    "bar": "whiskeyrow",
-   "band": "Ryan Lee",
-   "start": "18:00",
-   "end": "22:00",
-   "stage": "Rooftop",
-   "source": "Dierks Bentley's Whiskey Row own live music calendar (Strumn feed) https://dierkswhiskeyrow.com/nashville-tn/live-music/ (Sunday 12/06/2026, Rooftop), seen 2026-12-01"
-  },
-  {
-   "date": "2026-12-06",
-   "bar": "whiskeyrow",
    "band": "Christian Stolz",
    "start": "19:00",
    "end": "22:00",
    "stage": "1st Floor",
    "source": "Dierks Bentley's Whiskey Row own live music calendar (Strumn feed) https://dierkswhiskeyrow.com/nashville-tn/live-music/ (Sunday 12/06/2026, 1st Floor), seen 2026-12-01"
-  },
-  {
-   "date": "2026-12-06",
-   "bar": "whiskeyrow",
-   "band": "3eachhouse",
-   "start": "22:00",
-   "end": "02:30",
-   "stage": "Rooftop",
-   "source": "Dierks Bentley's Whiskey Row own live music calendar (Strumn feed) https://dierkswhiskeyrow.com/nashville-tn/live-music/ (Sunday 12/06/2026, Rooftop), seen 2026-12-01"
   },
   {
    "date": "2026-12-06",
@@ -27378,15 +27351,6 @@
    "end": "22:00",
    "stage": "1st Floor",
    "source": "Dierks Bentley's Whiskey Row own live music calendar (Strumn feed) https://dierkswhiskeyrow.com/nashville-tn/live-music/ (Monday 12/07/2026, 1st Floor), seen 2026-12-01"
-  },
-  {
-   "date": "2026-12-07",
-   "bar": "whiskeyrow",
-   "band": "D-Wake",
-   "start": "21:00",
-   "end": "01:00",
-   "stage": "Rooftop",
-   "source": "Dierks Bentley's Whiskey Row own live music calendar (Strumn feed) https://dierkswhiskeyrow.com/nashville-tn/live-music/ (Monday 12/07/2026, Rooftop), seen 2026-12-01"
   },
   {
    "date": "2026-12-07",
@@ -27504,10 +27468,10 @@
   {
    "date": "2026-12-07",
    "bar": "goodnight",
-   "band": "Layken Urie",
+   "band": "Mike Kindel",
    "start": "21:00",
    "end": "01:00",
-   "source": "Goodnight Nashville own calendar (Strumn feed) https://goodnightnashville.com/ (Monday 12/07/2026), seen 2026-12-01"
+   "source": "Goodnight Nashville own calendar (Strumn feed) https://goodnightnashville.com/ ('Closer Full Band Set' Monday 12/07/2026 21:00-01:00 CT), seen Dec 6 2026"
   },
   {
    "date": "2026-12-04",
@@ -30744,497 +30708,11 @@
    "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
   },
   {
-   "date": "2026-12-06",
-   "bar": "olered",
-   "band": "Brian Allison",
-   "start": "08:30",
-   "end": "12:30",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-06",
-   "bar": "olered",
-   "band": "Billy Mac",
-   "start": "11:00",
-   "end": "14:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-06",
-   "bar": "olered",
-   "band": "Taylor Teasley and Tori Hughes",
-   "start": "11:00",
-   "end": "14:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-06",
-   "bar": "olered",
-   "band": "Michael Vango",
-   "start": "12:30",
-   "end": "14:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-06",
-   "bar": "olered",
-   "band": "Mitch Clark",
-   "start": "13:00",
-   "end": "17:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-06",
-   "bar": "olered",
-   "band": "Trey Hill",
-   "start": "14:00",
-   "end": "18:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-06",
-   "bar": "olered",
-   "band": "Matt Farris",
-   "start": "14:00",
-   "end": "18:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-06",
-   "bar": "olered",
-   "band": "Aaron Walker",
-   "start": "15:00",
-   "end": "19:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-06",
-   "bar": "olered",
-   "band": "Sam Collie",
-   "start": "17:30",
-   "end": "21:30",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-06",
-   "bar": "olered",
-   "band": "Chris Lozano Band",
-   "start": "18:00",
-   "end": "22:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-06",
-   "bar": "olered",
-   "band": "Tim Rhodes",
-   "start": "19:00",
-   "end": "22:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-06",
-   "bar": "olered",
-   "band": "Absent Mynded",
-   "start": "20:00",
-   "end": "02:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-06",
-   "bar": "olered",
-   "band": "Brian Gaylord",
-   "start": "22:00",
-   "end": "02:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-07",
-   "bar": "olered",
-   "band": "AJAYE",
-   "start": "08:30",
-   "end": "12:30",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-07",
-   "bar": "olered",
-   "band": "Chris Rains",
-   "start": "11:00",
-   "end": "14:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-07",
-   "bar": "olered",
-   "band": "Matthew James Bazzell",
-   "start": "11:00",
-   "end": "14:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-07",
-   "bar": "olered",
-   "band": "Taylor Teasley and Tori Hughes",
-   "start": "11:00",
-   "end": "14:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-07",
-   "bar": "olered",
-   "band": "Dennis Drummond",
-   "start": "13:00",
-   "end": "17:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-07",
-   "bar": "olered",
-   "band": "Matt Farris",
-   "start": "14:00",
-   "end": "18:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-07",
-   "bar": "olered",
-   "band": "Trey Hill",
-   "start": "14:00",
-   "end": "18:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-07",
-   "bar": "olered",
-   "band": "Tim Rhodes",
-   "start": "15:00",
-   "end": "18:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-07",
-   "bar": "olered",
-   "band": "Jacob Johnson",
-   "start": "17:30",
-   "end": "21:30",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-07",
-   "bar": "olered",
-   "band": "Chris Lozano Band",
-   "start": "18:00",
-   "end": "22:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-07",
-   "bar": "olered",
-   "band": "Lucas John",
-   "start": "19:00",
-   "end": "22:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-07",
-   "bar": "olered",
-   "band": "Gage Gardiner",
-   "start": "22:00",
-   "end": "02:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-08",
-   "bar": "olered",
-   "band": "JD DeGroot",
-   "start": "08:30",
-   "end": "12:30",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-08",
-   "bar": "olered",
-   "band": "Tim Rhodes",
-   "start": "11:00",
-   "end": "14:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-08",
-   "bar": "olered",
-   "band": "Riley Evyn",
-   "start": "11:00",
-   "end": "14:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-08",
-   "bar": "olered",
-   "band": "Taylor Teasley and Tori Hughes",
-   "start": "11:00",
-   "end": "14:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-08",
-   "bar": "olered",
-   "band": "Ava Paige",
-   "start": "13:00",
-   "end": "17:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-08",
-   "bar": "olered",
-   "band": "Matt Farris",
-   "start": "14:00",
-   "end": "18:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-08",
-   "bar": "olered",
-   "band": "Lexi Lew",
-   "start": "14:00",
-   "end": "18:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-08",
-   "bar": "olered",
-   "band": "Gracia",
-   "start": "15:00",
-   "end": "18:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
    "date": "2026-12-08",
    "bar": "olered",
    "band": "Space Radio",
    "start": "16:30",
    "end": "20:30",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-08",
-   "bar": "olered",
-   "band": "Johnny Cochran",
-   "start": "17:30",
-   "end": "21:30",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-08",
-   "bar": "olered",
-   "band": "Gage Gardiner",
-   "start": "18:00",
-   "end": "22:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-08",
-   "bar": "olered",
-   "band": "Lucy Spotts",
-   "start": "18:00",
-   "end": "21:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-08",
-   "bar": "olered",
-   "band": "Lucas John",
-   "start": "19:00",
-   "end": "22:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-08",
-   "bar": "olered",
-   "band": "Frank Garrett & Left of Centre",
-   "start": "22:00",
-   "end": "02:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-09",
-   "bar": "olered",
-   "band": "Matthew Griffith",
-   "start": "08:30",
-   "end": "12:30",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-09",
-   "bar": "olered",
-   "band": "Gracia",
-   "start": "11:00",
-   "end": "14:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-09",
-   "bar": "olered",
-   "band": "Taylor Teasley and Tori Hughes",
-   "start": "11:00",
-   "end": "14:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-09",
-   "bar": "olered",
-   "band": "Lexi Lew",
-   "start": "11:00",
-   "end": "14:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-09",
-   "bar": "olered",
-   "band": "Andrew Marshall",
-   "start": "13:00",
-   "end": "17:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-09",
-   "bar": "olered",
-   "band": "Chase Brown",
-   "start": "14:00",
-   "end": "18:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-09",
-   "bar": "olered",
-   "band": "Michael Vango",
-   "start": "14:00",
-   "end": "18:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-09",
-   "bar": "olered",
-   "band": "Matt Roy",
-   "start": "15:00",
-   "end": "18:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-09",
-   "bar": "olered",
-   "band": "Butter & Grit",
-   "start": "17:30",
-   "end": "21:30",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-09",
-   "bar": "olered",
-   "band": "Chad Collins",
-   "start": "18:00",
-   "end": "22:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-09",
-   "bar": "olered",
-   "band": "Jaclyn Hayden",
-   "start": "18:00",
-   "end": "22:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-09",
-   "bar": "olered",
-   "band": "Johno Clayton",
-   "start": "19:00",
-   "end": "22:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-09",
-   "bar": "olered",
-   "band": "Frank Garrett & Left of Centre",
-   "start": "22:00",
-   "end": "02:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-10",
-   "bar": "olered",
-   "band": "Ross Livermore",
-   "start": "08:30",
-   "end": "12:30",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-10",
-   "bar": "olered",
-   "band": "Taylor Teasley and Tori Hughes",
-   "start": "11:00",
-   "end": "15:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-10",
-   "bar": "olered",
-   "band": "Lexi Lew",
-   "start": "11:00",
-   "end": "15:00",
    "stage": null,
    "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
   },
@@ -31250,72 +30728,9 @@
   {
    "date": "2026-12-10",
    "bar": "olered",
-   "band": "CJ Ausburn",
-   "start": "12:00",
-   "end": "15:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-10",
-   "bar": "olered",
-   "band": "Morgan Alexander",
-   "start": "13:00",
-   "end": "17:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-10",
-   "bar": "olered",
    "band": "Alex Graham",
    "start": "14:00",
    "end": "18:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-10",
-   "bar": "olered",
-   "band": "Don Burns",
-   "start": "14:30",
-   "end": "17:30",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-10",
-   "bar": "olered",
-   "band": "Michael Vango",
-   "start": "15:00",
-   "end": "19:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-10",
-   "bar": "olered",
-   "band": "Cory Brown",
-   "start": "15:00",
-   "end": "19:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-10",
-   "bar": "olered",
-   "band": "Zech Dallas",
-   "start": "16:00",
-   "end": "19:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-10",
-   "bar": "olered",
-   "band": "Chad Cates",
-   "start": "17:30",
-   "end": "21:30",
    "stage": null,
    "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
   },
@@ -31331,24 +30746,6 @@
   {
    "date": "2026-12-10",
    "bar": "olered",
-   "band": "Emma Forgette",
-   "start": "18:00",
-   "end": "22:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-10",
-   "bar": "olered",
-   "band": "Frank Garrett & Left of Centre",
-   "start": "19:00",
-   "end": "23:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-10",
-   "bar": "olered",
    "band": "Johnny Cochran",
    "start": "19:00",
    "end": "22:00",
@@ -31358,27 +30755,9 @@
   {
    "date": "2026-12-10",
    "bar": "olered",
-   "band": "Kickin’ Up Dust",
-   "start": "20:00",
-   "end": "23:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-10",
-   "bar": "olered",
    "band": "Scotty Mac Band",
    "start": "22:00",
    "end": "02:00",
-   "stage": null,
-   "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
-  },
-  {
-   "date": "2026-12-10",
-   "bar": "olered",
-   "band": "Desert Heat",
-   "start": "23:00",
-   "end": "03:00",
    "stage": null,
    "source": "Ole Red Nashville own calendar https://olered.com/nashville/live-music/ (olered_get_calendar feed, Ole Red Nashville entries only), seen Dec 4 2026"
   },
