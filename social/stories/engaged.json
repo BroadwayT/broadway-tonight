@@ -1,10 +1,35 @@
 {
+  "_note": "Bands/bars that engaged with Broadway Tonight (replied, commented back, or answered a DM). They go first on lineup Stories. bands = lowercase lineup names (matched case-insensitively; a name also matches a longer lineup name containing it as whole words, e.g. 'conner sweet' matches 'Conner Sweet Band'). bars = site bar_ids. Add new ones as they reply.",
+  "bands": [
+    "mac watts",
+    "conner sweet band",
+    "melissa livingstone",
+    "kristine kabbes and the skallywags",
+    "father jumanji",
+    "joe barron",
+    "will clark",
+    "jackson capps",
+    "stephen st.clair",
+    "dalton black"
+  ],
   "bars": [
     "jbjs",
+    "ajs",
     "layla"
   ],
   "_sources": {
+    "mac watts": "@macwattsmusic answered our Oct 21 invite DM ('I'll have to get you the info later!'), docs/outreach-replies-log.md (Oct 23 23:13Z check note); handle in docs/band-invite-draft.md batch 2 #5",
+    "conner sweet band": "Replied to our TikTok comment Oct 24-25: 'The stage is my home! Friday Saturday Sunday' (plays The Stage on Broadway / bootbarn Fri-Sun). Reported by parent agent.",
+    "melissa livingstone": "Replied to our TikTok comment Oct 24-25. Reported by parent agent.",
     "bars": "JBJ's Nashville replied to our Instagram DM and directed us to its mobile calendar, Nov 8 2026 (Jules supplied screenshot and approved adding sets).",
-    "layla": "@laylasnashville tagged @broadwaytonightnash in their Nov 19 2026 weekend lineup post."
+    "kristine kabbes and the skallywags": "follows @broadwaytonightnash on Instagram (Oct 25)",
+    "father jumanji": "follows @broadwaytonightnash on Instagram (Oct 25)",
+    "joe barron": "Commented on our Nov 2 TikTok lineup ('damn no love') and posted his November schedule, Nov 3 2026. IG/TikTok @joebarronmusic.",
+    "will clark": "Jules reported @willclarkcountry commented on our post and supplied his Whiskey Bent Thursday flyer, Nov 7 2026 (Nov 8 UTC).",
+    "ajs": "Alan Jackson's Good Time Bar (@ajsgoodtimebar) shared their November first-floor lineup post in an Instagram DM to @broadwaytonightnash, Nov 11 2026 (https://www.instagram.com/p/DfP1zeAEVrx/).",
+    "layla": "Layla's Honky Tonk (@laylasnashville) tagged @broadwaytonightnash in their weekend lineup Instagram post, Nov 19 2026 (caption: We'll see you this weekend!).",
+    "jackson capps": "@jacksoncapps answered our Instagram DM Dec 4 2026 with his weekly shifts (Tootsie's rooftop Fri/Sat 6-10 PM, Kid Rock's main stage Sun/Mon 2-6 PM). Jules: always on the lineup slide when playing.",
+    "stephen st.clair": "Commented on our TikTok Dec 5 2026 saying he plays Alan Jackson's Rooftop 10 PM to 2 AM. TikTok only, @stephenstclairmusic.",
+    "dalton black": "Commented on Broadway Tonight's TikTok lineup Dec 5/6 2026: 'Every Saturday - my band and I are at Honky Tonk Central 3rd floor 6-10pm'. Also liked the video. TikTok @daltonblackafterdark."
   }
 }
