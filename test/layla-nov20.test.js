@@ -94,9 +94,10 @@ test('applyManual replaces Live bands all day Layla rows for Nov 20-22 and does 
 });
 
 test('engaged bars keep JBJ\'s and add Layla with the tag note', () => {
-  assert.deepEqual(ENGAGED.bars, ['jbjs', 'layla']);
-  assert.equal(ENGAGED._sources.layla, '@laylasnashville tagged @broadwaytonightnash in their Nov 19 2026 weekend lineup post.');
+  assert.deepEqual(ENGAGED.bars, ['jbjs', 'ajs', 'layla']);
+  assert.equal(ENGAGED._sources.layla, 'Layla\'s Honky Tonk (@laylasnashville) tagged @broadwaytonightnash in their weekend lineup Instagram post, Nov 19 2026 (caption: We\'ll see you this weekend!).');
   assert.match(ENGAGED._sources.bars, /JBJ's Nashville/);
+  assert.match(ENGAGED._sources.ajs, /ajsgoodtimebar/);
 });
 
 test.after(() => {
