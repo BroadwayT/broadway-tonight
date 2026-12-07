@@ -34639,6 +34639,33 @@
    "end": "15:00",
    "stage": null,
    "source": "Artist's Instagram DM to Broadway Tonight (@zack_neal_music), Dec 6 2026 schedule graphic"
+  },
+  {
+   "date": "2026-12-08",
+   "bar": "whiskeybent",
+   "band": "Jake Bleau - Solo Artist",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": null,
+   "source": "Whiskey Bent official site schedule https://whiskeybentnash.com/live-music (site's own published schedule data, schedule_days/schedule_artists, is_published true; end time not published, start+3h convention) (Tue Dec 8, 12:00 PM)"
+  },
+  {
+   "date": "2026-12-08",
+   "bar": "whiskeybent",
+   "band": "The Randy Nations Band",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "Whiskey Bent official site schedule https://whiskeybentnash.com/live-music (site's own published schedule data, schedule_days/schedule_artists, is_published true; end time not published, start+3h convention) (Tue Dec 8, 6:00 PM)"
+  },
+  {
+   "date": "2026-12-08",
+   "bar": "whiskeybent",
+   "band": "The Lou Molich Band",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "Whiskey Bent official site schedule https://whiskeybentnash.com/live-music (site's own published schedule data, schedule_days/schedule_artists, is_published true; end time not published, start+3h convention) (Tue Dec 8, 10:00 PM)"
   }
  ],
  "closures": [
