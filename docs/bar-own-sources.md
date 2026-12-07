@@ -21,3 +21,10 @@
 ## Morning lineup check, Monday December 7, 2026 (added pages)
 
 - Whiskey River Saloon: Instagram @whiskeyriversaloonnashville posts a dated "LIVE MUSIC" story with that day's named sets (Dec 7: Aaron Holt 12-4 PM, Zack Whitley 4-8 PM, Trent Ingram 8 PM-12 AM).
+
+## TBA check, Monday December 7, 2026 (added pages)
+
+- TC Restaurant Group bars post a weekly lineup as plain HTML with dated rows (Monday 11/30/2026 style, name, stage, time): https://jasonaldeansbar.com/nashville/music/, https://mwthisbar.com/music/ (This Bar), https://postysbar.com/music/, https://bellbottomsupbar.com/music/ (Bell Bottoms Up), https://casarosanashville.com/music/. Luke's 32 Bridge uses https://lukes32bridge.com/live-music/. At 9:50 AM PT on Dec 7 all of them still showed the week of Nov 30 to Dec 6, so Dec 7 was not posted yet; recheck later in the day.
+- Doc Holliday's Saloon: https://www.dochollidaysnashville.com/livemusic is a Wix events calendar. Dec 7 read "No events".
+- Teddy's Tavern: https://teddystaverntn.com/calendar still shows the Aug 3 to 9, 2026 schedule (stale).
+- Bandsintown venue pages return a bot check (403) to curl.
