@@ -17,3 +17,7 @@
 - Kane Brown's On Broadway: @kanebrownsonbroadway. Tootsie's: @tootsiesvip. Neither posted sets in stories Nov 21.
 - Acme: https://www.acmefeedandseed.com/calendar?format=json returns the full event list (Squarespace). Its Nov 21 8 PM slot, previously Wild Bill & The Bruisers, now reads TBA.
 - Luke's 32 Bridge: https://lukes32bridge.com/live-music/ returned a bot-check page to the box on Nov 21.
+
+## Morning lineup check, Monday December 7, 2026 (added pages)
+
+- Whiskey River Saloon: Instagram @whiskeyriversaloonnashville posts a dated "LIVE MUSIC" story with that day's named sets (Dec 7: Aaron Holt 12-4 PM, Zack Whitley 4-8 PM, Trent Ingram 8 PM-12 AM).
