@@ -35963,6 +35963,285 @@
    "end": "22:00",
    "stage": null,
    "source": "Bandsintown event https://www.bandsintown.com/de/e/1041031194-ingrid-griffin-at-morgan-wallen's-this-bar-and-tennessee-kitchen and Shazam venue feed https://www.shazam.com/event/venue/IDB2AEEFC569F3C1D (Dec 07, 2026, 8:00 PM), seen Dec 7, 2026; approved by Jules Dec 7, 2026"
+  },
+  {
+   "date": "2026-12-09",
+   "bar": "ajs",
+   "band": "James Carothers",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "AJ's Good Time Bar own Instagram BAND SCHEDULE carousel https://www.instagram.com/ajsgoodtimebar/p/Dgc82RWGi1x/ (slide for Dec 7-13, Wednesday December 9, 11AM; footer *ARTISTS SUBJECT TO CHANGE)"
+  },
+  {
+   "date": "2026-12-09",
+   "bar": "ajs",
+   "band": "The Bruisers",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "AJ's Good Time Bar own Instagram BAND SCHEDULE carousel https://www.instagram.com/ajsgoodtimebar/p/Dgc82RWGi1x/ (slide for Dec 7-13, Wednesday December 9, 2PM; footer *ARTISTS SUBJECT TO CHANGE)"
+  },
+  {
+   "date": "2026-12-09",
+   "bar": "ajs",
+   "band": "Travis Mobley",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "AJ's Good Time Bar own Instagram BAND SCHEDULE carousel https://www.instagram.com/ajsgoodtimebar/p/Dgc82RWGi1x/ (slide for Dec 7-13, Wednesday December 9, 6PM; footer *ARTISTS SUBJECT TO CHANGE)"
+  },
+  {
+   "date": "2026-12-09",
+   "bar": "ajs",
+   "band": "Justin Wayne",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "AJ's Good Time Bar own Instagram BAND SCHEDULE carousel https://www.instagram.com/ajsgoodtimebar/p/Dgc82RWGi1x/ (slide for Dec 7-13, Wednesday December 9, 10PM; footer *ARTISTS SUBJECT TO CHANGE)"
+  },
+  {
+   "date": "2026-12-09",
+   "bar": "thisbar",
+   "band": "Jessie Rose & The Blue Collar Boys",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Main Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (Wednesday 12/09/2026, Main Stage, 10:00 am)"
+  },
+  {
+   "date": "2026-12-09",
+   "bar": "thisbar",
+   "band": "Christopher Knagge",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (Wednesday 12/09/2026, Rooftop Stage, 12:00 pm)"
+  },
+  {
+   "date": "2026-12-09",
+   "bar": "thisbar",
+   "band": "Justin Bryan",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Main Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (Wednesday 12/09/2026, Main Stage, 2:00 pm)"
+  },
+  {
+   "date": "2026-12-09",
+   "bar": "thisbar",
+   "band": "Henry Martin",
+   "start": "16:00",
+   "end": "19:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (Wednesday 12/09/2026, Rooftop Stage, 4:00 pm)"
+  },
+  {
+   "date": "2026-12-09",
+   "bar": "thisbar",
+   "band": "Reagan Woodside",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Main Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (Wednesday 12/09/2026, Main Stage, 6:00 pm)"
+  },
+  {
+   "date": "2026-12-09",
+   "bar": "thisbar",
+   "band": "Brad Redlich",
+   "start": "20:00",
+   "end": "23:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (Wednesday 12/09/2026, Rooftop Stage, 8:00 pm)"
+  },
+  {
+   "date": "2026-12-09",
+   "bar": "thisbar",
+   "band": "Bear Redell",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Main Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (Wednesday 12/09/2026, Main Stage, 10:00 pm)"
+  },
+  {
+   "date": "2026-12-09",
+   "bar": "postys",
+   "band": "Cameron Merrell",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Main Stage",
+   "source": "Posty's official music page https://postysbar.com/music/ (Wednesday 12/09/2026, Main Stage, 10:00 am)"
+  },
+  {
+   "date": "2026-12-09",
+   "bar": "postys",
+   "band": "Elijah Wise",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Main Stage",
+   "source": "Posty's official music page https://postysbar.com/music/ (Wednesday 12/09/2026, Main Stage, 2:00 pm)"
+  },
+  {
+   "date": "2026-12-09",
+   "bar": "postys",
+   "band": "Phillips Family Electric",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Main Stage",
+   "source": "Posty's official music page https://postysbar.com/music/ (Wednesday 12/09/2026, Main Stage, 6:00 pm)"
+  },
+  {
+   "date": "2026-12-09",
+   "bar": "postys",
+   "band": "Chase Ryan",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Main Stage",
+   "source": "Posty's official music page https://postysbar.com/music/ (Wednesday 12/09/2026, Main Stage, 10:00 pm)"
+  },
+  {
+   "date": "2026-12-09",
+   "bar": "aldeans",
+   "band": "Mitch Carter",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": "Rooftop Stage",
+   "source": "Jason Aldean's Kitchen + Rooftop official music page https://jasonaldeansbar.com/nashville/music/ (Wednesday 12/09/2026, Rooftop Stage, 11:00 am)"
+  },
+  {
+   "date": "2026-12-09",
+   "bar": "aldeans",
+   "band": "Tyler Barron",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Dining Stage",
+   "source": "Jason Aldean's Kitchen + Rooftop official music page https://jasonaldeansbar.com/nashville/music/ (Wednesday 12/09/2026, Dining Stage, 2:00 pm)"
+  },
+  {
+   "date": "2026-12-09",
+   "bar": "aldeans",
+   "band": "Matt Poling",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Rooftop Stage",
+   "source": "Jason Aldean's Kitchen + Rooftop official music page https://jasonaldeansbar.com/nashville/music/ (Wednesday 12/09/2026, Rooftop Stage, 2:00 pm)"
+  },
+  {
+   "date": "2026-12-09",
+   "bar": "aldeans",
+   "band": "Jara Ward",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Dining Stage",
+   "source": "Jason Aldean's Kitchen + Rooftop official music page https://jasonaldeansbar.com/nashville/music/ (Wednesday 12/09/2026, Dining Stage, 6:00 pm)"
+  },
+  {
+   "date": "2026-12-09",
+   "bar": "aldeans",
+   "band": "Shane Rivers Band",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Rooftop Stage",
+   "source": "Jason Aldean's Kitchen + Rooftop official music page https://jasonaldeansbar.com/nashville/music/ (Wednesday 12/09/2026, Rooftop Stage, 6:00 pm)"
+  },
+  {
+   "date": "2026-12-09",
+   "bar": "bellbottomsup",
+   "band": "Rob Carter",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": "Dining Stage",
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/ (Wednesday 12/09/2026, Dining Stage, 12:00 pm)"
+  },
+  {
+   "date": "2026-12-09",
+   "bar": "bellbottomsup",
+   "band": "Ariel McReynolds",
+   "start": "16:00",
+   "end": "19:00",
+   "stage": "Dining Stage",
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/ (Wednesday 12/09/2026, Dining Stage, 4:00 pm)"
+  },
+  {
+   "date": "2026-12-09",
+   "bar": "bellbottomsup",
+   "band": "Dominique Hutchinson",
+   "start": "20:00",
+   "end": "23:00",
+   "stage": "Dining Stage",
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/ (Wednesday 12/09/2026, Dining Stage, 8:00 pm)"
+  },
+  {
+   "date": "2026-12-09",
+   "bar": "casarosa",
+   "band": "Troy Woods",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": "First Floor",
+   "source": "Casa Rosa official music page https://casarosanashville.com/music/ (wednesday • December 9, 12 PM, FIRST FLOOR)"
+  },
+  {
+   "date": "2026-12-09",
+   "bar": "casarosa",
+   "band": "Heath Bennett",
+   "start": "16:00",
+   "end": "19:00",
+   "stage": "First Floor",
+   "source": "Casa Rosa official music page https://casarosanashville.com/music/ (wednesday • December 9, 4 PM, FIRST FLOOR)"
+  },
+  {
+   "date": "2026-12-09",
+   "bar": "casarosa",
+   "band": "Ryan Spencer",
+   "start": "20:00",
+   "end": "23:00",
+   "stage": "First Floor",
+   "source": "Casa Rosa official music page https://casarosanashville.com/music/ (wednesday • December 9, 8 PM, FIRST FLOOR)"
+  },
+  {
+   "date": "2026-12-09",
+   "bar": "luke32",
+   "band": "Zach Westcott",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": "Bank Floor Stage",
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/ (Dec 9, Bank Floor Stage, 11:00 AM)"
+  },
+  {
+   "date": "2026-12-09",
+   "bar": "luke32",
+   "band": "Ryan Ernest",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Bank Floor Stage",
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/ (Dec 9, Bank Floor Stage, 2:00 PM)"
+  },
+  {
+   "date": "2026-12-09",
+   "bar": "luke32",
+   "band": "The Beasley Brothers",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Bank Floor Stage",
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/ (Dec 9, Bank Floor Stage, 6:00 PM)"
+  },
+  {
+   "date": "2026-12-09",
+   "bar": "luke32",
+   "band": "Bobby McClendon",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Rooftop Stage",
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/ (Dec 9, Rooftop Stage, 6:00 PM)"
+  },
+  {
+   "date": "2026-12-09",
+   "bar": "luke32",
+   "band": "Nathan Wilson",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Bank Floor Stage",
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/ (Dec 9, Bank Floor Stage, 10:00 PM)"
   }
  ],
  "closures": [
