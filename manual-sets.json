@@ -40116,6 +40116,951 @@
    "end": "02:00",
    "stage": "Side Room",
    "source": "Honky Tonk School Rippy's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-10",
+   "bar": "honkytonkcentral",
+   "band": "Daniel Winfree",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Honky Tonk School Honky Tonk Central sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-10",
+   "bar": "honkytonkcentral",
+   "band": "Matt Drum tec",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School Honky Tonk Central sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-10",
+   "bar": "honkytonkcentral",
+   "band": "Jonny Grey",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Honky Tonk School Honky Tonk Central sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-11",
+   "bar": "honkytonkcentral",
+   "band": "Rod Janzen",
+   "start": "13:30",
+   "end": "18:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School Honky Tonk Central sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-11",
+   "bar": "honkytonkcentral",
+   "band": "Landon Lingerfelt band",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Honky Tonk School Honky Tonk Central sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-11",
+   "bar": "honkytonkcentral",
+   "band": "Matt Drum tec",
+   "start": "17:45",
+   "end": "22:00",
+   "stage": "3rd Floor",
+   "source": "Honky Tonk School Honky Tonk Central sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-11",
+   "bar": "honkytonkcentral",
+   "band": "Jenny Wynn",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School Honky Tonk Central sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-11",
+   "bar": "honkytonkcentral",
+   "band": "Brandon Pretty",
+   "start": "21:45",
+   "end": "02:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School Honky Tonk Central sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-11",
+   "bar": "honkytonkcentral",
+   "band": "Kiai",
+   "start": "21:45",
+   "end": "02:00",
+   "stage": "3rd Floor",
+   "source": "Honky Tonk School Honky Tonk Central sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-11",
+   "bar": "honkytonkcentral",
+   "band": "Jacob Martin",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Honky Tonk School Honky Tonk Central sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-12",
+   "bar": "honkytonkcentral",
+   "band": "Cameron band",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School Honky Tonk Central sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-12",
+   "bar": "honkytonkcentral",
+   "band": "Jinx",
+   "start": "13:30",
+   "end": "18:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School Honky Tonk Central sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-12",
+   "bar": "honkytonkcentral",
+   "band": "Patrick Kenny",
+   "start": "13:30",
+   "end": "18:00",
+   "stage": "3rd Floor",
+   "source": "Honky Tonk School Honky Tonk Central sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-12",
+   "bar": "honkytonkcentral",
+   "band": "Landon Lingerfelt band",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Honky Tonk School Honky Tonk Central sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-12",
+   "bar": "honkytonkcentral",
+   "band": "Brandon Pretty",
+   "start": "17:45",
+   "end": "22:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School Honky Tonk Central sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-12",
+   "bar": "honkytonkcentral",
+   "band": "Morgan Frazier",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Honky Tonk School Honky Tonk Central sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-12",
+   "bar": "honkytonkcentral",
+   "band": "Nate / Keira",
+   "start": "21:45",
+   "end": "02:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School Honky Tonk Central sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-12",
+   "bar": "honkytonkcentral",
+   "band": "Daniel Winfree",
+   "start": "21:45",
+   "end": "02:00",
+   "stage": "3rd Floor",
+   "source": "Honky Tonk School Honky Tonk Central sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-12",
+   "bar": "honkytonkcentral",
+   "band": "Pj",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Honky Tonk School Honky Tonk Central sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-13",
+   "bar": "honkytonkcentral",
+   "band": "Josh Sampson band",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Honky Tonk School Honky Tonk Central sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-13",
+   "bar": "honkytonkcentral",
+   "band": "Smitty",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School Honky Tonk Central sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-13",
+   "bar": "honkytonkcentral",
+   "band": "Landon Lingerfelt band",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Honky Tonk School Honky Tonk Central sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-13",
+   "bar": "honkytonkcentral",
+   "band": "Aiden Moore band",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School Honky Tonk Central sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-13",
+   "bar": "honkytonkcentral",
+   "band": "Chris Essex",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Honky Tonk School Honky Tonk Central sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-13",
+   "bar": "honkytonkcentral",
+   "band": "John Matthew",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School Honky Tonk Central sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-13",
+   "bar": "honkytonkcentral",
+   "band": "Pj",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Honky Tonk School Honky Tonk Central sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-10",
+   "bar": "kidrock",
+   "band": "Pierce White",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Honky Tonk School Kid Rock's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-10",
+   "bar": "kidrock",
+   "band": "Bridget Miozzi band",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School Kid Rock's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-10",
+   "bar": "kidrock",
+   "band": "Smitty",
+   "start": "13:30",
+   "end": "18:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School Kid Rock's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-10",
+   "bar": "kidrock",
+   "band": "Scott Collier",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Honky Tonk School Kid Rock's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-10",
+   "bar": "kidrock",
+   "band": "Rod Jansen",
+   "start": "17:45",
+   "end": "22:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School Kid Rock's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-10",
+   "bar": "kidrock",
+   "band": "Ricky Rioux",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School Kid Rock's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-10",
+   "bar": "kidrock",
+   "band": "John Stone",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Honky Tonk School Kid Rock's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-10",
+   "bar": "kidrock",
+   "band": "Jinx",
+   "start": "21:45",
+   "end": "02:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School Kid Rock's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-10",
+   "bar": "kidrock",
+   "band": "Brennan Hansen",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School Kid Rock's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-10",
+   "bar": "kidrock",
+   "band": "Mantz",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Honky Tonk School Kid Rock's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-11",
+   "bar": "kidrock",
+   "band": "Pierce White",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Honky Tonk School Kid Rock's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-11",
+   "bar": "kidrock",
+   "band": "Freel",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School Kid Rock's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-11",
+   "bar": "kidrock",
+   "band": "John Stone",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Honky Tonk School Kid Rock's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-11",
+   "bar": "kidrock",
+   "band": "Orio",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School Kid Rock's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-11",
+   "bar": "kidrock",
+   "band": "Thomas Deschamps",
+   "start": "17:45",
+   "end": "22:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School Kid Rock's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-11",
+   "bar": "kidrock",
+   "band": "Abby K",
+   "start": "17:45",
+   "end": "22:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School Kid Rock's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-11",
+   "bar": "kidrock",
+   "band": "Dean James",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Honky Tonk School Kid Rock's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-11",
+   "bar": "kidrock",
+   "band": "Marco / Olivia",
+   "start": "21:45",
+   "end": "02:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School Kid Rock's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-11",
+   "bar": "kidrock",
+   "band": "Lillie O'Hearn / Jeff Duke",
+   "start": "21:45",
+   "end": "02:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School Kid Rock's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-11",
+   "bar": "kidrock",
+   "band": "Mantz",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Honky Tonk School Kid Rock's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-12",
+   "bar": "kidrock",
+   "band": "Pierce White",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Honky Tonk School Kid Rock's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-12",
+   "bar": "kidrock",
+   "band": "Matt Drum tec",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School Kid Rock's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-12",
+   "bar": "kidrock",
+   "band": "Rob Fercenz",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School Kid Rock's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-12",
+   "bar": "kidrock",
+   "band": "John Stone",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Honky Tonk School Kid Rock's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-12",
+   "bar": "kidrock",
+   "band": "Abby K",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School Kid Rock's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-12",
+   "bar": "kidrock",
+   "band": "Orio",
+   "start": "17:45",
+   "end": "22:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School Kid Rock's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-12",
+   "bar": "kidrock",
+   "band": "Marie Wise-Hawkins",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School Kid Rock's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-12",
+   "bar": "kidrock",
+   "band": "Thomas Deschamps",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "3rd Floor",
+   "source": "Honky Tonk School Kid Rock's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-12",
+   "bar": "kidrock",
+   "band": "Dean James",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Honky Tonk School Kid Rock's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-12",
+   "bar": "kidrock",
+   "band": "Lillie O'Hearn / Jeff Duke",
+   "start": "21:45",
+   "end": "02:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School Kid Rock's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-12",
+   "bar": "kidrock",
+   "band": "Derek Allen",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School Kid Rock's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-12",
+   "bar": "kidrock",
+   "band": "Brennan Hansen",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "3rd Floor",
+   "source": "Honky Tonk School Kid Rock's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-13",
+   "bar": "kidrock",
+   "band": "Darren T",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Honky Tonk School Kid Rock's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-13",
+   "bar": "kidrock",
+   "band": "Freel",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School Kid Rock's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-13",
+   "bar": "kidrock",
+   "band": "Erik F",
+   "start": "13:30",
+   "end": "18:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School Kid Rock's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-13",
+   "bar": "kidrock",
+   "band": "Yankee Drawl",
+   "start": "17:45",
+   "end": "22:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School Kid Rock's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-13",
+   "bar": "kidrock",
+   "band": "Dean James",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Honky Tonk School Kid Rock's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-13",
+   "bar": "kidrock",
+   "band": "Marco / Olivia",
+   "start": "21:45",
+   "end": "02:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School Kid Rock's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-13",
+   "bar": "kidrock",
+   "band": "Mantz",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Honky Tonk School Kid Rock's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-10",
+   "bar": "tootsies",
+   "band": "Beth Garner",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Honky Tonk School Tootsie's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-10",
+   "bar": "tootsies",
+   "band": "Patrick band",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School Tootsie's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-10",
+   "bar": "tootsies",
+   "band": "Dexter",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School Tootsie's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-10",
+   "bar": "tootsies",
+   "band": "Anita Hill",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School Tootsie's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-10",
+   "bar": "tootsies",
+   "band": "Marie Wise-Hawkins",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School Tootsie's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-10",
+   "bar": "tootsies",
+   "band": "Jake Maurer",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Honky Tonk School Tootsie's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-10",
+   "bar": "tootsies",
+   "band": "Orio",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School Tootsie's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-10",
+   "bar": "tootsies",
+   "band": "Marco / Olivia",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School Tootsie's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-10",
+   "bar": "tootsies",
+   "band": "Derek Allen",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Honky Tonk School Tootsie's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-10",
+   "bar": "tootsies",
+   "band": "Clay / Molli",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School Tootsie's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-11",
+   "bar": "tootsies",
+   "band": "Thomas Scott band",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Honky Tonk School Tootsie's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-11",
+   "bar": "tootsies",
+   "band": "Bud band",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School Tootsie's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-11",
+   "bar": "tootsies",
+   "band": "Darren T",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School Tootsie's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-11",
+   "bar": "tootsies",
+   "band": "Jake Maurer",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Honky Tonk School Tootsie's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-11",
+   "bar": "tootsies",
+   "band": "Anita Hill",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School Tootsie's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-11",
+   "bar": "tootsies",
+   "band": "Marie Wise-Hawkins",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School Tootsie's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-11",
+   "bar": "tootsies",
+   "band": "David Ray",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Honky Tonk School Tootsie's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-11",
+   "bar": "tootsies",
+   "band": "Joey Falcone",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School Tootsie's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-11",
+   "bar": "tootsies",
+   "band": "Noah Johnson",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Honky Tonk School Tootsie's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-11",
+   "bar": "tootsies",
+   "band": "Morgan Ray",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School Tootsie's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-12",
+   "bar": "tootsies",
+   "band": "Thomas Scott band",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Honky Tonk School Tootsie's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-12",
+   "bar": "tootsies",
+   "band": "Dale band",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School Tootsie's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-12",
+   "bar": "tootsies",
+   "band": "Rod Janzen / Alexis",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School Tootsie's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-12",
+   "bar": "tootsies",
+   "band": "Darren T",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Honky Tonk School Tootsie's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-12",
+   "bar": "tootsies",
+   "band": "Anita Hill",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School Tootsie's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-12",
+   "bar": "tootsies",
+   "band": "Avery Franks",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School Tootsie's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-12",
+   "bar": "tootsies",
+   "band": "Jake Maurer",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Honky Tonk School Tootsie's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-12",
+   "bar": "tootsies",
+   "band": "Chris Essex",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School Tootsie's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-12",
+   "bar": "tootsies",
+   "band": "Noah Johnson",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Honky Tonk School Tootsie's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-12",
+   "bar": "tootsies",
+   "band": "Ricky Rioux",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School Tootsie's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-13",
+   "bar": "tootsies",
+   "band": "Marie Wise-Hawkins",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Honky Tonk School Tootsie's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-13",
+   "bar": "tootsies",
+   "band": "Macy Tabor",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School Tootsie's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-13",
+   "bar": "tootsies",
+   "band": "Bobby Jo",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School Tootsie's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-13",
+   "bar": "tootsies",
+   "band": "Micheal Pope",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School Tootsie's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-13",
+   "bar": "tootsies",
+   "band": "Jenny Wynn",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School Tootsie's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-13",
+   "bar": "tootsies",
+   "band": "David Ray",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Honky Tonk School Tootsie's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-13",
+   "bar": "tootsies",
+   "band": "Derek Allen",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School Tootsie's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-13",
+   "bar": "tootsies",
+   "band": "Joey Falcone",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School Tootsie's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-13",
+   "bar": "tootsies",
+   "band": "Noah Johnson",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Honky Tonk School Tootsie's sheet fetched Dec 10 2026; approved by Jules"
+  },
+  {
+   "date": "2026-12-13",
+   "bar": "tootsies",
+   "band": "Jacob Martin",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School Tootsie's sheet fetched Dec 10 2026; approved by Jules"
   }
  ],
  "closures": [
