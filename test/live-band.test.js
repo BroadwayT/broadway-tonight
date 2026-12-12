@@ -76,3 +76,11 @@ test('Posty today keeps the four live bands and hides the three DJs', () => {
     'No Good Deed Band'
   ]);
 });
+
+test('craft nights are not live bands, real bands with similar words still are', () => {
+  const LB = require('../public/live-band.js');
+  assert.equal(LB.isNonBand('Paint Your Pet Christmas Craft Night'), true);
+  assert.equal(LB.isNonBand({ band: 'Holiday Craft Night' }), true);
+  assert.equal(LB.isNonBand('Paint the Town Band'), false);
+  assert.equal(LB.isLiveBand('Paint Your Pet Christmas Craft Night'), false);
+});

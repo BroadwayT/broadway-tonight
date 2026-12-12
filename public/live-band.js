@@ -38,6 +38,8 @@
     if (/\bkaraoke\b/.test(n)) return true;
     if (/\btrivia\b/.test(n)) return true;
     if (/\bhome game\b/.test(n)) return true;
+    // Craft and art nights (e.g. Acme's "Paint Your Pet Christmas Craft Night") are not live bands.
+    if (/\bcraft night\b|\bpaint your pet\b|\bpaint (&|and) sip\b|\bpaint night\b/.test(n)) return true;
     return false;
   }
 
