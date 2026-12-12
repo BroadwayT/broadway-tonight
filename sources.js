@@ -56,7 +56,7 @@ const plus3=t=>{const [h,m]=t.split(':').map(Number);return String((h+3)%24).pad
 const ctParts=ms=>{const f=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Chicago',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date(ms));const g=k=>f.find(x=>x.type===k).value;return {date:`${g('year')}-${g('month')}-${g('day')}`,time:`${g('hour')}:${g('minute')}`};};
 const nightOfMs=ms=>ctParts(ms-3*3600e3).date;
 const TIME='(\\d{1,2}(?::\\d{2})?\\s?[AaPp]\\.?[Mm]\\.?)';
-const NONMUSIC=/watch party|pilates|yoga|line danc|trivia|bingo|closed|private event|comedy|one man show/i;
+const NONMUSIC=/watch party|pilates|yoga|line danc|trivia|bingo|closed|private event|comedy|one man show|craft night|paint your pet|paint (&|and) sip|paint night/i;
 // Sources flagged skipDJ (Ole Red Nashville, Whiskey Row) list DJs beside the bands; those are not live-band sets.
 const DJ=/\bDJ\b/i;
 const keepAct=(src,e)=>!(src.skipDJ&&DJ.test((e.raw||'')+' '+e.name));
