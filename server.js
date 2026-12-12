@@ -191,6 +191,19 @@ app.use((req,res,next)=>{
  if(req.path==='/api/collect'||req.path==='/api/stats'||req.path==='/stats'||req.path==='/api/subscribers.csv'||req.path==='/unsubscribe'||req.path==='/privacy')return next();
  let d=req.cookies.device_id;if(!d){d=crypto.randomUUID();res.cookie('device_id',d,{maxAge:365*864e5,httpOnly:true,sameSite:'lax'});}req.deviceId=d;
  req.ipHash=crypto.createHash('sha256').update(String(req.ip)).digest('hex');next();}); // raw IP never stored
+// ---- SEO: robots, sitemap, server-rendered head + JSON-LD + noscript lineup (no visible UI change) ----
+const SEO=require('./seo');
+const INDEX_HTML=path.join(__dirname,'public','index.html');
+const seoBars=()=>db.prepare('SELECT id,name,address FROM bars').all().sort((a,b)=>(BARS.STREET_ORDER[a.id]||99)-(BARS.STREET_ORDER[b.id]||99));
+function seoSetsByBar(date,barId){
+ const rows=barId?db.prepare('SELECT s.*,bd.name band FROM sets s JOIN bands bd ON bd.id=s.band_id WHERE s.date=? AND s.bar_id=?').all(date,barId)
+  :db.prepare('SELECT s.*,bd.name band FROM sets s JOIN bands bd ON bd.id=s.band_id WHERE s.date=?').all(date);
+ const by={};for(const r of rows){if(!LB.isLiveBand(r))continue;(by[r.bar_id]=by[r.bar_id]||[]).push(r);}
+ for(const k of Object.keys(by))by[k].sort((a,b)=>nightKey(a.set_start)-nightKey(b.set_start));
+ return by;}
+app.get('/robots.txt',(q,r)=>{r.type('text/plain').send(SEO.robotsTxt());});
+app.get('/sitemap.xml',(q,r)=>{r.set('Content-Type','application/xml; charset=utf-8').send(SEO.sitemapXml(seoBars(),nightNow()));});
+app.get(['/','/index.html'],(q,r,next)=>{try{const night=nightNow();const html=SEO.renderHome(fs.readFileSync(INDEX_HTML,'utf8'),{bars:seoBars(),byBar:seoSetsByBar(night),night});r.set('Cache-Control','no-cache').type('html').send(html);}catch(e){console.error('seo home',e.message);next();}});
 app.use(express.static(path.join(__dirname,'public'),{setHeaders(res,filePath){if(path.basename(filePath)==='sw.js'){res.set('Cache-Control','no-cache');res.set('Service-Worker-Allowed','/');}}}));
 app.get('/api/lineup',(req,res)=>{const date=(!req.query.date||req.query.date==='today')?nightNow():req.query.date;
  const rows=orderLineup(db.prepare(`SELECT s.*,b.name bar,bd.name band FROM sets s JOIN bars b ON b.id=s.bar_id JOIN bands bd ON bd.id=s.band_id WHERE s.date=? ORDER BY b.name,s.set_start`).all(date));
@@ -347,7 +360,11 @@ app.get('/api/band/:slug',(q,r)=>{const p=TIPS.bandPage(q.params.slug);if(!p)ret
 const tipcard=async(q,r)=>{try{if(!TIPS.bandBySlug(q.params.slug))return r.status(404).json({error:'unknown band'});r.type('application/pdf');r.set('Content-Disposition',`inline; filename="tipcard-${q.params.slug}${q.query.layout==='small'?'-4up':''}.pdf"`);await TIPS.tipCardPdf(q.params.slug,q.query.layout==='small'?'small':'letter',r);}catch(e){if(!r.headersSent)r.status(e.code||500).json({error:e.message});}};
 app.get('/band/:slug/tipcard.pdf',tipcard);
 app.get('/bar/underground',(q,r)=>r.redirect(302,'/'));
-app.get('/bar/:id',(q,r)=>r.sendFile(path.join(__dirname,'public','index.html')));
+app.get('/bar/:id',(q,r)=>{
+ const id=q.params.id,bar=db.prepare('SELECT id,name,address FROM bars WHERE id=?').get(id);
+ if(!bar)return r.sendFile(INDEX_HTML);
+ try{const night=nightNow();const html=SEO.renderBar(fs.readFileSync(INDEX_HTML,'utf8'),{bar,bars:seoBars(),sets:seoSetsByBar(night,id)[id]||[],night});r.set('Cache-Control','no-cache').type('html').send(html);}
+ catch(e){console.error('seo bar',e.message);r.sendFile(INDEX_HTML);}});
 const ADMIN_KEY=process.env.ADMIN_KEY||'';
 app.use('/api/admin',(q,r,n)=>{const k=String(q.get('x-admin-key')||q.query.key||'');const ok=ADMIN_KEY&&k.length===ADMIN_KEY.length&&crypto.timingSafeEqual(Buffer.from(k),Buffer.from(ADMIN_KEY));if(!ok)return r.status(401).json({error:'unauthorized'});n();});
 app.get('/api/picks',(q,r)=>r.json(publicPicks()));
