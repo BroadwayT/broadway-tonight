@@ -256,7 +256,9 @@ details.earlier[open] summary:before{content:"▾ "}
 .walk-bar b{font-size:13px;line-height:1.2;font-weight:700;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;flex:1;min-width:0}
 .walk-addr{font-size:10px;color:var(--muted);margin-top:2px;letter-spacing:.02em}
 .walk-act{margin-top:7px;padding-top:7px;border-top:1px solid var(--line);min-width:0}
-.walk-addr+.walk-act{border-top:0;padding-top:0}
+.walk-addr-row+.walk-act{border-top:0;padding-top:0}
+.walk-addr-row{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:3px;min-width:0}
+.walk-addr-row .walk-addr{margin-top:0;min-width:0;overflow-wrap:anywhere}
 .walk-band{font-size:13px;font-weight:700;line-height:1.25;color:var(--text);overflow-wrap:anywhere}
 .walk-card.live .walk-band{color:#fff}
 .walk-meta{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px;align-items:center;min-width:0}
@@ -270,6 +272,32 @@ details.earlier[open] summary:before{content:"▾ "}
 .walk-near{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 12px}
 .walk-near .walk-addr{color:var(--neon2);opacity:.85}
 .walk-empty{color:var(--muted);font-size:11px;text-align:center;padding:10px 0;font-style:italic}
+.walk-pills{display:flex;gap:6px;margin:0 0 8px;overflow-x:auto;scrollbar-width:none}
+.walk-pills::-webkit-scrollbar{display:none}
+.walk-pill{flex:1 0 auto;min-height:34px;padding:6px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);color:var(--text);font:700 12px/1 "DM Sans",system-ui,sans-serif;letter-spacing:.04em;cursor:pointer;touch-action:manipulation;white-space:nowrap}
+.walk-pill.on{background:var(--neon);border-color:var(--neon);color:#fff;box-shadow:0 0 12px rgba(255,45,149,.45)}
+.walk-pill.f.on{background:rgba(255,214,10,.16);border-color:var(--neon2);color:var(--neon2);box-shadow:0 0 10px rgba(255,214,10,.25)}
+.walk-clock.ahead{background:rgba(255,214,10,.12);border-color:rgba(255,214,10,.5)}
+.walk-clock.ahead .pulse{background:var(--neon2);box-shadow:0 0 8px var(--neon2);animation:none}
+.walk-filter-note{font-size:12px;color:var(--muted);margin:0 0 6px;line-height:1.35}
+.walk-filter-note b{color:var(--neon2)}
+.walk-none{background:var(--card);border:1px dashed rgba(255,214,10,.35);border-radius:12px;padding:14px;text-align:center;color:var(--muted);font-size:13px;line-height:1.5;margin:6px 0 12px}
+.walk-none b{color:var(--text)}
+.walk-none button{background:none;border:0;color:var(--neon);font:700 13px "DM Sans",sans-serif;text-decoration:underline;padding:0;cursor:pointer}
+.walk-plan{flex-shrink:0;border:1px solid rgba(255,214,10,.45);background:rgba(255,214,10,.08);color:var(--neon2);border-radius:999px;font:700 10px/1 "DM Sans",sans-serif;padding:5px 7px;cursor:pointer;touch-action:manipulation;white-space:nowrap}
+.walk-plan.on{background:var(--neon2);color:#07060a;border-color:var(--neon2)}
+.walk-prog{height:3px;border-radius:3px;background:rgba(255,255,255,.1);margin-top:5px;overflow:hidden}
+.walk-prog i{display:block;height:100%;border-radius:3px;background:linear-gradient(90deg,var(--neon),#ff8fc8);box-shadow:0 0 6px var(--neon)}
+.walk-confirmed{display:inline-block;margin-top:3px;font-size:9.5px;font-weight:700;letter-spacing:.04em;color:#ff8fc8;white-space:nowrap}
+.walk-ok{color:#ff8fc8;font-weight:800}
+.walk-act.hl .walk-tag{background:rgba(255,214,10,.28);border-color:var(--neon2)}
+.walk-act.hl .walk-band{text-shadow:0 0 8px rgba(255,214,10,.35)}
+.plan-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px}
+.plan-head .title{margin-bottom:0}
+.plan-share{border:1px solid var(--neon);background:rgba(255,45,149,.16);color:#fff;border-radius:999px;font:700 11px/1 "DM Sans",sans-serif;padding:7px 11px;cursor:pointer;white-space:nowrap}
+#nightCardSheet .sheet{max-width:430px;width:100%}
+#nightCardDl{text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+#nightCardImg{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line);margin:4px 0 12px}
 .search-wrap{margin:0 12px 10px}
 .search-wrap input{
   width:100%;min-height:var(--tap);border-radius:14px;border:1px solid var(--line);
@@ -424,8 +452,17 @@ details.earlier[open] summary:before{content:"▾ "}
 <div id="toast"></div>
 
 <div class="plan-bar" id="planBar">
-  <div class="title">Tonight plan · max 3</div>
+  <div class="plan-head"><div class="title">Tonight plan · max 3</div><button type="button" class="plan-share" id="shareNightBtn" onclick="shareNightCard()">Share Night Card</button></div>
   <div class="plan-chips" id="planChips"></div>
+</div>
+
+<div class="sheet-bg" id="nightCardSheet" role="dialog" aria-modal="true" aria-labelledby="nightCardTitle" onclick="if(event.target===this)this.classList.remove('on')">
+  <div class="sheet">
+    <h3 id="nightCardTitle">My Broadway Night</h3>
+    <div class="hint">Saved to your downloads. Press and hold the card to save or share it.</div>
+    <img id="nightCardImg" alt="My Broadway Night card">
+    <div class="btn-row"><a class="btn primary" id="nightCardDl" download="my-broadway-night.png" href="#">Download PNG</a><button type="button" class="btn" onclick="document.getElementById('nightCardSheet').classList.remove('on')">Close</button></div>
+  </div>
 </div>
 
 <div class="sheet-bg" id="tipSheet" role="dialog" aria-modal="true" aria-labelledby="tipTitle" onclick="if(event.target===this)this.classList.remove('on')">
@@ -625,7 +662,7 @@ function vibeHtml(list, amplify){
 }
 
 function getPlan(){try{return JSON.parse(localStorage.getItem(PLAN_KEY)||'[]')}catch(e){return []}}
-function setPlan(arr){localStorage.setItem(PLAN_KEY,JSON.stringify(arr.slice(0,3)));renderPlan();}
+function setPlan(arr){localStorage.setItem(PLAN_KEY,JSON.stringify(arr.slice(0,3)));renderPlan();if(typeof renderWalk==='function')renderWalk();}
 function inPlan(id){return getPlan().some(x=>x.id===id)}
 function jsStr(s){return String(s||'').replace(/\\/g,'\\\\').replace(/'/g,"\\'");}
 function togglePlan(id,name){
@@ -642,7 +679,7 @@ function renderPlan(){
   const p=getPlan();const bar=$('#planBar');
   if(!p.length){bar.classList.remove('on');document.body.style.paddingBottom=`calc(var(--nav-h) + var(--safe-b) + 16px)`;return;}
   bar.classList.add('on');
-  document.body.style.paddingBottom=`calc(var(--nav-h) + var(--safe-b) + 88px)`;
+  document.body.style.paddingBottom=`calc(var(--nav-h) + var(--safe-b) + 104px)`;
   $('#planChips').innerHTML=p.map(x=>`
     <span class="plan-chip"><a href="/bar/${encodeURIComponent(x.id)}" onclick="event.preventDefault();openBar('${x.id}')" style="color:inherit;text-decoration:none">${esc(x.name)}</a>
     <button type="button" aria-label="Remove" onclick="togglePlan('${x.id}','${jsStr(x.name)}')">×</button></span>`).join('');
@@ -785,55 +822,151 @@ async function nowPlaying(){
     </div>`).join('');
 }
 
-let walkData=null,walkSets=[];
+let walkData=null,walkSets=[],walkSlot='now',walkFilter='all';
 const WALK_NAMES={kidrock:"Kid Rock's Big Ass Honky Tonk",thisbar:"Morgan Wallen's This Bar",aldeans:"Jason Aldean's Kitchen + Rooftop",bellbottomsup:"Lainey Wilson's Bell Bottoms Up",goodnight:"Jelly Roll's Goodnight Nashville",redneckriviera:"John Rich's Redneck Riviera",flp:"Garth Brooks' Friends in Low Places",boogiebar:"Hank Jr.'s Boogie Bar",margaritaville:"Margaritaville",olered:"Ole Red",wildhorse:"Luke Combs' Category 10"};
 // Chief's Tavern - 1st Floor -> 1st Floor so the tag stays short on a phone; the full stage name stays in the title.
 function walkStage(st){const t=String(st||'').trim();const parts=t.split(/\s[\u2013\u2014-]\s/);return parts.length>1?parts[parts.length-1]:t;}
+function walkSetsFor(id){return walkSets.filter(s=>s.bar_id===id);}
+const confirmedBadge='<span class="walk-confirmed" title="Confirmed by the artist">✓ Artist Confirmed</span>';
 function walkCard(x,hm,near){
-  const st=BroadwayWalk.barStatus(walkSets.filter(s=>s.bar_id===x.barId),hm);
+  const st=BroadwayWalk.barStatus(walkSetsFor(x.barId),hm);
+  const isNow=walkSlot==='now';
   const cls=st.state==='live'?'live':st.state==='music'?'music':(st.state==='done'||st.state==='none')?'quiet':'';
   const name=WALK_NAMES[x.barId]||x.name;
   const where=near?x.address:(x.place&&x.place.number?x.place.number+' Broadway':x.address);
+  const planned=inPlan(x.barId);
   let body='';
   if(st.live.length){
-    body=st.live.map(a=>`<div class="walk-act"><div class="walk-band">${esc(a.band)}</div><div class="walk-meta">${a.stage?`<span class="walk-tag" title="${esc(a.stage)}">${esc(walkStage(a.stage))}</span>`:''}<span class="walk-left">${esc(a.left)}</span>${a.engaged?'<span class="walk-star">★ BT</span>':''}</div></div>`).join('');
+    body=st.live.map(a=>`<div class="walk-act${walkFilter==='rooftops'&&a.roof?' hl':''}${walkFilter==='picks'&&a.confirmed?' hl':''}"><div class="walk-band">${esc(a.band)}</div>${a.confirmed?confirmedBadge:''}<div class="walk-meta">${a.stage?`<span class="walk-tag" title="${esc(a.stage)}">${esc(walkStage(a.stage))}</span>`:''}<span class="walk-left">${isNow?esc(a.left):esc(TimeFmt.formatRange(a.set_start,a.set_end))}</span></div>${isNow&&a.pct!=null?`<div class="walk-prog" role="progressbar" aria-label="Set progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${a.pct}"><i style="width:${a.pct}%"></i></div>`:''}</div>`).join('');
   }else if(st.state==='music'){
-    body='<div class="walk-state"><span class="walk-live-dot" style="background:var(--neon2);box-shadow:0 0 8px var(--neon2)"></span>Live music now</div>';
+    body='<div class="walk-state"><span class="walk-live-dot" style="background:var(--neon2);box-shadow:0 0 8px var(--neon2)"></span>'+(isNow?'Live music now':'Live music')+'</div>';
   }else if(st.state==='later'){
     body=st.next?'':'<div class="walk-state dim">Live music later</div>';
   }else if(st.state==='done'){
-    body='<div class="walk-state dim">Done for tonight</div>';
+    body='<div class="walk-state dim">'+(isNow?'Done for tonight':'Done by then')+'</div>';
   }else{
     body='<div class="walk-state dim">Set times not posted yet</div>';
   }
-  const next=st.next?`<div class="walk-next">Next ${esc(st.next.time)}: <b>${esc(st.next.band)}</b>${st.next.stage?` · ${esc(walkStage(st.next.stage))}`:''}</div>`:'';
-  return `<div class="walk-card ${cls}" role="link" tabindex="0" onclick="openBar('${x.barId}')" onkeydown="if(event.key==='Enter')openBar('${x.barId}')">
-    <div class="walk-bar">${st.state==='live'?'<span class="walk-live-dot" style="margin-top:4px" title="On stage now"></span>':''}<b title="${esc(x.name)}">${esc(name)}</b></div>
-    <div class="walk-addr">${esc(where)}</div>${body}${next}</div>`;
+  const next=st.next?`<div class="walk-next">Next ${esc(st.next.time)}: <b>${esc(st.next.band)}</b>${st.next.confirmed?' <span class="walk-ok" title="Artist Confirmed">✓</span>':''}${st.next.stage?` · ${esc(walkStage(st.next.stage))}`:''}</div>`:'';
+  return `<div class="walk-card ${cls}" data-bar="${x.barId}" role="link" tabindex="0" onclick="openBar('${x.barId}')" onkeydown="if(event.key==='Enter'&&event.target===this)openBar('${x.barId}')">
+    <div class="walk-bar">${st.state==='live'?'<span class="walk-live-dot" style="margin-top:4px" title="On stage"></span>':''}<b title="${esc(x.name)}">${esc(name)}</b></div>
+    <div class="walk-addr-row"><span class="walk-addr">${esc(where)}</span><button type="button" class="walk-plan${planned?' on':''}" aria-pressed="${planned}" onclick="event.stopPropagation();walkPlan('${x.barId}')">${planned?'✓ Planned':'+ Plan'}</button></div>${body}${next}</div>`;
 }
+function walkPlan(id){
+  const b=(walkData&&walkData.bars||[]).find(x=>x.barId===id);
+  togglePlan(id,b?b.name:id);
+  renderWalk();
+}
+function setWalkSlot(k){walkSlot=k;renderWalk();}
+function setWalkFilter(k){walkFilter=k;renderWalk();}
+function walkHm(){return BroadwayWalk.slotTime(walkSlot,BroadwayWalk.ctClock(new Date()));}
 function renderWalk(){
   if(!walkData)return;
-  const hm=BroadwayWalk.ctClock(new Date());
-  const L=BroadwayWalk.layout(walkData.bars||[]);
+  const nowHm=BroadwayWalk.ctClock(new Date());
+  const hm=BroadwayWalk.slotTime(walkSlot,nowHm);
+  const bars=walkData.bars||[];
+  const byBar={};for(const s of walkSets)(byBar[s.bar_id]=byBar[s.bar_id]||[]).push(s);
+  const F=BroadwayWalk.filterBars(bars,byBar,hm,walkFilter);
+  const L=BroadwayWalk.layout(bars.filter(b=>F.ids.has(b.barId)));
   let liveBands=0,liveBars=0;
-  for(const b of walkData.bars||[]){const st=BroadwayWalk.barStatus(walkSets.filter(s=>s.bar_id===b.barId),hm);if(st.live.length){liveBars++;liveBands+=st.live.length;}}
+  for(const b of bars){const st=BroadwayWalk.barStatus(byBar[b.barId]||[],hm);if(st.live.length){liveBars++;liveBands+=st.live.length;}}
+  const at=walkSlot==='now'?'right now':'at '+TimeFmt.formatTime(hm);
   const col=(list)=>list.length?list.map(x=>walkCard(x,hm,false)).join(''):'<div class="walk-empty">—</div>';
   const blocks=L.blocks.map(b=>`<div class="walk-block"><div class="walk-ave"><span>${esc(b.label)}</span>${b.sub?`<em>${esc(b.sub)}</em>`:''}</div>
     <div class="walk-grid"><div class="walk-col">${col(b.north)}</div><div class="walk-col">${col(b.south)}</div></div></div>`).join('');
   const near=L.nearby.bars.length?`<div class="walk-block"><div class="walk-ave"><span>${esc(L.nearby.label)}</span><em>${esc(L.nearby.sub)}</em></div>
     <div class="walk-near">${L.nearby.bars.map(x=>walkCard(x,hm,true)).join('')}</div></div>`:'';
+  const slotPills=BroadwayWalk.SLOTS.map(s=>`<button type="button" class="walk-pill${walkSlot===s.key?' on':''}" data-slot="${s.key}" aria-pressed="${walkSlot===s.key}" onclick="setWalkSlot('${s.key}')">${esc(s.label)}</button>`).join('');
+  const filterPills=BroadwayWalk.FILTERS.map(f=>`<button type="button" class="walk-pill f${walkFilter===f.key?' on':''}" data-filter="${f.key}" aria-pressed="${walkFilter===f.key}" onclick="setWalkFilter('${f.key}')">${f.key==='picks'?'✓ ':''}${esc(f.label)}</button>`).join('');
+  const what=walkFilter==='rooftops'?'rooftop & upstairs':walkFilter==='picks'?'Artist Confirmed':'';
+  let note='';
+  if(walkFilter!=='all'){
+    const n=F.ids.size;
+    if(F.mode==='slot')note=`<b>${n} bar${n===1?'':'s'}</b> with ${what} sets ${at}`;
+    else if(F.mode==='tonight')note=`No ${what} sets ${at} · showing <b>${n} bar${n===1?'':'s'}</b> with them later tonight`;
+  }
+  const empty=walkFilter!=='all'&&F.mode==='none'?`<div class="walk-none"><b>No ${what} sets posted tonight yet.</b><br>Check back soon, or <button type="button" onclick="setWalkFilter('all')">see every bar</button>.</div>`:'';
   $('#street').innerHTML=`<div class="walk">
-    <div class="walk-top"><span class="walk-clock"><span class="pulse"></span>LIVE · ${esc(TimeFmt.formatTime(hm))} CT</span>
-    <span class="walk-count"><b>${liveBands} band${liveBands===1?'':'s'}</b> on stage at ${liveBars} bar${liveBars===1?'':'s'}</span></div>
+    <div class="walk-top"><span class="walk-clock${walkSlot==='now'?'':' ahead'}" id="walkClock"><span class="pulse"></span>${esc(BroadwayWalk.slotBadge(walkSlot,nowHm))}</span>
+    <span class="walk-count"><b>${liveBands} band${liveBands===1?'':'s'}</b> on stage at ${liveBars} bar${liveBars===1?'':'s'} ${walkSlot==='now'?'':esc(at)}</span></div>
+    <div class="walk-pills" role="group" aria-label="Time of night">${slotPills}</div>
+    <div class="walk-pills" role="group" aria-label="Filter">${filterPills}</div>
+    ${note?`<div class="walk-filter-note" id="walkFilterNote">${note}</div>`:''}
     <div class="walk-sides"><div>North Side<small>Ryman side · even #s</small></div><div>South Side<small>Arena side · odd #s</small></div></div>
-    ${blocks}${near}</div>`;
+    ${empty}${blocks}${near}</div>`;
 }
 async function street(){
   const [d,lu]=await Promise.all([j('/api/street'),j('/api/lineup?date=today').catch(()=>({sets:[]}))]);
   streetCache=d;walkData=d;walkSets=(lu&&lu.sets)||[];
   renderWalk();
 }
-setInterval(renderWalk,30000);
+setInterval(()=>{if(walkSlot==='now')renderWalk();},30000);
+
+// ---- My Broadway Night share card (client-side canvas PNG) ----
+function nightStops(){
+  const hm=walkHm();
+  return getPlan().map(p=>{
+    const bar=(walkData&&walkData.bars||[]).find(b=>b.barId===p.id);
+    const stop=BroadwayWalk.planStop(walkSetsFor(p.id),hm);
+    return {id:p.id,bar:(bar&&bar.name)||p.name,stop};
+  }).sort((a,b)=>(a.stop?BroadwayWalk.nightMin(a.stop.set_start):9999)-(b.stop?BroadwayWalk.nightMin(b.stop.set_start):9999));
+}
+function cardWrap(ctx,text,maxW){const words=String(text||'').split(/\s+/);const lines=[];let cur='';for(const w of words){const t=cur?cur+' '+w:w;if(ctx.measureText(t).width>maxW&&cur){lines.push(cur);cur=w;}else cur=t;}if(cur)lines.push(cur);return lines;}
+async function drawNightCard(){
+  try{await Promise.all([document.fonts.load('120px "Bebas Neue"'),document.fonts.load('700 40px "DM Sans"'),document.fonts.load('400 30px "DM Sans"')]);}catch(e){}
+  const W=1080,H=1350,c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');
+  const g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,'#1a0b1f');g.addColorStop(.45,'#0c0812');g.addColorStop(1,'#07060a');x.fillStyle=g;x.fillRect(0,0,W,H);
+  const glow=x.createRadialGradient(W*.85,90,10,W*.85,90,560);glow.addColorStop(0,'rgba(255,45,149,.38)');glow.addColorStop(1,'rgba(255,45,149,0)');x.fillStyle=glow;x.fillRect(0,0,W,H);
+  x.strokeStyle='rgba(255,45,149,.85)';x.lineWidth=6;x.shadowColor='#ff2d95';x.shadowBlur=24;x.strokeRect(36,36,W-72,H-72);x.shadowBlur=0;
+  x.fillStyle='#ffd60a';x.font='700 30px "DM Sans", sans-serif';x.textBaseline='alphabetic';
+  x.fillText('BROADWAY TONIGHT',90,140);
+  x.fillStyle='#f7f2ea';x.font='132px "Bebas Neue", Impact, sans-serif';x.shadowColor='rgba(255,45,149,.9)';x.shadowBlur=30;
+  x.fillText('MY BROADWAY NIGHT',86,262);x.shadowBlur=0;
+  const date=nightLabel(walkData&&walkData.date)||'';
+  x.fillStyle='#9a91a8';x.font='400 36px "DM Sans", sans-serif';x.fillText(date+' · Lower Broadway, Nashville',90,318);
+  const stops=nightStops();let y=372;const footerTop=H-210,gap=22;
+  const measure=(s,maxLines)=>{const st=s.stop;x.font='700 44px "DM Sans", sans-serif';const bl=cardWrap(x,st?st.band:'Live music all night',W-330);const lines=bl.slice(0,maxLines);if(bl.length>maxLines){let l=lines[maxLines-1];while(l.length>1&&x.measureText(l+'…').width>W-330)l=l.slice(0,-1);lines[maxLines-1]=l+'…';}const tag=!!(st&&(st.stage||st.confirmed));return {lines,tag,h:52+50*lines.length+42+(tag?58:0)+30};};
+  let maxLines=2;let ms=stops.map(s=>measure(s,maxLines));
+  if(ms.reduce((t,m)=>t+m.h+gap,0)>footerTop-y){maxLines=1;ms=stops.map(s=>measure(s,maxLines));}
+  stops.forEach((s,i)=>{
+    const top=y,m=ms[i],h=m.h,st=s.stop;
+    x.fillStyle='rgba(255,255,255,.05)';x.strokeStyle='rgba(255,214,10,.35)';x.lineWidth=2;
+    x.beginPath();if(x.roundRect)x.roundRect(80,top,W-160,h,28);else x.rect(80,top,W-160,h);x.fill();x.stroke();
+    x.fillStyle='#ff2d95';x.beginPath();x.arc(150,top+62,36,0,Math.PI*2);x.fill();
+    x.fillStyle='#fff';x.font='60px "Bebas Neue", Impact, sans-serif';x.textAlign='center';x.fillText(String(i+1),150,top+83);x.textAlign='left';
+    x.fillStyle='#ffd60a';x.font='700 32px "DM Sans", sans-serif';
+    x.fillText(st?TimeFmt.formatRange(st.set_start,st.set_end)+' CT':'Live music',215,top+60);
+    x.fillStyle='#ffffff';x.font='700 44px "DM Sans", sans-serif';
+    m.lines.forEach((l,k)=>x.fillText(l,215,top+60+50*(k+1)));
+    let by=top+60+50*m.lines.length+42;
+    x.fillStyle='#c9c1d6';x.font='400 31px "DM Sans", sans-serif';
+    x.fillText(cardWrap(x,s.bar,W-330)[0],215,by);
+    let tx=215;const ty=by+18;
+    if(st&&st.stage){const label=walkStage(st.stage).toUpperCase();x.font='700 24px "DM Sans", sans-serif';const tw=x.measureText(label).width+36;x.fillStyle='rgba(255,214,10,.14)';x.strokeStyle='rgba(255,214,10,.5)';x.beginPath();if(x.roundRect)x.roundRect(tx,ty,tw,40,20);else x.rect(tx,ty,tw,40);x.fill();x.stroke();x.fillStyle='#ffd60a';x.fillText(label,tx+18,ty+29);tx+=tw+14;}
+    if(st&&st.confirmed){x.font='700 24px "DM Sans", sans-serif';x.fillStyle='#ff6fb7';x.fillText('✓ ARTIST CONFIRMED',tx,ty+29);}
+    y+=h+gap;
+  });
+  if(!stops.length){x.fillStyle='#9a91a8';x.font='400 36px "DM Sans", sans-serif';x.fillText('Add stops with + Plan on the Broadway Walk.',90,y+40);}
+  x.fillStyle='#9a91a8';x.font='400 30px "DM Sans", sans-serif';x.fillText('Every bar on Broadway is a good time. Find a band you love:',90,H-148);
+  x.fillStyle='#ff2d95';x.font='92px "Bebas Neue", Impact, sans-serif';x.shadowColor='rgba(255,45,149,.8)';x.shadowBlur=18;x.fillText('broadwaytonightnash.com',88,H-70);x.shadowBlur=0;
+  return c;
+}
+async function shareNightCard(){
+  if(!getPlan().length){toast('Add a stop with + Plan first');return;}
+  if(!walkData)await street();
+  const c=await drawNightCard();
+  const url=c.toDataURL('image/png');window.__lastNightCard=url;
+  const blob=await new Promise(r=>c.toBlob(r,'image/png'));
+  const file=blob&&typeof File==='function'?new File([blob],'my-broadway-night.png',{type:'image/png'}):null;
+  try{
+    if(file&&navigator.canShare&&navigator.canShare({files:[file]})&&navigator.share){
+      await navigator.share({files:[file],title:'My Broadway Night',text:'My Broadway night · broadwaytonightnash.com'});
+      return;
+    }
+  }catch(e){if(e&&e.name==='AbortError')return;}
+  const a=document.createElement('a');a.href=url;a.download='my-broadway-night.png';document.body.appendChild(a);a.click();a.remove();
+  $('#nightCardImg').src=url;$('#nightCardDl').href=url;$('#nightCardSheet').classList.add('on');
+}
 
 async function featured(){
   const f=await j('/api/featured');

@@ -1,6 +1,6 @@
 // Broadway Walk: place each bar on its Lower Broadway block and side, and work out
-// who is on stage right now, how long is left, and who is up next. Shared by the
-// client and the tests. Even street numbers on Broadway are the North Side (Ryman
+// who is on stage at a given Central time, how long is left, and who is up next. Shared by
+// the client and the tests. Even street numbers on Broadway are the North Side (Ryman
 // side), odd numbers are the South Side. 100s = 1st-2nd Ave, 200s = 2nd-3rd, etc.
 (function (root, factory) {
   const api = factory(root);
@@ -16,6 +16,19 @@
     { key: 'b4', label: '4TH \u2013 5TH AVE', sub: 'Ryman end' }
   ];
   const NEARBY = { key: 'nearby', label: '5TH AVE & NEARBY', sub: 'Just off Broadway' };
+  // Time-of-night switcher. "now" follows the live Central clock.
+  const SLOTS = [
+    { key: 'now', label: 'Now', hm: null },
+    { key: '8pm', label: '8 PM', hm: '20:00' },
+    { key: '10pm', label: '10 PM', hm: '22:00' },
+    { key: 'late', label: 'Late', hm: '23:30' }
+  ];
+  const FILTERS = [
+    { key: 'all', label: 'All' },
+    { key: 'rooftops', label: 'Rooftops' },
+    { key: 'picks', label: 'Artist Picks' }
+  ];
+  const ROOF_RE = /\b(roof ?top|roof|upstairs|patio|terrace|deck)\b/i;
 
   function lb() {
     if (root && root.LiveBand) return root.LiveBand;
@@ -89,13 +102,51 @@
     return r ? h + 'h ' + r + 'm left' : h + 'h left';
   }
 
+  // Elapsed share of a set at nowHM, 0-100 (whole numbers). Null when not playing.
+  function progress(set, nowHM) {
+    const s = nightMin(set && set.set_start), n = nowNightMin(nowHM);
+    let e = nightMin(set && set.set_end);
+    if (s == null || n == null) return null;
+    if (e == null || e <= s) e = s + 1;
+    if (n < s || n >= e) return null;
+    return Math.max(0, Math.min(100, Math.round(((n - s) / (e - s)) * 100)));
+  }
+
+  function isRoofStage(stage) { return ROOF_RE.test(String(stage || '')); }
+
+  // Artist-Confirmed: engaged artist or the server's artistConfirmed flag. Never TBA,
+  // "Live bands all day", grid placeholders, or non-band events.
+  function isArtistConfirmed(s) {
+    const LB = lb();
+    if (!s || s.source === 'grid' || s.band_id === 'tba') return false;
+    if (LB && !LB.isLiveBand(s)) return false;
+    return s.engaged === true || s.artistConfirmed === true;
+  }
+
+  // Selected slot -> Central "HH:MM". "now" uses nowHM.
+  function slotTime(slot, nowHM) {
+    const s = SLOTS.find(x => x.key === slot);
+    return s && s.hm ? s.hm : nowHM;
+  }
+  function clockLabel(hm) {
+    const c = clockMin(hm);
+    if (!c) return '';
+    let h = c.h % 12; if (h === 0) h = 12;
+    return h + ':' + String(c.m).padStart(2, '0') + ' ' + (c.h < 12 ? 'AM' : 'PM');
+  }
+  // Top status badge: "LIVE · 7:40 PM CT" for now, "AT 10:00 PM CT" for a jump-ahead slot.
+  function slotBadge(slot, nowHM) {
+    const hm = slotTime(slot, nowHM);
+    return slot === 'now' || !SLOTS.some(x => x.key === slot && x.hm) ? 'LIVE \u00b7 ' + clockLabel(hm) + ' CT' : 'AT ' + clockLabel(hm) + ' CT';
+  }
+
   // sets: tonight's sets for one bar. nowHM: Central "HH:MM".
   function barStatus(sets, nowHM) {
     const LB = lb();
     const T = tf();
     const n = nowNightMin(nowHM);
     const live = [], upcoming = [];
-    let tbaNow = false, tbaLater = false, any = false, lastEnd = null;
+    let tbaNow = false, tbaLater = false, any = false, lastEnd = null, roofTonight = false, pickTonight = false;
     for (const s of sets || []) {
       if (LB && LB.isNonBand(s)) continue;
       const start = nightMin(s.set_start);
@@ -106,11 +157,14 @@
       if (lastEnd == null || end > lastEnd) lastEnd = end;
       const named = LB ? LB.isLiveBand(s) : true;
       const stage = String(s.stage || '').trim() || null;
+      const confirmed = isArtistConfirmed(s);
+      if (named && isRoofStage(stage)) roofTonight = true;
+      if (confirmed) pickTonight = true;
       if (n != null && n >= start && n < end) {
-        if (named) live.push({ band: s.band || s.name, slug: s.bandSlug || '', stage, engaged: !!s.engaged, minsLeft: end - n, left: leftText(end - n), set_start: s.set_start, set_end: s.set_end });
+        if (named) live.push({ band: s.band || s.name, slug: s.bandSlug || '', stage, roof: isRoofStage(stage), engaged: !!s.engaged, confirmed, minsLeft: end - n, left: leftText(end - n), pct: progress(s, nowHM), set_start: s.set_start, set_end: s.set_end });
         else tbaNow = true;
       } else if (n == null || start > n) {
-        if (named) upcoming.push({ band: s.band || s.name, slug: s.bandSlug || '', stage, engaged: !!s.engaged, start, set_start: s.set_start, set_end: s.set_end });
+        if (named) upcoming.push({ band: s.band || s.name, slug: s.bandSlug || '', stage, roof: isRoofStage(stage), engaged: !!s.engaged, confirmed, start, set_start: s.set_start, set_end: s.set_end });
         else tbaLater = true;
       }
     }
@@ -123,7 +177,41 @@
     else if (tbaNow) state = 'music';
     else if (next || tbaLater) state = 'later';
     else if (any) state = 'done';
-    return { state, live, next, tbaNow, tbaLater, laterCount: upcoming.length, hasSets: any, lastEnd };
+    return {
+      state, live, next, tbaNow, tbaLater, laterCount: upcoming.length, hasSets: any, lastEnd,
+      roofNow: live.some(a => a.roof), roofTonight,
+      pickNow: live.some(a => a.confirmed), pickTonight
+    };
+  }
+
+  // Which bars a filter shows at nowHM. Falls back to "anytime tonight" when nothing
+  // matches in the slot. Returns { ids:Set, mode:'all'|'slot'|'tonight'|'none' }.
+  function filterBars(bars, setsByBar, nowHM, filter) {
+    const ids = new Set();
+    if (!filter || filter === 'all') {
+      for (const b of bars || []) ids.add(b.barId);
+      return { ids, mode: 'all' };
+    }
+    const nowKey = filter === 'rooftops' ? 'roofNow' : 'pickNow';
+    const nightKey = filter === 'rooftops' ? 'roofTonight' : 'pickTonight';
+    const st = (bars || []).map(b => [b.barId, barStatus((setsByBar && setsByBar[b.barId]) || [], nowHM)]);
+    for (const [id, s] of st) if (s[nowKey]) ids.add(id);
+    if (ids.size) return { ids, mode: 'slot' };
+    for (const [id, s] of st) if (s[nightKey]) ids.add(id);
+    return { ids, mode: ids.size ? 'tonight' : 'none' };
+  }
+
+  // Night card stop for a planned bar: the set on at hm, else the next named set, else the
+  // last named set of the night.
+  function planStop(sets, nowHM) {
+    const st = barStatus(sets, nowHM);
+    const LB = lb();
+    if (st.live.length) return st.live[0];
+    if (st.next) return st.next;
+    const named = (sets || []).filter(s => (LB ? LB.isLiveBand(s) : true) && nightMin(s.set_start) != null)
+      .sort((a, b) => nightMin(a.set_start) - nightMin(b.set_start));
+    const s = named[named.length - 1];
+    return s ? { band: s.band, stage: String(s.stage || '').trim() || null, set_start: s.set_start, set_end: s.set_end, confirmed: isArtistConfirmed(s) } : null;
   }
 
   function ctClock(date) {
@@ -133,5 +221,5 @@
     return h + ':' + m;
   }
 
-  return { BLOCKS, NEARBY, placeBar, layout, barStatus, leftText, nightMin, nowNightMin, ctClock };
+  return { BLOCKS, NEARBY, SLOTS, FILTERS, placeBar, layout, barStatus, leftText, progress, isRoofStage, isArtistConfirmed, slotTime, slotBadge, clockLabel, filterBars, planStop, nightMin, nowNightMin, ctClock };
 });

@@ -2,7 +2,7 @@ const express=require('express'),cookieParser=require('cookie-parser'),crypto=re
 const db=require('./db'),S=require('./scoring');
 try{if(!db.prepare('SELECT COUNT(*) c FROM bars').get().c){console.log('Empty DB, seeding');require('./scripts/seed.js');}}catch(e){console.error('seed failed',e)}
 const BARS=require('./bars');console.log('bars added',BARS.upsertBars(db));const L=require('./lineup');const SRC=require('./sources');const TIPS=require('./tips');
-const TF=require('./public/timefmt');const ENG=require('./engaged');const LB=require('./public/live-band');
+const TF=require('./public/timefmt');const ENG=require('./engaged');const CONF=require('./confirmed');const LB=require('./public/live-band');
 function appNow(){const raw=process.env.BT_NOW;if(raw){const t=Date.parse(raw);if(!Number.isNaN(t))return t;}return Date.now();}
 const nightNow=()=>S.ctNight(appNow());
 function nightKey(t){const [h,m]=String(t||'').split(':').map(Number);return ((Number.isFinite(h)?(h<6?h+24:h):0)*60)+(Number.isFinite(m)?m:0);}
@@ -20,7 +20,7 @@ function orderBarSets(rows){
   return main.concat(...stages.map(g=>g.rows));
 }
 function orderLineup(rows){const out=[];for(let i=0;i<rows.length;){const id=rows[i].bar_id;let j=i;while(j<rows.length&&rows[j].bar_id===id)j++;out.push(...orderBarSets(rows.slice(i,j)));i=j;}return out;}
-const tagEngaged=rows=>(rows||[]).map(r=>({...r,engaged:ENG.isEngaged(r)}));
+const tagEngaged=rows=>CONF.tagConfirmed((rows||[]).map(r=>({...r,engaged:ENG.isEngaged(r)})));
 const DATA_DIR=process.env.DATA_DIR||(process.env.DB_PATH?path.dirname(process.env.DB_PATH):path.join(__dirname,'data'));
 const FEATURED_SEED=path.join(__dirname,'data','featured.json');
 const FEATURED_PATH=process.env.FEATURED_PATH||path.join(DATA_DIR,'featured.json');

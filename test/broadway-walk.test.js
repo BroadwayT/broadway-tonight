@@ -60,3 +60,77 @@ test('placeholder-only bars read as live music, not an empty wall', () => {
   assert.equal(BW.barStatus([], '19:20').state, 'none');
   assert.equal(BW.barStatus([{ band: 'A', set_start: '21:00', set_end: '23:00' }], '19:20').state, 'later');
 });
+
+const C = require('../confirmed.js');
+
+test('time switcher maps slots to Central times and badges', () => {
+  assert.equal(BW.slotTime('now', '19:40'), '19:40');
+  assert.equal(BW.slotTime('8pm', '19:40'), '20:00');
+  assert.equal(BW.slotTime('10pm', '19:40'), '22:00');
+  assert.equal(BW.slotTime('late', '19:40'), '23:30');
+  assert.equal(BW.slotBadge('now', '19:40'), 'LIVE \u00b7 7:40 PM CT');
+  assert.equal(BW.slotBadge('10pm', '19:40'), 'AT 10:00 PM CT');
+  assert.equal(BW.slotBadge('late', '01:05'), 'AT 11:30 PM CT');
+  const sets = [{ band: 'Early', set_start: '18:00', set_end: '22:00' }, { band: 'Late Show', set_start: '22:00', set_end: '02:00', stage: 'Rooftop' }];
+  assert.deepEqual(BW.barStatus(sets, BW.slotTime('8pm')).live.map(a => a.band), ['Early']);
+  assert.deepEqual(BW.barStatus(sets, BW.slotTime('late')).live.map(a => [a.band, a.stage]), [['Late Show', 'Rooftop']]);
+});
+
+test('progress bar is the elapsed share of the set, across midnight too', () => {
+  assert.equal(BW.progress({ set_start: '18:00', set_end: '22:00' }, '19:00'), 25);
+  assert.equal(BW.progress({ set_start: '22:00', set_end: '02:00' }, '00:00'), 50);
+  assert.equal(BW.progress({ set_start: '18:00', set_end: '22:00' }, '17:00'), null);
+  assert.equal(BW.progress({ set_start: '18:00', set_end: '22:00' }, '22:00'), null);
+  assert.equal(BW.barStatus([{ band: 'A', set_start: '18:00', set_end: '22:00' }], '21:00').live[0].pct, 75);
+});
+
+test('filters: rooftops and artist picks in the slot, falling back to tonight, then none', () => {
+  const bars = [{ barId: 'a' }, { barId: 'b' }, { barId: 'c' }];
+  const by = {
+    a: [{ band: 'Roof Act', set_start: '18:00', set_end: '22:00', stage: 'Rooftop' }],
+    b: [{ band: 'Pick Act', set_start: '22:00', set_end: '02:00', engaged: true }],
+    c: [{ band: 'Plain', set_start: '18:00', set_end: '22:00', stage: '2nd Floor' }, { band: 'Live bands all day', band_id: 'tba', source: 'grid', set_start: '10:00', set_end: '02:00', engaged: true }]
+  };
+  assert.equal(BW.filterBars(bars, by, '19:00', 'all').ids.size, 3);
+  const roof = BW.filterBars(bars, by, '19:00', 'rooftops');
+  assert.deepEqual([...roof.ids], ['a']); assert.equal(roof.mode, 'slot');
+  const picksNow = BW.filterBars(bars, by, '19:00', 'picks');
+  assert.deepEqual([...picksNow.ids], ['b']); assert.equal(picksNow.mode, 'tonight');
+  assert.equal(BW.filterBars(bars, by, '23:00', 'picks').mode, 'slot');
+  const none = BW.filterBars([{ barId: 'c' }], by, '19:00', 'rooftops');
+  assert.equal(none.mode, 'none'); assert.equal(none.ids.size, 0);
+  assert.equal(BW.isRoofStage('Cantina Rooftop'), true);
+  assert.equal(BW.isRoofStage('Upstairs'), true);
+  assert.equal(BW.isRoofStage('Main Stage'), false);
+});
+
+test('Artist Confirmed badge: engaged or artist-sourced manual sets, never TBA or grid rows', () => {
+  assert.equal(BW.isArtistConfirmed({ band: 'Dalton Black', engaged: true, source: 'manual' }), true);
+  assert.equal(BW.isArtistConfirmed({ band: 'Jackson Capps', artistConfirmed: true, source: 'manual' }), true);
+  assert.equal(BW.isArtistConfirmed({ band: 'Live bands all day', band_id: 'tba', engaged: true, source: 'grid' }), false);
+  assert.equal(BW.isArtistConfirmed({ band: 'Someone', engaged: true, source: 'grid' }), false);
+  assert.equal(BW.isArtistConfirmed({ band: 'DJ Spinz', engaged: true }), false);
+  assert.equal(BW.isArtistConfirmed({ band: 'House Band', source: 'manual' }), false);
+  assert.equal(C.isArtistSource("The Huffer Brothers' own Instagram post (@thehufferbrothers)", 'The Huffer Brothers'), true);
+  assert.equal(C.isArtistSource("Kristine Kabbes' own Instagram post", 'Kristine Kabbes and the Skallywags'), true);
+  assert.equal(C.isArtistSource('Artist DM (Jackson Capps @jacksoncapps)', 'Jackson Capps'), true);
+  assert.equal(C.isArtistSource("Lucky Bastard Saloon's own Instagram story", 'Theresa Veneziano'), false);
+  assert.equal(C.isArtistSource('The Stage on Broadway official calendar https://thestageonbroadway.com/calendar/', 'Ben Law'), false);
+  const idx = C.buildIndex([{ date: '2026-12-11', bar: 'tootsies', band: 'Jackson Capps', start: '18:00', source: 'Artist DM (Jackson Capps)' }, { date: '2026-12-11', bar: 'acme', band: 'The Cowpokes', start: '12:00', source: 'Acme Feed & Seed official calendar' }]);
+  const rows = C.tagConfirmed([
+    { date: '2026-12-11', bar_id: 'tootsies', band: 'Jackson Capps', set_start: '18:00', source: 'manual' },
+    { date: '2026-12-11', bar_id: 'acme', band: 'The Cowpokes', set_start: '12:00', source: 'manual' },
+    { date: '2026-12-11', bar_id: 'acme', band: 'Live bands all day', band_id: 'tba', set_start: '10:00', source: 'grid', engaged: true },
+    { date: '2026-12-11', bar_id: 'boogiebar', band: 'Dalton Black', set_start: '16:00', source: 'manual', engaged: true }
+  ], idx);
+  assert.deepEqual(rows.map(r => r.artistConfirmed), [true, false, false, true]);
+});
+
+test('night card stop: set on at the slot, else next, else last named set', () => {
+  const sets = [{ band: 'Day Act', set_start: '14:00', set_end: '18:00' }, { band: 'Night Act', set_start: '22:00', set_end: '02:00', stage: 'Rooftop' }];
+  assert.equal(BW.planStop(sets, '15:00').band, 'Day Act');
+  assert.equal(BW.planStop(sets, '19:00').band, 'Night Act');
+  assert.equal(BW.planStop(sets, '23:00').stage, 'Rooftop');
+  assert.equal(BW.planStop([{ band: 'Day Act', set_start: '14:00', set_end: '18:00' }], '20:00').band, 'Day Act');
+  assert.equal(BW.planStop([], '20:00'), null);
+});
