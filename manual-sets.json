@@ -37255,9 +37255,9 @@
    "bar": "bellbottomsup",
    "band": "Jessie Wilson",
    "start": "16:00",
-   "end": "19:00",
+   "end": "20:00",
    "stage": "Rooftop Stage",
-   "source": "Lainey Wilson's Bell Bottoms Up official Music page https://bellbottomsupbar.com/music/ (this week's lineup, header 'Dec 7 - Dec 13', dated rows 12/07/2026-12/13/2026); Sat Dec 12 4:00 pm start listed, Rooftop Stage; start only, end start+3h; seen Dec 8, 2026"
+   "source": "Jessie Wilson's own TikTok DM to Broadway Tonight (Dec 11, 2026, sent by Jules): plays Fridays at Luke Bryan's rooftop 2-6 PM and Saturdays at Lainey Wilson's rooftop 4-8 PM; also listed on Lainey Wilson's Bell Bottoms Up official Music page https://bellbottomsupbar.com/music/ (this week's lineup, header 'Dec 7 - Dec 13', dated rows 12/07/2026-12/13/2026); Sat Dec 12 4:00 pm start listed, Rooftop Stage; start only, end start+3h; seen Dec 8, 2026"
   },
   {
    "date": "2026-12-12",
@@ -42366,6 +42366,42 @@
    "end": "01:30",
    "stage": "1st Floor",
    "source": "Nudie's Honky Tonk official homepage https://www.nudieshonkytonk.com (This Week's Band Schedule, undated weekly template, repeated for this date; seen Dec 11, 2026)"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "luke32",
+   "band": "Jessie Wilson",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "Rooftop Stage",
+   "source": "Jessie Wilson's own TikTok DM to Broadway Tonight (Dec 11, 2026, sent by Jules): plays Fridays at Luke Bryan's rooftop 2-6 PM and Saturdays at Lainey Wilson's rooftop 4-8 PM"
+  },
+  {
+   "date": "2026-12-25",
+   "bar": "luke32",
+   "band": "Jessie Wilson",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "Rooftop Stage",
+   "source": "Jessie Wilson's own TikTok DM to Broadway Tonight (Dec 11, 2026, sent by Jules): plays Fridays at Luke Bryan's rooftop 2-6 PM and Saturdays at Lainey Wilson's rooftop 4-8 PM"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "bellbottomsup",
+   "band": "Jessie Wilson",
+   "start": "16:00",
+   "end": "20:00",
+   "stage": "Rooftop Stage",
+   "source": "Jessie Wilson's own TikTok DM to Broadway Tonight (Dec 11, 2026, sent by Jules): plays Fridays at Luke Bryan's rooftop 2-6 PM and Saturdays at Lainey Wilson's rooftop 4-8 PM"
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "bellbottomsup",
+   "band": "Jessie Wilson",
+   "start": "16:00",
+   "end": "20:00",
+   "stage": "Rooftop Stage",
+   "source": "Jessie Wilson's own TikTok DM to Broadway Tonight (Dec 11, 2026, sent by Jules): plays Fridays at Luke Bryan's rooftop 2-6 PM and Saturdays at Lainey Wilson's rooftop 4-8 PM"
   }
  ],
  "closures": [
