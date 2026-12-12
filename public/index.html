@@ -226,6 +226,50 @@ details.earlier[open] summary:before{content:"▾ "}
 }
 .street-item{display:flex;gap:12px;align-items:flex-start;margin:0 12px 10px;position:relative}
 .street-item .card{margin:0;flex:1}
+/* Broadway Walk: North Side / South Side by avenue block */
+.walk{margin:0 12px 6px}
+.walk-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:0 0 10px}
+.walk-clock{display:inline-flex;align-items:center;gap:7px;padding:6px 11px;border-radius:999px;background:rgba(255,45,149,.12);border:1px solid rgba(255,45,149,.45);color:var(--text);font-weight:700;font-size:12px;letter-spacing:.06em;white-space:nowrap}
+.walk-clock .pulse,.walk-live-dot{width:8px;height:8px;border-radius:50%;background:var(--neon);box-shadow:0 0 8px var(--neon);flex-shrink:0;animation:walkPulse 1.6s ease-in-out infinite}
+@keyframes walkPulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.8)}}
+@media (prefers-reduced-motion:reduce){.walk-clock .pulse,.walk-live-dot{animation:none}}
+.walk-count{color:var(--muted);font-size:12px;line-height:1.3}
+.walk-count b{color:var(--lime);font-weight:700}
+.walk-sides{display:grid;grid-template-columns:1fr 1fr;gap:16px;position:sticky;top:0;z-index:2;padding:8px 0 6px;background:linear-gradient(180deg,var(--bg) 75%,rgba(7,6,10,0))}
+.walk-sides div{font-family:"Bebas Neue",Impact,sans-serif;font-size:16px;letter-spacing:.12em;color:var(--neon2);text-align:center}
+.walk-sides small{display:block;font-family:"DM Sans",system-ui,sans-serif;font-size:10px;letter-spacing:.04em;color:var(--muted);font-weight:500}
+.walk-block{margin:6px 0 14px}
+.walk-ave{display:flex;align-items:center;gap:8px;margin:4px 0 10px}
+.walk-ave::before,.walk-ave::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(255,214,10,0),rgba(255,214,10,.55),rgba(255,214,10,0))}
+.walk-ave span{font-family:"Bebas Neue",Impact,sans-serif;font-size:19px;letter-spacing:.08em;color:var(--text);text-shadow:0 0 10px rgba(255,45,149,.55);white-space:nowrap}
+.walk-ave em{font-style:normal;font-size:10px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.walk-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 16px;position:relative}
+.walk-grid::before{content:"";position:absolute;left:50%;top:0;bottom:0;transform:translateX(-50%);border-left:2px dashed rgba(255,45,149,.75);filter:drop-shadow(0 0 4px rgba(255,45,149,.8))}
+.walk-col{display:flex;flex-direction:column;gap:8px;min-width:0}
+.walk-card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:9px 9px 8px;min-width:0;cursor:pointer;touch-action:manipulation}
+.walk-card:active{transform:scale(.985);border-color:var(--neon)}
+.walk-card:focus-visible{outline:2px solid var(--neon2);outline-offset:2px}
+.walk-card.live{border-color:rgba(255,45,149,.6);background:linear-gradient(160deg,rgba(255,45,149,.16),var(--card) 70%);box-shadow:0 0 14px rgba(255,45,149,.22)}
+.walk-card.music{border-color:rgba(255,214,10,.3)}
+.walk-card.quiet{opacity:.72}
+.walk-bar{display:flex;align-items:flex-start;gap:6px;min-width:0}
+.walk-bar b{font-size:13px;line-height:1.2;font-weight:700;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;flex:1;min-width:0}
+.walk-addr{font-size:10px;color:var(--muted);margin-top:2px;letter-spacing:.02em}
+.walk-act{margin-top:7px;padding-top:7px;border-top:1px solid var(--line);min-width:0}
+.walk-addr+.walk-act{border-top:0;padding-top:0}
+.walk-band{font-size:13px;font-weight:700;line-height:1.25;color:var(--text);overflow-wrap:anywhere}
+.walk-card.live .walk-band{color:#fff}
+.walk-meta{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px;align-items:center;min-width:0}
+.walk-tag{font-size:9.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:2px 6px;border-radius:999px;background:rgba(255,214,10,.12);color:var(--neon2);border:1px solid rgba(255,214,10,.3);max-width:100%;overflow-wrap:anywhere;line-height:1.35}
+.walk-left{font-size:10.5px;font-weight:700;color:var(--lime);white-space:nowrap}
+.walk-star{color:var(--neon);font-size:10px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.walk-state{font-size:12px;font-weight:700;margin-top:7px;color:var(--neon2);display:flex;align-items:center;gap:6px}
+.walk-state.dim{color:var(--muted);font-weight:500}
+.walk-next{font-size:11px;color:var(--muted);margin-top:6px;line-height:1.3;overflow-wrap:anywhere}
+.walk-next b{color:var(--text);font-weight:600}
+.walk-near{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 12px}
+.walk-near .walk-addr{color:var(--neon2);opacity:.85}
+.walk-empty{color:var(--muted);font-size:11px;text-align:center;padding:10px 0;font-style:italic}
 .search-wrap{margin:0 12px 10px}
 .search-wrap input{
   width:100%;min-height:var(--tap);border-radius:14px;border:1px solid var(--line);
@@ -367,9 +411,9 @@ details.earlier[open] summary:before{content:"▾ "}
     </div>
     <div id="board"></div>
   </div>
-  <h2>WALK THE STRIP</h2>
-  <div class="section-sub">River → 5th · hot score dots</div>
-  <div id="street" class="street-rail"></div>
+  <h2>BROADWAY WALK</h2>
+  <div class="section-sub">River → 5th · who's on stage right now, block by block</div>
+  <div id="street"></div>
 </div>
 
 <div id="panel-bar" class="panel">
@@ -423,6 +467,7 @@ details.earlier[open] summary:before{content:"▾ "}
 
 <script src="/timefmt.js"></script>
 <script src="/live-band.js"></script>
+<script src="/broadway-walk.js"></script>
 <script src="/share-lineup.js"></script>
 <script>
 const $=s=>document.querySelector(s);let tab='tonight';
@@ -740,28 +785,55 @@ async function nowPlaying(){
     </div>`).join('');
 }
 
-async function street(){
-  const d=await j('/api/street');
-  $('#street').innerHTML=d.bars.map(x=>{
-    const dot=x.score==null?'cold':x.score>=4?'hot':'mid';
-    const pulse=x.pulse?`<div class="vibe-row" style="margin-top:6px"><span class="vibe-chip pulse-chip">${esc(x.pulse)}</span>${x.ratingsLast6h?`<span class="vibe-chip">${x.ratingsLast6h} in 6h</span>`:''}</div>`:(x.ratingsLast6h?`<div class="muted" style="margin-top:6px">${x.ratingsLast6h} ratings · 6h</div>`:'');
-    const now=x.nowPlaying?`<div class="muted" style="margin-top:4px">${x.nowPlaying.engaged?'<span class="live-badge" style="font-size:9px;padding:2px 6px">On now</span> ':''}${esc(x.nowPlaying.band)}${x.nowPlaying.stage?` · ${esc(x.nowPlaying.stage)}`:''}</div>`:'';
-    const late=x.lastCall?`<div class="late-hint">${esc(x.lastCall.label)}</div>`:'';
-    return `<div class="street-item">
-      <span class="street-dot ${dot}" title="Hot score"></span>
-      <div class="card tap" role="link" tabindex="0" onclick="openBar('${x.barId}')">
-        <div class="row">
-          <div class="bar-head">${badge(x.barId,x.name)}<div style="min-width:0">
-            <div class="bar-title">${esc(x.name)}</div>
-            <div class="muted">${esc(x.address)}</div>
-            ${now}${pulse}${late}
-          </div></div>
-          <div class="hot-score-mini">${x.score!=null?x.score.toFixed(2):''}<span class="chev">›</span></div>
-        </div>
-      </div>
-    </div>`;
-  }).join('');
+let walkData=null,walkSets=[];
+const WALK_NAMES={kidrock:"Kid Rock's Big Ass Honky Tonk",thisbar:"Morgan Wallen's This Bar",aldeans:"Jason Aldean's Kitchen + Rooftop",bellbottomsup:"Lainey Wilson's Bell Bottoms Up",goodnight:"Jelly Roll's Goodnight Nashville",redneckriviera:"John Rich's Redneck Riviera",flp:"Garth Brooks' Friends in Low Places",boogiebar:"Hank Jr.'s Boogie Bar",margaritaville:"Margaritaville",olered:"Ole Red",wildhorse:"Luke Combs' Category 10"};
+// Chief's Tavern - 1st Floor -> 1st Floor so the tag stays short on a phone; the full stage name stays in the title.
+function walkStage(st){const t=String(st||'').trim();const parts=t.split(/\s[\u2013\u2014-]\s/);return parts.length>1?parts[parts.length-1]:t;}
+function walkCard(x,hm,near){
+  const st=BroadwayWalk.barStatus(walkSets.filter(s=>s.bar_id===x.barId),hm);
+  const cls=st.state==='live'?'live':st.state==='music'?'music':(st.state==='done'||st.state==='none')?'quiet':'';
+  const name=WALK_NAMES[x.barId]||x.name;
+  const where=near?x.address:(x.place&&x.place.number?x.place.number+' Broadway':x.address);
+  let body='';
+  if(st.live.length){
+    body=st.live.map(a=>`<div class="walk-act"><div class="walk-band">${esc(a.band)}</div><div class="walk-meta">${a.stage?`<span class="walk-tag" title="${esc(a.stage)}">${esc(walkStage(a.stage))}</span>`:''}<span class="walk-left">${esc(a.left)}</span>${a.engaged?'<span class="walk-star">★ BT</span>':''}</div></div>`).join('');
+  }else if(st.state==='music'){
+    body='<div class="walk-state"><span class="walk-live-dot" style="background:var(--neon2);box-shadow:0 0 8px var(--neon2)"></span>Live music now</div>';
+  }else if(st.state==='later'){
+    body=st.next?'':'<div class="walk-state dim">Live music later</div>';
+  }else if(st.state==='done'){
+    body='<div class="walk-state dim">Done for tonight</div>';
+  }else{
+    body='<div class="walk-state dim">Set times not posted yet</div>';
+  }
+  const next=st.next?`<div class="walk-next">Next ${esc(st.next.time)}: <b>${esc(st.next.band)}</b>${st.next.stage?` · ${esc(walkStage(st.next.stage))}`:''}</div>`:'';
+  return `<div class="walk-card ${cls}" role="link" tabindex="0" onclick="openBar('${x.barId}')" onkeydown="if(event.key==='Enter')openBar('${x.barId}')">
+    <div class="walk-bar">${st.state==='live'?'<span class="walk-live-dot" style="margin-top:4px" title="On stage now"></span>':''}<b title="${esc(x.name)}">${esc(name)}</b></div>
+    <div class="walk-addr">${esc(where)}</div>${body}${next}</div>`;
 }
+function renderWalk(){
+  if(!walkData)return;
+  const hm=BroadwayWalk.ctClock(new Date());
+  const L=BroadwayWalk.layout(walkData.bars||[]);
+  let liveBands=0,liveBars=0;
+  for(const b of walkData.bars||[]){const st=BroadwayWalk.barStatus(walkSets.filter(s=>s.bar_id===b.barId),hm);if(st.live.length){liveBars++;liveBands+=st.live.length;}}
+  const col=(list)=>list.length?list.map(x=>walkCard(x,hm,false)).join(''):'<div class="walk-empty">—</div>';
+  const blocks=L.blocks.map(b=>`<div class="walk-block"><div class="walk-ave"><span>${esc(b.label)}</span>${b.sub?`<em>${esc(b.sub)}</em>`:''}</div>
+    <div class="walk-grid"><div class="walk-col">${col(b.north)}</div><div class="walk-col">${col(b.south)}</div></div></div>`).join('');
+  const near=L.nearby.bars.length?`<div class="walk-block"><div class="walk-ave"><span>${esc(L.nearby.label)}</span><em>${esc(L.nearby.sub)}</em></div>
+    <div class="walk-near">${L.nearby.bars.map(x=>walkCard(x,hm,true)).join('')}</div></div>`:'';
+  $('#street').innerHTML=`<div class="walk">
+    <div class="walk-top"><span class="walk-clock"><span class="pulse"></span>LIVE · ${esc(TimeFmt.formatTime(hm))} CT</span>
+    <span class="walk-count"><b>${liveBands} band${liveBands===1?'':'s'}</b> on stage at ${liveBars} bar${liveBars===1?'':'s'}</span></div>
+    <div class="walk-sides"><div>North Side<small>Ryman side · even #s</small></div><div>South Side<small>Arena side · odd #s</small></div></div>
+    ${blocks}${near}</div>`;
+}
+async function street(){
+  const [d,lu]=await Promise.all([j('/api/street'),j('/api/lineup?date=today').catch(()=>({sets:[]}))]);
+  streetCache=d;walkData=d;walkSets=(lu&&lu.sets)||[];
+  renderWalk();
+}
+setInterval(renderWalk,30000);
 
 async function featured(){
   const f=await j('/api/featured');
