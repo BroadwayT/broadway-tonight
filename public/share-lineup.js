@@ -1,6 +1,6 @@
 // Share lineup text for the "Share lineup" button.
 // Picks named live-band sets that are on now or up next, one per bar, and leads with
-// Band of the Week, Hot Right Now, engaged bands, and Bar of the Week.
+// Featured Artist, Hot Right Now, engaged bands, and Featured Bar.
 // DJ, karaoke, trivia, and other non-band events are left out of the list and the count.
 (function (root, factory) {
   const TF = typeof require === 'function' ? require('./timefmt') : (root && root.TimeFmt);

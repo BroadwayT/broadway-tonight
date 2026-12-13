@@ -1,6 +1,6 @@
 # Share lineup samples for Nov 15, 2026
 
-The Share lineup button lists 5 named bands, one per bar, that are on now or up next. Band of the Week and Hot Right Now go first, then Bar of the Week, then other bands. TBA and "live band" rows are left out.
+The Share lineup button lists 5 named bands, one per bar, that are on now or up next. Featured Artist and Hot Right Now go first, then Featured Bar, then other bands. TBA and "live band" rows are left out.
 
 The "+ N more bands tonight" line is the count of distinct named, non-TBA bands on tonight's lineup, minus the bands already listed. Names are deduplicated, so a band with two sets counts once.
 
@@ -10,7 +10,7 @@ Generated from the live `/api/lineup?date=today` and `/api/picks` data on Nov 15
 
 ## Sample: 2 PM CT
 
-Joe Barron is listed first even though he does not start until 4 PM, because he is Band of the Week. Conner Sweet is next (Hot Right Now, starts at 2:45). Posty's is included as Bar of the Week. The rest are bands that go on at 2 PM at other bars.
+Joe Barron is listed first even though he does not start until 4 PM, because he is the Featured Artist. Conner Sweet is next (Hot Right Now, starts at 2:45). Posty's is included as the Featured Bar. The rest are bands that go on at 2 PM at other bars.
 
 ```
 Tonight on Lower Broadway
