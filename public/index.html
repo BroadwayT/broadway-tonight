@@ -90,7 +90,6 @@ details.earlier[open] summary:before{content:"▾ "}
 .week-name,.hot-band{font-family:"Bebas Neue",Impact,sans-serif;letter-spacing:.02em;line-height:.95}
 .week-name{font-size:36px;margin-top:8px}
 .week-blurb{margin-top:8px;font-size:15px;line-height:1.4}
-.week-when{margin-top:8px;color:var(--neon2);font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
 .week-photo{width:100%;height:auto;object-fit:contain;object-position:center;border-radius:12px;margin-top:10px;display:block;background:#111}
 .week-history{margin-top:8px;font-size:14px;line-height:1.45}
 .offers{margin-top:12px;display:grid;gap:8px}
@@ -697,12 +696,6 @@ async function pulse(){
   $('#tickerText').textContent=label;
   el.hidden=false;
 }
-function weekLabel(iso){
-  const m=String(iso||'').match(/^(\d{4})-(\d{2})-(\d{2})$/);
-  if(!m)return '';
-  const dt=new Date(Date.UTC(+m[1],+m[2]-1,+m[3],18));
-  return new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',month:'short',day:'numeric'}).format(dt);
-}
 function mapsUrl(name,address){return 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent([name,address,'Nashville, TN'].filter(Boolean).join(', '));}
 function dayLabel(iso){
   const m=String(iso||'').match(/^(\d{4})-(\d{2})-(\d{2})$/);
@@ -722,13 +715,13 @@ async function shareText(title,text,url){
 async function shareWeek(){
   const p=await j('/api/picks');const w=p.barOfTheWeek;if(!w)return;
   const url=location.origin+'/bar/'+encodeURIComponent(w.barId);
-  await shareText(w.name+' · Bar of the Week',`${w.name} is Bar of the Week on Broadway Tonight.\n${w.blurb||''}\n${url}`.trim(),url);
+  await shareText(w.name+' · Featured Bar',`${w.name} is the Featured Bar on Broadway Tonight.\n${w.blurb||''}\n${url}`.trim(),url);
 }
 async function shareSpot(){
   const p=await j('/api/picks');const s=p.bandSpotlight;if(!s)return;
   const sets=(s.nextSets||[]).slice(0,3).map(x=>`${dayLabel(x.date)} ${showRange(x.set_start,x.set_end)}${x.stage?` (${x.stage})`:''} at ${x.bar}`).join('\n');
   const url=location.origin+'/#band-spotlight';
-  await shareText(s.name+' · Band Spotlight',`${s.name} on Broadway Tonight.\n${s.story||''}\n${sets}\n${url}`.trim(),url);
+  await shareText(s.name+' · Featured Artist',`${s.name} is the Featured Artist on Broadway Tonight.\n${s.story||''}\n${sets}\n${url}`.trim(),url);
 }
 async function shareLineup(){
   const [d,p]=await Promise.all([j('/api/lineup?date=today'),j('/api/picks')]);
@@ -738,13 +731,11 @@ async function shareLineup(){
 }
 function weekCard(w){
   const img=w.image?`<img class="week-photo" src="${esc(w.image)}" alt="">`:'';
-  const when=weekLabel(w.weekOf);
   const ig=w.handle?`<a class="ig-link" data-out="instagram" data-bar="${esc(w.barId)}" href="https://instagram.com/${encodeURIComponent(w.handle)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">@${esc(w.handle)}</a>`:'';
   const offers=(w.offers||[]).map(o=>`<div class="offer"><b>${esc(o.title)}</b>${o.detail?`<span>${esc(o.detail)}</span>`:''}</div>`).join('');
   const site=w.website?`<a class="visit-btn" data-out="website" data-bar="${esc(w.barId)}" href="${esc(w.website)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Visit their website</a>`:'';
   return `<div class="card week" id="weekCard">
-    <span class="badge">Bar of the Week</span>
-    ${when?`<div class="week-when">Week of ${esc(when)}</div>`:''}
+    <span class="badge">Featured Bar</span>
     ${img}
     ${w.image&&w.imageCredit?`<p class="week-credit">${esc(w.imageCredit)}</p>`:''}
     <div class="week-name">${esc(w.name)}</div>
@@ -774,7 +765,7 @@ function spotCard(s){
     s.website?`<a href="${esc(s.website)}" target="_blank" rel="noopener">Website</a>`:''
   ].filter(Boolean).join('');
   return `<div class="card spot" id="spotCard">
-    <div class="on-now-kicker" style="padding:14px 16px 12px" id="band-spotlight">Band spotlight</div>
+    <div class="on-now-kicker" style="padding:14px 16px 12px" id="band-spotlight">Featured Artist</div>
     ${media}
     ${s.photoCredit?`<p class="spot-credit">${esc(s.photoCredit)}</p>`:''}
     <div class="spot-body">
@@ -1167,7 +1158,7 @@ async function renderBar(id){
   $('#barDetail').innerHTML=`
     ${onNowBlock(on,nextNamed)}
     <div class="card ${b.sponsored?'spon':''}">
-      ${(b.barOfTheWeek||b.sponsored)?`<div class="badge-row">${b.barOfTheWeek?'<span class="badge">Bar of the Week</span>':''}${b.sponsored?'<span class="badge">Sponsored</span>':''}</div>`:''}
+      ${(b.barOfTheWeek||b.sponsored)?`<div class="badge-row">${b.barOfTheWeek?'<span class="badge">Featured Bar</span>':''}${b.sponsored?'<span class="badge">Sponsored</span>':''}</div>`:''}
       ${b.barOfTheWeek&&b.barOfTheWeek.blurb?`<div class="week-blurb">${esc(b.barOfTheWeek.blurb)}</div>`:''}
       ${b.barOfTheWeek&&b.barOfTheWeek.history?`<div class="week-history">${esc(b.barOfTheWeek.history)}</div>`:''}
       <div style="margin-top:6px">${badge(id,b.name,true)}</div>

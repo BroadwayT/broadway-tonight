@@ -142,7 +142,7 @@ function bandLinkFor(name){
   const hit=rows.find(b=>ENG.normName(b.name)===want);
   return hit?hit.slug:'';
 }
-// weekOf is the Monday the promo week starts. Hide the label once that Monday is more than 7 days ago.
+// weekOf stays on /api/picks for older clients. Blank it once that Monday is more than 7 days ago. The site does not show it.
 function freshWeekOf(weekOf){
   if(!/^\d{4}-\d{2}-\d{2}$/.test(weekOf||''))return '';
   const days=(Date.parse(ctToday()+'T00:00:00Z')-Date.parse(weekOf+'T00:00:00Z'))/86400000;
