@@ -46555,6 +46555,25 @@
    "end": "00:00",
    "stage": null,
    "source": "Whiskey River Saloon's own Instagram story (@whiskeyriversaloonnashville, posted about 7 AM PT Dec 14 2026, seen Dec 14 2026): 8 PM-12 AM"
+  },
+  {
+   "date": "2026-12-15",
+   "bar": "rippys",
+   "band": "Friends With Bennys",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "Side Room",
+   "source": "Band's own Instagram post (@bennythomasband) flyer 'Benny Live on Broadway Dec 15-20' (screenshot from Jules, Dec 14 2026)"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "rippys",
+   "band": "Friends With Bennys",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "Rooftop",
+   "source": "Band's own Instagram post (@bennythomasband) flyer 'Benny Live on Broadway Dec 15-20' (screenshot from Jules, Dec 14 2026)",
+   "note": "Billed as Benny and the Jets"
   }
  ],
  "closures": [
