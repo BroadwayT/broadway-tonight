@@ -1,5 +1,6 @@
 // Weekend-picks list. Emails live in the same SQLite file as the rest of the app.
-// No confirmation mail (no sender is connected). Raw IP addresses are not stored.
+// New signups are also sent to beehiiv when BEEHIIV_API_KEY and BEEHIIV_PUBLICATION_ID are set.
+// A beehiiv failure is logged and ignored so our own save still succeeds. Raw IP addresses are not stored.
 const crypto=require('crypto');
 const A=require('./analytics');
 
@@ -90,6 +91,56 @@ function createSubscribe(db,opts){
       utm_campaign:A.cleanTag(body.utm_campaign)
     };
   }
+  const BEEHIIV_SITE='https://broadwaytonightnash.com';
+  const BEEHIIV_TIMEOUT=5000;
+  function beehiivCreds(){
+    const apiKey=opts.beehiivApiKey!==undefined?opts.beehiivApiKey:process.env.BEEHIIV_API_KEY;
+    const publicationId=opts.beehiivPublicationId!==undefined?opts.beehiivPublicationId:process.env.BEEHIIV_PUBLICATION_ID;
+    return {apiKey,publicationId};
+  }
+  function referringSite(source){
+    if(!source)return BEEHIIV_SITE+'/';
+    return BEEHIIV_SITE+(String(source).charAt(0)==='/'?source:'/'+source);
+  }
+  async function syncBeehiiv(email,m,flags){
+    flags=flags||{};
+    const {apiKey,publicationId}=beehiivCreds();
+    if(!apiKey||!publicationId)return;
+    if(!/^pub_[0-9a-fA-F-]+$/.test(String(publicationId))){
+      console.error('[subscribe] beehiiv publication id looks invalid');
+      return;
+    }
+    const fetchFn=opts.beehiivFetch||fetch;
+    const payload={
+      email:email,
+      reactivate_existing:!!flags.reactivate,
+      send_welcome_email:false
+    };
+    if(opts.beehiivSendWelcomeEmail===true||(opts.beehiivSendWelcomeEmail===undefined&&process.env.BEEHIIV_SEND_WELCOME_EMAIL==='true')){
+      payload.send_welcome_email=true;
+    }
+    if(m.utm_source)payload.utm_source=m.utm_source;
+    if(m.utm_medium)payload.utm_medium=m.utm_medium;
+    if(m.utm_campaign)payload.utm_campaign=m.utm_campaign;
+    payload.referring_site=referringSite(m.source);
+    const automationId=opts.beehiivAutomationId!==undefined?opts.beehiivAutomationId:process.env.BEEHIIV_AUTOMATION_ID;
+    if(automationId)payload.automation_ids=[String(automationId)];
+    const ac=new AbortController();
+    const timer=setTimeout(()=>ac.abort(),opts.beehiivTimeoutMs||BEEHIIV_TIMEOUT);
+    try{
+      const res=await fetchFn('https://api.beehiiv.com/v2/publications/'+publicationId+'/subscriptions',{
+        method:'POST',
+        headers:{Authorization:'Bearer '+apiKey,'Content-Type':'application/json'},
+        body:JSON.stringify(payload),
+        signal:ac.signal
+      });
+      if(!res||!res.ok)console.error('[subscribe] beehiiv '+(res&&res.status?res.status:'request failed'));
+    }catch(e){
+      console.error('[subscribe] beehiiv',e&&e.name==='AbortError'?'timed out':((e&&e.message)||'request failed'));
+    }finally{
+      clearTimeout(timer);
+    }
+  }
   function note(req,source){
     const analytics=opts.analytics;
     if(!analytics||typeof analytics.record!=='function')return;
@@ -102,7 +153,7 @@ function createSubscribe(db,opts){
       });
     }catch(e){console.error('[subscribe]',e.message);}
   }
-  function post(req,res){
+  async function post(req,res){
     const body=req.body&&typeof req.body==='object'&&!Array.isArray(req.body)?req.body:{};
     if(limited(req.ip||''))return res.status(429).json({ok:false,message:MSG_RATE});
     if(honeypot(body))return res.json({ok:true,message:MSG_OK});
@@ -110,20 +161,28 @@ function createSubscribe(db,opts){
     if(!validEmail(email))return res.status(400).json({ok:false,message:MSG_BAD});
     const m=meta(body);
     const existing=byEmail.get(email);
-    if(existing&&existing.status==='active')return res.json({ok:true,duplicate:true,message:MSG_DUP});
+    if(existing&&existing.status==='active'){
+      await syncBeehiiv(email,m);
+      return res.json({ok:true,duplicate:true,message:MSG_DUP});
+    }
     if(existing){
       reactivate.run(m.source,m.utm_source,m.utm_medium,m.utm_campaign,email);
       note(req,m.source);
+      await syncBeehiiv(email,m,{reactivate:true});
       return res.json({ok:true,message:MSG_OK});
     }
     try{
       insert.run(email,nowFn(),m.source,m.utm_source,m.utm_medium,m.utm_campaign,crypto.randomBytes(24).toString('hex'));
     }catch(e){
-      if(String(e).includes('UNIQUE'))return res.json({ok:true,duplicate:true,message:MSG_DUP});
+      if(String(e).includes('UNIQUE')){
+        await syncBeehiiv(email,m);
+        return res.json({ok:true,duplicate:true,message:MSG_DUP});
+      }
       console.error('[subscribe]',e.message);
       return res.status(500).json({ok:false,message:MSG_ERR});
     }
     note(req,m.source);
+    await syncBeehiiv(email,m);
     res.json({ok:true,message:MSG_OK});
   }
   function unsubscribe(req,res){
