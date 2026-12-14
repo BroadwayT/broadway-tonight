@@ -38204,38 +38204,6 @@
   },
   {
    "date": "2026-12-14",
-   "bar": "roberts",
-   "band": "Aaron Till",
-   "start": "10:00",
-   "end": "13:00",
-   "source": "Robert's Western World official Band Schedule page https://www.robertswesternworld.com/band-schedule (December 2026 poster image Band-Schedule-December-2026.jpg, Mon 14 column, 10:00AM start listed, end not given so start+3h; seen Dec 8, 2026)"
-  },
-  {
-   "date": "2026-12-14",
-   "bar": "roberts",
-   "band": "Dave Cox",
-   "start": "14:30",
-   "end": "17:30",
-   "source": "Robert's Western World official Band Schedule page https://www.robertswesternworld.com/band-schedule (December 2026 poster image Band-Schedule-December-2026.jpg, Mon 14 column, 2:30PM start listed, end not given so start+3h; seen Dec 8, 2026)"
-  },
-  {
-   "date": "2026-12-14",
-   "bar": "roberts",
-   "band": "John England & The Western Swingers",
-   "start": "18:30",
-   "end": "21:30",
-   "source": "Robert's Western World official Band Schedule page https://www.robertswesternworld.com/band-schedule (December 2026 poster image Band-Schedule-December-2026.jpg, Mon 14 column, 6:30PM start listed, end not given so start+3h; seen Dec 8, 2026)"
-  },
-  {
-   "date": "2026-12-14",
-   "bar": "roberts",
-   "band": "Joshua Hedley & The Hedliners",
-   "start": "22:30",
-   "end": "01:30",
-   "source": "Robert's Western World official Band Schedule page https://www.robertswesternworld.com/band-schedule (December 2026 poster image Band-Schedule-December-2026.jpg, Mon 14 column, 10:30PM start listed, end not given so start+3h; seen Dec 8, 2026)"
-  },
-  {
-   "date": "2026-12-14",
    "bar": "tinroof",
    "band": "Sam Rife",
    "start": "11:00",
@@ -39045,15 +39013,6 @@
    "end": "14:00",
    "stage": null,
    "source": "Tin Roof Broadway official live-music page https://tinroofbroadway.com/live-music-events/ (embedded Strumn schedule widget); 'Daytime TRIO Set' at Tin Roof Broadway, 11:00-14:00 CT; seen Dec 9, 2026"
-  },
-  {
-   "date": "2026-12-15",
-   "bar": "tinroof",
-   "band": "Josh Gallagher",
-   "start": "14:30",
-   "end": "18:00",
-   "stage": null,
-   "source": "Tin Roof Broadway official live-music page https://tinroofbroadway.com/live-music-events/ (embedded Strumn schedule widget); 'Afternoon Set' at Tin Roof Broadway, 14:30-18:00 CT; seen Dec 9, 2026"
   },
   {
    "date": "2026-12-15",
@@ -44679,9 +44638,1933 @@
    "end": "02:00",
    "stage": "Side Room",
    "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Daily schedule tab, 3rd section, Tuesday column, 10:00 PM row), seen Dec 13 2026 10:15 PM PT; sheet header still shows an old 2020 week date, ignored per Rippy's standing rule"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "olered",
+   "band": "Matt Ferranti",
+   "start": "10:00",
+   "end": "15:00",
+   "stage": null,
+   "source": "Ole Red Nashville official calendar https://olered.com/nashville/calendar/ (Sun Dec 20 day view, Ole Red Nashville listing); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "olered",
+   "band": "Brother Banter",
+   "start": "12:00",
+   "end": "16:00",
+   "stage": null,
+   "source": "Ole Red Nashville official calendar https://olered.com/nashville/calendar/ (Sun Dec 20 day view, Ole Red Nashville listing); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "olered",
+   "band": "Mathew Barringer",
+   "start": "15:30",
+   "end": "19:30",
+   "stage": null,
+   "source": "Ole Red Nashville official calendar https://olered.com/nashville/calendar/ (Sun Dec 20 day view, Ole Red Nashville listing); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "olered",
+   "band": "Bellim",
+   "start": "16:30",
+   "end": "20:30",
+   "stage": null,
+   "source": "Ole Red Nashville official calendar https://olered.com/nashville/calendar/ (Sun Dec 20 day view, Ole Red Nashville listing); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "olered",
+   "band": "Brandon Jackson",
+   "start": "20:00",
+   "end": "00:00",
+   "stage": null,
+   "source": "Ole Red Nashville official calendar https://olered.com/nashville/calendar/ (Sun Dec 20 day view, Ole Red Nashville listing); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "wildhorse",
+   "band": "Kenna Elpers",
+   "start": "11:00",
+   "end": "15:00",
+   "stage": null,
+   "source": "Category 10 Nashville official calendar https://www.category10.com/nashville/calendar/ (Sun Dec 20 day view); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "wildhorse",
+   "band": "Grace West",
+   "start": "11:00",
+   "end": "14:30",
+   "stage": null,
+   "source": "Category 10 Nashville official calendar https://www.category10.com/nashville/calendar/ (Sun Dec 20 day view); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "wildhorse",
+   "band": "Reckless Bound",
+   "start": "15:00",
+   "end": "18:15",
+   "stage": null,
+   "source": "Category 10 Nashville official calendar https://www.category10.com/nashville/calendar/ (Sun Dec 20 day view); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "wildhorse",
+   "band": "Andrea Guess",
+   "start": "15:30",
+   "end": "19:30",
+   "stage": null,
+   "source": "Category 10 Nashville official calendar https://www.category10.com/nashville/calendar/ (Sun Dec 20 day view); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "wildhorse",
+   "band": "Alex Smith & The Mobile Homeboys",
+   "start": "18:45",
+   "end": "22:00",
+   "stage": null,
+   "source": "Category 10 Nashville official calendar https://www.category10.com/nashville/calendar/ (Sun Dec 20 day view); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "wildhorse",
+   "band": "Lucas John",
+   "start": "20:00",
+   "end": "00:00",
+   "stage": null,
+   "source": "Category 10 Nashville official calendar https://www.category10.com/nashville/calendar/ (Sun Dec 20 day view); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "kanebrown",
+   "band": "Cami Nyx",
+   "start": "12:00",
+   "end": "16:00",
+   "stage": null,
+   "source": "Kane Brown's On Broadway official live-music page https://kanebrownsonbroadway.com/live-music/ (embedded Strumn schedule widget); 'Duo' at Kane Brown's On Broadway, Sun Dec 20 12:00-16:00 CT; seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "kanebrown",
+   "band": "Rob Riser",
+   "start": "16:00",
+   "end": "20:00",
+   "stage": null,
+   "source": "Kane Brown's On Broadway official live-music page https://kanebrownsonbroadway.com/live-music/ (embedded Strumn schedule widget); 'Band' at Kane Brown's On Broadway, Sun Dec 20 16:00-20:00 CT; seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "kanebrown",
+   "band": "Andrew Vendelis",
+   "start": "20:00",
+   "end": "00:00",
+   "stage": null,
+   "source": "Kane Brown's On Broadway official live-music page https://kanebrownsonbroadway.com/live-music/ (embedded Strumn schedule widget); 'Band' at Kane Brown's On Broadway, Sun Dec 20 20:00-00:00 CT; seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "tinroof",
+   "band": "John Pate",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Tin Roof Broadway official live-music page https://tinroofbroadway.com/live-music-events/ (embedded Strumn schedule widget); 'Daytime Set' at Tin Roof Broadway, Sun Dec 20 10:00-14:00 CT; seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "tinroof",
+   "band": "Sarah Jade",
+   "start": "14:30",
+   "end": "18:00",
+   "stage": null,
+   "source": "Tin Roof Broadway official live-music page https://tinroofbroadway.com/live-music-events/ (embedded Strumn schedule widget); 'Afternoon Set' at Tin Roof Broadway, Sun Dec 20 14:30-18:00 CT; seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "tinroof",
+   "band": "Radio Fever",
+   "start": "18:30",
+   "end": "22:00",
+   "stage": null,
+   "source": "Tin Roof Broadway official live-music page https://tinroofbroadway.com/live-music-events/ (embedded Strumn schedule widget); 'Evening Set' at Tin Roof Broadway, Sun Dec 20 18:30-22:00 CT; seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "tinroof",
+   "band": "Trey Lewis",
+   "start": "22:30",
+   "end": "02:30",
+   "stage": null,
+   "source": "Tin Roof Broadway official live-music page https://tinroofbroadway.com/live-music-events/ (embedded Strumn schedule widget); 'Late Night Set' at Tin Roof Broadway, Sun Dec 20 22:30-02:30 CT; seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-15",
+   "bar": "tinroof",
+   "band": "Sam Rife",
+   "start": "14:30",
+   "end": "18:00",
+   "stage": null,
+   "source": "Tin Roof Broadway official live-music page https://tinroofbroadway.com/live-music-events/ (embedded Strumn schedule widget); 'Afternoon Set' at Tin Roof Broadway, Tue Dec 15 14:30-18:00 CT; replaces Josh Gallagher, who was listed there on Dec 9; seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "whiskeyrow",
+   "band": "Noah Garner",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Dierks Bentley's Whiskey Row official live-music page https://dierkswhiskeyrow.com/nashville-tn/live-music/ (embedded Strumn schedule widget); '🔆 Morning Full Band Set' at Whiskey Row 1st Floor, Sun Dec 20 11:00-14:00 CT; seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "whiskeyrow",
+   "band": "Eva Maxine",
+   "start": "14:30",
+   "end": "18:30",
+   "stage": null,
+   "source": "Dierks Bentley's Whiskey Row official live-music page https://dierkswhiskeyrow.com/nashville-tn/live-music/ (embedded Strumn schedule widget); '✨ Prime Time Full Band Set' at Whiskey Row 1st Floor, Sun Dec 20 14:30-18:30 CT; seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "whiskeyrow",
+   "band": "Christian Stolz",
+   "start": "19:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Dierks Bentley's Whiskey Row official live-music page https://dierkswhiskeyrow.com/nashville-tn/live-music/ (embedded Strumn schedule widget); '✨ Prime Time Full Band Set' at Whiskey Row 1st Floor, Sun Dec 20 19:00-22:00 CT; seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "whiskeyrow",
+   "band": "Cole Tomlinson Band",
+   "start": "22:30",
+   "end": "02:30",
+   "stage": null,
+   "source": "Dierks Bentley's Whiskey Row official live-music page https://dierkswhiskeyrow.com/nashville-tn/live-music/ (embedded Strumn schedule widget); '⚡️ Closer Full Band Set' at Whiskey Row 1st Floor, Sun Dec 20 22:30-02:30 CT; seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "goodnight",
+   "band": "Sara Avalos / The Handsome Hangovers",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Jelly Roll's Goodnight Nashville official site https://goodnightnashville.com/ (Live Music Calendar, embedded Strumn widget); '🔆 Morning Full Band Set' at Jelly Roll's Goodnight Nashville, Sat Dec 19 10:00-14:00 CT; seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "goodnight",
+   "band": "Landon Parker",
+   "start": "14:30",
+   "end": "18:00",
+   "stage": null,
+   "source": "Jelly Roll's Goodnight Nashville official site https://goodnightnashville.com/ (Live Music Calendar, embedded Strumn widget); '🔆 Afternoon Full Band Set' at Jelly Roll's Goodnight Nashville, Sat Dec 19 14:30-18:00 CT; seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "jbjs",
+   "band": "Lovedrive",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Rooftop",
+   "source": "JBJ's Nashville official events page https://www.jbjsnash.com/events (embedded JamJuice bookings widget; Roof Top stage 18:00-21:00 CT, Sat Dec 19, performanceType Band); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "boogiebar",
+   "band": "Lexie Rut",
+   "start": "13:00",
+   "end": "17:00",
+   "stage": "3rd Floor",
+   "source": "Hank Williams Jr.'s Boogie Bar official live-music page https://www.hanksnash.com/live-music (embedded JamJuice schedule; 3rd Floor 13:00-17:00 CT, Sun Dec 20, performanceType Solo); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "boogiebar",
+   "band": "4 Dudes 1 Fiddle",
+   "start": "16:00",
+   "end": "20:00",
+   "stage": null,
+   "source": "Hank Williams Jr.'s Boogie Bar official live-music page https://www.hanksnash.com/live-music (embedded JamJuice schedule; main stage 16:00-20:00 CT, Sun Dec 20, performanceType Band); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "bootbarn",
+   "band": "Mark Hatt",
+   "start": "10:00",
+   "end": "14:15",
+   "stage": null,
+   "source": "The Stage on Broadway official calendar https://thestageonbroadway.com/calendar/ (embedded Broadway Entertainment Booking widget JSON https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get; Main Floor 10:00-14:15 CT, Sun Dec 20); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "bootbarn",
+   "band": "Conner Sweet Band",
+   "start": "14:45",
+   "end": "18:15",
+   "stage": null,
+   "source": "The Stage on Broadway official calendar https://thestageonbroadway.com/calendar/ (embedded Broadway Entertainment Booking widget JSON https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get; Main Floor 14:45-18:15 CT, Sun Dec 20); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "bootbarn",
+   "band": "Robert Abernathy",
+   "start": "18:45",
+   "end": "22:15",
+   "stage": null,
+   "source": "The Stage on Broadway official calendar https://thestageonbroadway.com/calendar/ (embedded Broadway Entertainment Booking widget JSON https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get; Main Floor 18:45-22:15 CT, Sun Dec 20); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "bootbarn",
+   "band": "Aaron Patrick",
+   "start": "22:45",
+   "end": "02:30",
+   "stage": null,
+   "source": "The Stage on Broadway official calendar https://thestageonbroadway.com/calendar/ (embedded Broadway Entertainment Booking widget JSON https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get; Main Floor 22:45-02:30 CT, Sun Dec 20); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "bootbarn",
+   "band": "Partners In Crime",
+   "start": "14:30",
+   "end": "18:15",
+   "stage": "Rooftop",
+   "source": "The Stage on Broadway official calendar https://thestageonbroadway.com/calendar/ (embedded Broadway Entertainment Booking widget JSON https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get; Rooftop 14:30-18:15 CT, Sun Dec 20); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "bootbarn",
+   "band": "Mike Kindel",
+   "start": "18:45",
+   "end": "22:15",
+   "stage": "Rooftop",
+   "source": "The Stage on Broadway official calendar https://thestageonbroadway.com/calendar/ (embedded Broadway Entertainment Booking widget JSON https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get; Rooftop 18:45-22:15 CT, Sun Dec 20); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "legends",
+   "band": "Los Honky Tonkers",
+   "start": "10:00",
+   "end": "14:15",
+   "stage": null,
+   "source": "Legends Corner official calendar (embedded Broadway Entertainment Booking widget JSON https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get); Legends Corner 10:00-14:15 CT, Sun Dec 20; seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "legends",
+   "band": "Blaine Bunting",
+   "start": "14:45",
+   "end": "18:15",
+   "stage": null,
+   "source": "Legends Corner official calendar (embedded Broadway Entertainment Booking widget JSON https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get); Legends Corner 14:45-18:15 CT, Sun Dec 20; seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "legends",
+   "band": "Jered Ames",
+   "start": "18:45",
+   "end": "22:15",
+   "stage": null,
+   "source": "Legends Corner official calendar (embedded Broadway Entertainment Booking widget JSON https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get); Legends Corner 18:45-22:15 CT, Sun Dec 20; seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "legends",
+   "band": "Nate Murphy",
+   "start": "22:45",
+   "end": "02:30",
+   "stage": null,
+   "source": "Legends Corner official calendar (embedded Broadway Entertainment Booking widget JSON https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get); Legends Corner 22:45-02:30 CT, Sun Dec 20; seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "acme",
+   "band": "Noelle Goodin",
+   "start": "10:30",
+   "end": "14:30",
+   "stage": null,
+   "source": "Acme Feed & Seed own calendar https://www.acmefeedandseed.com/calendar (Sun Dec 20 listing: 'Bluegrass Brunch ft. Noelle Goodin' 10:30-14:30 CT); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "acme",
+   "band": "Timbo",
+   "start": "17:00",
+   "end": "20:00",
+   "stage": null,
+   "source": "Acme Feed & Seed own calendar https://www.acmefeedandseed.com/calendar (Sun Dec 20 listing: 'Timbo' 17:00-20:00 CT); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "redneckriviera",
+   "band": "Jake Holder",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": null,
+   "source": "Redneck Riviera official events page https://redneckrivieranashville.com/events/ (Sunday 12/20 listing, start 10am CT, end not given so start+3h); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "redneckriviera",
+   "band": "Megan Golden",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Redneck Riviera official events page https://redneckrivieranashville.com/events/ (Sunday 12/20 listing, start 11am CT, end not given so start+3h); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "redneckriviera",
+   "band": "Zach Zurcher",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": null,
+   "source": "Redneck Riviera official events page https://redneckrivieranashville.com/events/ (Sunday 12/20 listing, start 2pm CT, end not given so start+3h); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "redneckriviera",
+   "band": "Sofia Nargentino",
+   "start": "15:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Redneck Riviera official events page https://redneckrivieranashville.com/events/ (Sunday 12/20 listing, start 3pm CT, end not given so start+3h); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "redneckriviera",
+   "band": "Christopher Griffiths",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "Redneck Riviera official events page https://redneckrivieranashville.com/events/ (Sunday 12/20 listing, start 6pm CT, end not given so start+3h); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "redneckriviera",
+   "band": "Lauren Rose Thayer",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "Redneck Riviera official events page https://redneckrivieranashville.com/events/ (Sunday 12/20 listing, start 10pm CT, end not given so start+3h); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-17",
+   "bar": "flp",
+   "band": "Kelly and Sara Finck",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "Honky Tonk",
+   "source": "Friends In Low Places official Live Music Schedule https://www.friendsbarnashville.com/events (site's own /api/schedule feed, Thu Dec 17 Honky Tonk 14:00-18:00 CT); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "flp",
+   "band": "Rod Youree",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "Oasis",
+   "source": "Friends In Low Places official Live Music Schedule https://www.friendsbarnashville.com/events (site's own /api/schedule feed, Fri Dec 18 Oasis 22:00-02:00 CT); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "flp",
+   "band": "BMAC",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "Oasis",
+   "source": "Friends In Low Places official Live Music Schedule https://www.friendsbarnashville.com/events (site's own /api/schedule feed, Sat Dec 19 Oasis 14:00-18:00 CT); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "flp",
+   "band": "Tera Fister",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": "Honky Tonk",
+   "source": "Friends In Low Places official Live Music Schedule https://www.friendsbarnashville.com/events (site's own /api/schedule feed, Sun Dec 20 Honky Tonk 10:00-14:00 CT); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "flp",
+   "band": "Cullen Greer",
+   "start": "12:00",
+   "end": "16:00",
+   "stage": "Oasis",
+   "source": "Friends In Low Places official Live Music Schedule https://www.friendsbarnashville.com/events (site's own /api/schedule feed, Sun Dec 20 Oasis 12:00-16:00 CT); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "flp",
+   "band": "The Other'd",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "Honky Tonk",
+   "source": "Friends In Low Places official Live Music Schedule https://www.friendsbarnashville.com/events (site's own /api/schedule feed, Sun Dec 20 Honky Tonk 14:00-18:00 CT); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "flp",
+   "band": "Chris Shrader",
+   "start": "16:00",
+   "end": "20:00",
+   "stage": "Oasis",
+   "source": "Friends In Low Places official Live Music Schedule https://www.friendsbarnashville.com/events (site's own /api/schedule feed, Sun Dec 20 Oasis 16:00-20:00 CT); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "flp",
+   "band": "Isaac Harris",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "Honky Tonk",
+   "source": "Friends In Low Places official Live Music Schedule https://www.friendsbarnashville.com/events (site's own /api/schedule feed, Sun Dec 20 Honky Tonk 18:00-22:00 CT); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "flp",
+   "band": "Michael Scalabrino",
+   "start": "20:00",
+   "end": "00:00",
+   "stage": "Oasis",
+   "source": "Friends In Low Places official Live Music Schedule https://www.friendsbarnashville.com/events (site's own /api/schedule feed, Sun Dec 20 Oasis 20:00-00:00 CT); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "flp",
+   "band": "Frankie Moody",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "Honky Tonk",
+   "source": "Friends In Low Places official Live Music Schedule https://www.friendsbarnashville.com/events (site's own /api/schedule feed, Sun Dec 20 Honky Tonk 22:00-02:00 CT); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "chiefs",
+   "band": "Beth Garner",
+   "start": "14:30",
+   "end": "18:30",
+   "stage": "Chief’s Tavern – 1st Floor",
+   "source": "Chief's on Broadway official House Artists page https://www.chiefsonbroadway.com/house-artists (weekly template: Beth Garner, Sundays; page says lineup subject to change; undated template repeated for Sun Dec 20; seen Dec 14, 2026)"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "chiefs",
+   "band": "Cay Aliese",
+   "start": "17:00",
+   "end": "20:00",
+   "stage": "Friendly Shadows – 2nd Floor",
+   "source": "Chief's on Broadway official House Artists page https://www.chiefsonbroadway.com/house-artists (weekly template: Cay Aliese, Sundays; page says lineup subject to change; undated template repeated for Sun Dec 20; seen Dec 14, 2026)"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "chiefs",
+   "band": "Cian Pedersen",
+   "start": "22:30",
+   "end": "02:00",
+   "stage": "Chief’s Tavern – 1st Floor",
+   "source": "Chief's on Broadway official House Artists page https://www.chiefsonbroadway.com/house-artists (weekly template: Cian Pedersen, Sundays; page says lineup subject to change; undated template repeated for Sun Dec 20; seen Dec 14, 2026)"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "chiefs",
+   "band": "Cort Carpenter",
+   "start": "10:30",
+   "end": "14:30",
+   "stage": "Chief’s Tavern – 1st Floor",
+   "source": "Chief's on Broadway official House Artists page https://www.chiefsonbroadway.com/house-artists (weekly template: Cort Carpenter, Sundays; page says lineup subject to change; undated template repeated for Sun Dec 20; seen Dec 14, 2026)"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "chiefs",
+   "band": "Dean Harlem",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Friendly Shadows – 2nd Floor",
+   "source": "Chief's on Broadway official House Artists page https://www.chiefsonbroadway.com/house-artists (weekly template: Dean Harlem, Sundays; page says lineup subject to change; undated template repeated for Sun Dec 20; seen Dec 14, 2026)"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "chiefs",
+   "band": "Kiely Connell",
+   "start": "14:30",
+   "end": "17:30",
+   "stage": "Redemption Bar – 5th Floor",
+   "source": "Chief's on Broadway official House Artists page https://www.chiefsonbroadway.com/house-artists (weekly template: Kiely Connell, Sundays; page says lineup subject to change; undated template repeated for Sun Dec 20; seen Dec 14, 2026)"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "chiefs",
+   "band": "Michael Leatherman",
+   "start": "20:00",
+   "end": "23:00",
+   "stage": "Friendly Shadows – 2nd Floor",
+   "source": "Chief's on Broadway official House Artists page https://www.chiefsonbroadway.com/house-artists (weekly template: Michael Leatherman, Sundays; page says lineup subject to change; undated template repeated for Sun Dec 20; seen Dec 14, 2026)"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "chiefs",
+   "band": "Timbo",
+   "start": "20:30",
+   "end": "23:00",
+   "stage": "Redemption Bar – 5th Floor",
+   "source": "Chief's on Broadway official House Artists page https://www.chiefsonbroadway.com/house-artists (weekly template: Timbo, Sundays; page says lineup subject to change; undated template repeated for Sun Dec 20; seen Dec 14, 2026)"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "chiefs",
+   "band": "Zachariah Malachi",
+   "start": "18:30",
+   "end": "22:30",
+   "stage": "Chief’s Tavern – 1st Floor",
+   "source": "Chief's on Broadway official House Artists page https://www.chiefsonbroadway.com/house-artists (weekly template: Zachariah Malachi, Sundays; page says lineup subject to change; undated template repeated for Sun Dec 20; seen Dec 14, 2026)"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "nudies",
+   "band": "John Caldwell",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "1st Floor",
+   "source": "Nudie's Honky Tonk official homepage https://www.nudieshonkytonk.com (This Week's Band Schedule, Sunday, undated weekly template, repeated for this date; 10AM; end start+3h; seen Dec 14, 2026)"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "nudies",
+   "band": "Mike Riley",
+   "start": "14:30",
+   "end": "17:30",
+   "stage": "1st Floor",
+   "source": "Nudie's Honky Tonk official homepage https://www.nudieshonkytonk.com (This Week's Band Schedule, Sunday, undated weekly template, repeated for this date; 2:30PM; end start+3h; seen Dec 14, 2026)"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "nudies",
+   "band": "Troy Woods",
+   "start": "18:30",
+   "end": "21:30",
+   "stage": "1st Floor",
+   "source": "Nudie's Honky Tonk official homepage https://www.nudieshonkytonk.com (This Week's Band Schedule, Sunday, undated weekly template, repeated for this date; 6:30PM; end start+3h; seen Dec 14, 2026)"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "nudies",
+   "band": "Stoney T",
+   "start": "22:30",
+   "end": "01:30",
+   "stage": "1st Floor",
+   "source": "Nudie's Honky Tonk official homepage https://www.nudieshonkytonk.com (This Week's Band Schedule, Sunday, undated weekly template, repeated for this date; 10:30PM; end start+3h; seen Dec 14, 2026)"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "nudies",
+   "band": "Colin Patrick",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": "Rooftop",
+   "source": "Nudie's Honky Tonk official homepage https://www.nudieshonkytonk.com (This Week's Band Schedule, Sunday, undated weekly template, repeated for this date; 12PM; end start+3h; seen Dec 14, 2026)"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "nudies",
+   "band": "Dixon Darling",
+   "start": "16:00",
+   "end": "19:00",
+   "stage": "Rooftop",
+   "source": "Nudie's Honky Tonk official homepage https://www.nudieshonkytonk.com (This Week's Band Schedule, Sunday, undated weekly template, repeated for this date; 4PM; end start+3h; seen Dec 14, 2026)"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "whiskeybent",
+   "band": "Jake Bleau - Solo Artist",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "Whiskey Bent Saloon official site schedule https://whiskeybentnash.com/live-music (site's own published schedule data, schedule_days/schedule_artists, is_published true; Sat Dec 19 22:00 CT, end not given so start+3h); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "whiskeybent",
+   "band": "Bill Roemer - Solo Artist",
+   "start": "15:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Whiskey Bent Saloon official site schedule https://whiskeybentnash.com/live-music (site's own published schedule data, schedule_days/schedule_artists, is_published true; Sun Dec 20 15:00 CT, end not given so start+3h); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "whiskeybent",
+   "band": "Ballistic - Rock Country Band",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "Whiskey Bent Saloon official site schedule https://whiskeybentnash.com/live-music (site's own published schedule data, schedule_days/schedule_artists, is_published true; Sun Dec 20 18:00 CT, end not given so start+3h); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "whiskeybent",
+   "band": "Bodacious Band",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "Whiskey Bent Saloon official site schedule https://whiskeybentnash.com/live-music (site's own published schedule data, schedule_days/schedule_artists, is_published true; Sun Dec 20 22:00 CT, end not given so start+3h); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "stillery",
+   "band": "Colin Vivolo",
+   "start": "17:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "The Stillery Downtown official events calendar https://www.thestillery.com/events/ (Downtown Nashville category, Sun Dec 20 5:00 PM - 9:00 PM); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "bootleggers",
+   "band": "Rocky Bottom",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Bootleggers Inn official Wix event page https://www.bootleggersnashville.com/event-details/rocky-bottom-2026-12-20-14-00 (Sun Dec 20, 14:00-18:00 CT; seen Dec 14, 2026)"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "bootleggers",
+   "band": "Justin Lee Band",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Bootleggers Inn official Wix event page https://www.bootleggersnashville.com/event-details/justin-lee-band-2026-12-20-18-00 (Sun Dec 20, 18:00-22:00 CT; seen Dec 14, 2026)"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "bootleggers",
+   "band": "ChiliDawg & the Pound",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Bootleggers Inn official Wix event page https://www.bootleggersnashville.com/event-details/chilidawg-the-pound-2026-12-20-22-00 (Sun Dec 20, 22:00-02:00 CT; seen Dec 14, 2026)"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "roberts",
+   "band": "Joshua Hedley & The Hedliners",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": null,
+   "source": "Robert's Western World official Band Schedule page https://www.robertswesternworld.com/band-schedule (December 2026 poster image Band-Schedule-December-2026.jpg, Fri Dec 18 column, 10:00AM start listed, end not given so start+3h); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "roberts",
+   "band": "Wendy Newcomer",
+   "start": "14:30",
+   "end": "17:30",
+   "stage": null,
+   "source": "Robert's Western World official Band Schedule page https://www.robertswesternworld.com/band-schedule (December 2026 poster image Band-Schedule-December-2026.jpg, Fri Dec 18 column, 2:30PM start listed, end not given so start+3h); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "roberts",
+   "band": "Kelley's Heroes",
+   "start": "18:30",
+   "end": "21:30",
+   "stage": null,
+   "source": "Robert's Western World official Band Schedule page https://www.robertswesternworld.com/band-schedule (December 2026 poster image Band-Schedule-December-2026.jpg, Fri Dec 18 column, 6:30PM start listed, end not given so start+3h); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "roberts",
+   "band": "Brandon Birkedahl & Beer Joint Jumpers",
+   "start": "22:30",
+   "end": "01:30",
+   "stage": null,
+   "source": "Robert's Western World official Band Schedule page https://www.robertswesternworld.com/band-schedule (December 2026 poster image Band-Schedule-December-2026.jpg, Fri Dec 18 column, 10:30PM start listed, end not given so start+3h); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "roberts",
+   "band": "Paul Kramer & The Meech Boys",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": null,
+   "source": "Robert's Western World official Band Schedule page https://www.robertswesternworld.com/band-schedule (December 2026 poster image Band-Schedule-December-2026.jpg, Sat Dec 19 column, 10:00AM start listed, end not given so start+3h); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "roberts",
+   "band": "Wendy Newcomer",
+   "start": "14:30",
+   "end": "17:30",
+   "stage": null,
+   "source": "Robert's Western World official Band Schedule page https://www.robertswesternworld.com/band-schedule (December 2026 poster image Band-Schedule-December-2026.jpg, Sat Dec 19 column, 2:30PM start listed, end not given so start+3h); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "roberts",
+   "band": "Kelley's Heroes",
+   "start": "18:30",
+   "end": "21:30",
+   "stage": null,
+   "source": "Robert's Western World official Band Schedule page https://www.robertswesternworld.com/band-schedule (December 2026 poster image Band-Schedule-December-2026.jpg, Sat Dec 19 column, 6:30PM start listed, end not given so start+3h); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "roberts",
+   "band": "Robbie Muzick",
+   "start": "22:30",
+   "end": "01:30",
+   "stage": null,
+   "source": "Robert's Western World official Band Schedule page https://www.robertswesternworld.com/band-schedule (December 2026 poster image Band-Schedule-December-2026.jpg, Sat Dec 19 column, 10:30PM start listed, end not given so start+3h); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "roberts",
+   "band": "Perley Curtis",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": null,
+   "source": "Robert's Western World official Band Schedule page https://www.robertswesternworld.com/band-schedule (December 2026 poster image Band-Schedule-December-2026.jpg, Sun Dec 20 column, 12:00PM start listed, end not given so start+3h); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "roberts",
+   "band": "John England & The Western Swingers",
+   "start": "14:30",
+   "end": "17:30",
+   "stage": null,
+   "source": "Robert's Western World official Band Schedule page https://www.robertswesternworld.com/band-schedule (December 2026 poster image Band-Schedule-December-2026.jpg, Sun Dec 20 column, 2:30PM start listed, end not given so start+3h); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "roberts",
+   "band": "Chris Casello Trio",
+   "start": "18:30",
+   "end": "21:30",
+   "stage": null,
+   "source": "Robert's Western World official Band Schedule page https://www.robertswesternworld.com/band-schedule (December 2026 poster image Band-Schedule-December-2026.jpg, Sun Dec 20 column, 6:30PM start listed, end not given so start+3h); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "roberts",
+   "band": "Sweet Megg",
+   "start": "22:30",
+   "end": "01:30",
+   "stage": null,
+   "source": "Robert's Western World official Band Schedule page https://www.robertswesternworld.com/band-schedule (December 2026 poster image Band-Schedule-December-2026.jpg, Sun Dec 20 column, 10:30PM start listed, end not given so start+3h); seen Dec 14, 2026"
+  },
+  {
+   "date": "2026-12-16",
+   "bar": "rippys",
+   "band": "Rod Janzen",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Daily schedule tab, Main section, Wednesday column, 6:00 PM row), seen Dec 14 2026 9:15 AM PT; sheet header still shows an old 2020 week date, ignored per Rippy's standing rule"
+  },
+  {
+   "date": "2026-12-16",
+   "bar": "rippys",
+   "band": "Ricky Rioux",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Daily schedule tab, Main section, Wednesday column, 10:00 PM row), seen Dec 14 2026 9:15 AM PT; sheet header still shows an old 2020 week date, ignored per Rippy's standing rule"
+  },
+  {
+   "date": "2026-12-16",
+   "bar": "rippys",
+   "band": "Paula Joe",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Daily schedule tab, 2nd section, Wednesday column, 2:00 PM row), seen Dec 14 2026 9:15 AM PT; sheet header still shows an old 2020 week date, ignored per Rippy's standing rule"
+  },
+  {
+   "date": "2026-12-16",
+   "bar": "rippys",
+   "band": "Donavin",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Daily schedule tab, 2nd section, Wednesday column, 6:00 PM row), seen Dec 14 2026 9:15 AM PT; sheet header still shows an old 2020 week date, ignored per Rippy's standing rule"
+  },
+  {
+   "date": "2026-12-16",
+   "bar": "rippys",
+   "band": "Kaia band",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Daily schedule tab, 2nd section, Wednesday column, 10:00 PM row), seen Dec 14 2026 9:15 AM PT; sheet header still shows an old 2020 week date, ignored per Rippy's standing rule"
+  },
+  {
+   "date": "2026-12-16",
+   "bar": "rippys",
+   "band": "Freebird",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "Side Room",
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Daily schedule tab, 3rd section, Wednesday column, 10:00 PM row), seen Dec 14 2026 9:15 AM PT; sheet header still shows an old 2020 week date, ignored per Rippy's standing rule"
+  },
+  {
+   "date": "2026-12-17",
+   "bar": "rippys",
+   "band": "Brandon Pretty",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Daily schedule tab, Main section, Thursday column, 10:00 PM row), seen Dec 14 2026 9:15 AM PT; sheet header still shows an old 2020 week date, ignored per Rippy's standing rule"
+  },
+  {
+   "date": "2026-12-17",
+   "bar": "rippys",
+   "band": "Bud",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Daily schedule tab, 2nd section, Thursday column, 2:00 PM row), seen Dec 14 2026 9:15 AM PT; sheet header still shows an old 2020 week date, ignored per Rippy's standing rule"
+  },
+  {
+   "date": "2026-12-17",
+   "bar": "rippys",
+   "band": "Jay Marlar",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Daily schedule tab, 2nd section, Thursday column, 6:00 PM row), seen Dec 14 2026 9:15 AM PT; sheet header still shows an old 2020 week date, ignored per Rippy's standing rule"
+  },
+  {
+   "date": "2026-12-17",
+   "bar": "rippys",
+   "band": "Dalton Black",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Daily schedule tab, 2nd section, Thursday column, 10:00 PM row), seen Dec 14 2026 9:15 AM PT; sheet header still shows an old 2020 week date, ignored per Rippy's standing rule"
+  },
+  {
+   "date": "2026-12-17",
+   "bar": "rippys",
+   "band": "John Mathew",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "Side Room",
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Daily schedule tab, 3rd section, Thursday column, 10:00 PM row), seen Dec 14 2026 9:15 AM PT; sheet header still shows an old 2020 week date, ignored per Rippy's standing rule"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "rippys",
+   "band": "Derek Allen",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Daily schedule tab, Main section, Friday column, 10:00 PM row), seen Dec 14 2026 9:15 AM PT; sheet header still shows an old 2020 week date, ignored per Rippy's standing rule"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "rippys",
+   "band": "Melanie Murray",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Daily schedule tab, 2nd section, Friday column, 2:00 PM row), seen Dec 14 2026 9:15 AM PT; sheet header still shows an old 2020 week date, ignored per Rippy's standing rule"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "rippys",
+   "band": "Justin Corley",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Daily schedule tab, 2nd section, Friday column, 6:00 PM row), seen Dec 14 2026 9:15 AM PT; sheet header still shows an old 2020 week date, ignored per Rippy's standing rule"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "rippys",
+   "band": "Patrick Kenny",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Daily schedule tab, 2nd section, Friday column, 10:00 PM row), seen Dec 14 2026 9:15 AM PT; sheet header still shows an old 2020 week date, ignored per Rippy's standing rule"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "rippys",
+   "band": "Tim Andrews",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "Side Room",
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Daily schedule tab, 3rd section, Friday column, 6:00 PM row), seen Dec 14 2026 9:15 AM PT; sheet header still shows an old 2020 week date, ignored per Rippy's standing rule"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "rippys",
+   "band": "Micheal Pope",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Daily schedule tab, Main section, Saturday column, 10:00 PM row), seen Dec 14 2026 9:15 AM PT; sheet header still shows an old 2020 week date, ignored per Rippy's standing rule"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "rippys",
+   "band": "Justin Corley",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Daily schedule tab, 2nd section, Saturday column, 6:00 PM row), seen Dec 14 2026 9:15 AM PT; sheet header still shows an old 2020 week date, ignored per Rippy's standing rule"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "rippys",
+   "band": "Tim Andrews",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "Side Room",
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Daily schedule tab, 3rd section, Saturday column, 6:00 PM row), seen Dec 14 2026 9:15 AM PT; sheet header still shows an old 2020 week date, ignored per Rippy's standing rule"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "rippys",
+   "band": "John Mathew",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "Side Room",
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Daily schedule tab, 3rd section, Saturday column, 10:00 PM row), seen Dec 14 2026 9:15 AM PT; sheet header still shows an old 2020 week date, ignored per Rippy's standing rule"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "rippys",
+   "band": "Tim Andrews",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Daily schedule tab, Main section, Sunday column, 6:00 PM row), seen Dec 14 2026 9:15 AM PT; sheet header still shows an old 2020 week date, ignored per Rippy's standing rule"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "rippys",
+   "band": "Lillie O'Hearn",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Daily schedule tab, Main section, Sunday column, 10:00 PM row), seen Dec 14 2026 9:15 AM PT; sheet header still shows an old 2020 week date, ignored per Rippy's standing rule"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "rippys",
+   "band": "Donavin",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Daily schedule tab, 2nd section, Sunday column, 6:00 PM row), seen Dec 14 2026 9:15 AM PT; sheet header still shows an old 2020 week date, ignored per Rippy's standing rule"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "rippys",
+   "band": "Benny and the Jets",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Daily schedule tab, 2nd section, Sunday column, 10:00 PM row), seen Dec 14 2026 9:15 AM PT; sheet header still shows an old 2020 week date, ignored per Rippy's standing rule"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "rippys",
+   "band": "Ricky Rioux",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "Side Room",
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Daily schedule tab, 3rd section, Sunday column, 6:00 PM row), seen Dec 14 2026 9:15 AM PT; sheet header still shows an old 2020 week date, ignored per Rippy's standing rule"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "rippys",
+   "band": "Dexter",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "Side Room",
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Daily schedule tab, 3rd section, Sunday column, 10:00 PM row), seen Dec 14 2026 9:15 AM PT; sheet header still shows an old 2020 week date, ignored per Rippy's standing rule"
+  },
+  {
+   "date": "2026-12-16",
+   "bar": "tootsies",
+   "band": "Ken Taylor",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab, Main section, Wednesday column, 10:00 AM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-16",
+   "bar": "tootsies",
+   "band": "Chris Essex",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab, Main section, Wednesday column, 10:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-16",
+   "bar": "tootsies",
+   "band": "Cameron Oliver",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab, 2nd section, Wednesday column, 2:00 PM row (cell reads 'Cameron Olivier')), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-16",
+   "bar": "tootsies",
+   "band": "Bud",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab, 2nd section, Wednesday column, 10:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-16",
+   "bar": "tootsies",
+   "band": "Emi Pellegrino band",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab, 3rd section, Wednesday column, 10:00 AM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-16",
+   "bar": "tootsies",
+   "band": "David Ray",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab, 3rd section, Wednesday column, 6:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-16",
+   "bar": "tootsies",
+   "band": "Micheal Pope",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab, 3rd section, Wednesday column, 10:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-17",
+   "bar": "tootsies",
+   "band": "Beth Garner",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab, Main section, Thursday column, 10:00 AM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-17",
+   "bar": "tootsies",
+   "band": "David Ray",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab, Main section, Thursday column, 6:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-17",
+   "bar": "tootsies",
+   "band": "Derek Allen",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab, Main section, Thursday column, 10:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-17",
+   "bar": "tootsies",
+   "band": "Dexter",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab, 2nd section, Thursday column, 2:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-17",
+   "bar": "tootsies",
+   "band": "Marie Wise-Hawkins",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab, 2nd section, Thursday column, 6:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "tootsies",
+   "band": "Thomas Scott band",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab, Main section, Friday column, 10:00 AM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "tootsies",
+   "band": "David Ray",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab, Main section, Friday column, 6:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "tootsies",
+   "band": "Noah Johnson",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab, Main section, Friday column, 10:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "tootsies",
+   "band": "Joey Falcone",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab, 2nd section, Friday column, 10:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "tootsies",
+   "band": "Anita Hill",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab, 3rd section, Friday column, 2:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "tootsies",
+   "band": "Jackson Capps",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab, 3rd section, Friday column, 6:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "tootsies",
+   "band": "Morgan Ray",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab, 3rd section, Friday column, 10:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "tootsies",
+   "band": "Thomas Scott band",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab, Main section, Saturday column, 10:00 AM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "tootsies",
+   "band": "Patrick Kenny Band",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab, Main section, Saturday column, 2:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "tootsies",
+   "band": "Noah Johnson",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab, Main section, Saturday column, 10:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "tootsies",
+   "band": "Rod Janzen",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab, 2nd section, Saturday column, 2:00 PM row (cell reads 'Rod Jansen'; site spells the act 'Rod Janzen')), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "tootsies",
+   "band": "Avery Franks",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab, 2nd section, Saturday column, 6:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "tootsies",
+   "band": "Chris Essex",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab, 2nd section, Saturday column, 10:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "tootsies",
+   "band": "Derek Allen",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab, 3rd section, Saturday column, 6:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "tootsies",
+   "band": "Jacob Martin",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab, 3rd section, Saturday column, 10:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "tootsies",
+   "band": "Patrick Kenny band",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab, Main section, Sunday column, 10:00 AM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "tootsies",
+   "band": "Rod Janzen",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab, Main section, Sunday column, 2:00 PM row (cell reads 'Rod Jansen'; site spells the act 'Rod Janzen')), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "tootsies",
+   "band": "David Ray",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab, Main section, Sunday column, 6:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "tootsies",
+   "band": "Noah Johnson",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab, Main section, Sunday column, 10:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "tootsies",
+   "band": "Bobby Jo",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab, 2nd section, Sunday column, 2:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "tootsies",
+   "band": "Jennie Wynn",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab, 2nd section, Sunday column, 6:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "tootsies",
+   "band": "Joey Falcone",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab, 2nd section, Sunday column, 10:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "tootsies",
+   "band": "Macy Tabor",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab, 3rd section, Sunday column, 10:00 AM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "tootsies",
+   "band": "Micheal Pope",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab, 3rd section, Sunday column, 2:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "tootsies",
+   "band": "Derek Allen",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab, 3rd section, Sunday column, 6:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "tootsies",
+   "band": "Jacob Martin",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab, 3rd section, Sunday column, 10:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-16",
+   "bar": "honkytonkcentral",
+   "band": "Anita Hill",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Honky Tonk Central (https://docs.google.com/spreadsheets/d/16S6tlF0UXGmKHI3MY3VcpGAxsSX18MQj7D-upDu_WSE, linked from honkytonkschool.org/schedules, Daily schedule tab, Main section, Wednesday column, 2:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-16",
+   "bar": "honkytonkcentral",
+   "band": "Jay Marlar",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Honky Tonk Central (https://docs.google.com/spreadsheets/d/16S6tlF0UXGmKHI3MY3VcpGAxsSX18MQj7D-upDu_WSE, linked from honkytonkschool.org/schedules, Daily schedule tab, Main section, Wednesday column, 6:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-16",
+   "bar": "honkytonkcentral",
+   "band": "Brennan Hansen",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School public schedule sheet for Honky Tonk Central (https://docs.google.com/spreadsheets/d/16S6tlF0UXGmKHI3MY3VcpGAxsSX18MQj7D-upDu_WSE, linked from honkytonkschool.org/schedules, Daily schedule tab, 2nd section, Wednesday column, 6:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-16",
+   "bar": "honkytonkcentral",
+   "band": "Smitty",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School public schedule sheet for Honky Tonk Central (https://docs.google.com/spreadsheets/d/16S6tlF0UXGmKHI3MY3VcpGAxsSX18MQj7D-upDu_WSE, linked from honkytonkschool.org/schedules, Daily schedule tab, 2nd section, Wednesday column, 10:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-17",
+   "bar": "honkytonkcentral",
+   "band": "Landon Lingerfelt band",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Honky Tonk Central (https://docs.google.com/spreadsheets/d/16S6tlF0UXGmKHI3MY3VcpGAxsSX18MQj7D-upDu_WSE, linked from honkytonkschool.org/schedules, Daily schedule tab, Main section, Thursday column, 2:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-17",
+   "bar": "honkytonkcentral",
+   "band": "Daniell Winfree",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Honky Tonk Central (https://docs.google.com/spreadsheets/d/16S6tlF0UXGmKHI3MY3VcpGAxsSX18MQj7D-upDu_WSE, linked from honkytonkschool.org/schedules, Daily schedule tab, Main section, Thursday column, 6:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-17",
+   "bar": "honkytonkcentral",
+   "band": "Jonny Gray",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Honky Tonk Central (https://docs.google.com/spreadsheets/d/16S6tlF0UXGmKHI3MY3VcpGAxsSX18MQj7D-upDu_WSE, linked from honkytonkschool.org/schedules, Daily schedule tab, Main section, Thursday column, 10:00 PM row (cell reads 'Jonny Grey')), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-17",
+   "bar": "honkytonkcentral",
+   "band": "Brennan Hansen",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School public schedule sheet for Honky Tonk Central (https://docs.google.com/spreadsheets/d/16S6tlF0UXGmKHI3MY3VcpGAxsSX18MQj7D-upDu_WSE, linked from honkytonkschool.org/schedules, Daily schedule tab, 2nd section, Thursday column, 6:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "honkytonkcentral",
+   "band": "Jacob Martin",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Honky Tonk Central (https://docs.google.com/spreadsheets/d/16S6tlF0UXGmKHI3MY3VcpGAxsSX18MQj7D-upDu_WSE, linked from honkytonkschool.org/schedules, Daily schedule tab, Main section, Friday column, 10:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "honkytonkcentral",
+   "band": "Jenny Wynn",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School public schedule sheet for Honky Tonk Central (https://docs.google.com/spreadsheets/d/16S6tlF0UXGmKHI3MY3VcpGAxsSX18MQj7D-upDu_WSE, linked from honkytonkschool.org/schedules, Daily schedule tab, 2nd section, Friday column, 2:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "honkytonkcentral",
+   "band": "Daniell Winfree",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School public schedule sheet for Honky Tonk Central (https://docs.google.com/spreadsheets/d/16S6tlF0UXGmKHI3MY3VcpGAxsSX18MQj7D-upDu_WSE, linked from honkytonkschool.org/schedules, Daily schedule tab, 2nd section, Friday column, 6:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "honkytonkcentral",
+   "band": "Brandon Pretty",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School public schedule sheet for Honky Tonk Central (https://docs.google.com/spreadsheets/d/16S6tlF0UXGmKHI3MY3VcpGAxsSX18MQj7D-upDu_WSE, linked from honkytonkschool.org/schedules, Daily schedule tab, 2nd section, Friday column, 10:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "honkytonkcentral",
+   "band": "Kiai",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "3rd Floor",
+   "source": "Honky Tonk School public schedule sheet for Honky Tonk Central (https://docs.google.com/spreadsheets/d/16S6tlF0UXGmKHI3MY3VcpGAxsSX18MQj7D-upDu_WSE, linked from honkytonkschool.org/schedules, Daily schedule tab, 3rd section, Friday column, 10:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "honkytonkcentral",
+   "band": "Morgan Frazier",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Honky Tonk Central (https://docs.google.com/spreadsheets/d/16S6tlF0UXGmKHI3MY3VcpGAxsSX18MQj7D-upDu_WSE, linked from honkytonkschool.org/schedules, Daily schedule tab, Main section, Saturday column, 6:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "honkytonkcentral",
+   "band": "Jinx",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School public schedule sheet for Honky Tonk Central (https://docs.google.com/spreadsheets/d/16S6tlF0UXGmKHI3MY3VcpGAxsSX18MQj7D-upDu_WSE, linked from honkytonkschool.org/schedules, Daily schedule tab, 2nd section, Saturday column, 2:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "honkytonkcentral",
+   "band": "Brandon Pretty",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School public schedule sheet for Honky Tonk Central (https://docs.google.com/spreadsheets/d/16S6tlF0UXGmKHI3MY3VcpGAxsSX18MQj7D-upDu_WSE, linked from honkytonkschool.org/schedules, Daily schedule tab, 2nd section, Saturday column, 6:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "honkytonkcentral",
+   "band": "Smitty",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "3rd Floor",
+   "source": "Honky Tonk School public schedule sheet for Honky Tonk Central (https://docs.google.com/spreadsheets/d/16S6tlF0UXGmKHI3MY3VcpGAxsSX18MQj7D-upDu_WSE, linked from honkytonkschool.org/schedules, Daily schedule tab, 3rd section, Saturday column, 10:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "honkytonkcentral",
+   "band": "Josh Sampson band",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Honky Tonk Central (https://docs.google.com/spreadsheets/d/16S6tlF0UXGmKHI3MY3VcpGAxsSX18MQj7D-upDu_WSE, linked from honkytonkschool.org/schedules, Daily schedule tab, Main section, Sunday column, 10:00 AM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "honkytonkcentral",
+   "band": "Chris Essex",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Honky Tonk Central (https://docs.google.com/spreadsheets/d/16S6tlF0UXGmKHI3MY3VcpGAxsSX18MQj7D-upDu_WSE, linked from honkytonkschool.org/schedules, Daily schedule tab, Main section, Sunday column, 6:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "honkytonkcentral",
+   "band": "Smitty",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School public schedule sheet for Honky Tonk Central (https://docs.google.com/spreadsheets/d/16S6tlF0UXGmKHI3MY3VcpGAxsSX18MQj7D-upDu_WSE, linked from honkytonkschool.org/schedules, Daily schedule tab, 2nd section, Sunday column, 2:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "honkytonkcentral",
+   "band": "Aiden Moore band",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School public schedule sheet for Honky Tonk Central (https://docs.google.com/spreadsheets/d/16S6tlF0UXGmKHI3MY3VcpGAxsSX18MQj7D-upDu_WSE, linked from honkytonkschool.org/schedules, Daily schedule tab, 2nd section, Sunday column, 6:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "honkytonkcentral",
+   "band": "John Matthew",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School public schedule sheet for Honky Tonk Central (https://docs.google.com/spreadsheets/d/16S6tlF0UXGmKHI3MY3VcpGAxsSX18MQj7D-upDu_WSE, linked from honkytonkschool.org/schedules, Daily schedule tab, 2nd section, Sunday column, 10:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-17",
+   "bar": "honkytonkcentral",
+   "band": "Friends With Bennys",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School public schedule sheet for Honky Tonk Central (https://docs.google.com/spreadsheets/d/16S6tlF0UXGmKHI3MY3VcpGAxsSX18MQj7D-upDu_WSE, linked from honkytonkschool.org/schedules, Daily schedule tab, 2nd section, Thursday column, 2:00 PM row (cell reads 'Benny'; the Benny Thomas Band's own Instagram post, @bennythomasband, seen Dec 13 2026, says Friends with Bennys play Honky Tonk Central Thursday 2-6 PM)), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-16",
+   "bar": "kidrock",
+   "band": "Pierce White",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab, Main section, Wednesday column, 10:00 AM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-16",
+   "bar": "kidrock",
+   "band": "Scott Collier",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab, Main section, Wednesday column, 2:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-16",
+   "bar": "kidrock",
+   "band": "John Stone",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab, Main section, Wednesday column, 6:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-16",
+   "bar": "kidrock",
+   "band": "Aaron Sparling",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab, Main section, Wednesday column, 10:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-16",
+   "bar": "kidrock",
+   "band": "Freel",
+   "start": "11:00",
+   "end": "15:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab, Rooftop/Level 4 section, Wednesday column, 11:00 AM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-16",
+   "bar": "kidrock",
+   "band": "Joyful Noise",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab, Rooftop/Level 4 section, Wednesday column, 2:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-16",
+   "bar": "kidrock",
+   "band": "Yankee Drawl",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab, Rooftop/Level 4 section, Wednesday column, 10:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-17",
+   "bar": "kidrock",
+   "band": "Scott Collier",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab, Main section, Thursday column, 2:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-17",
+   "bar": "kidrock",
+   "band": "Bridget Miozzi band",
+   "start": "11:00",
+   "end": "15:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab, Rooftop/Level 4 section, Thursday column, 11:00 AM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-17",
+   "bar": "kidrock",
+   "band": "Smitty",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab, Rooftop/Level 4 section, Thursday column, 2:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-17",
+   "bar": "kidrock",
+   "band": "Rod Janzen",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab, Rooftop/Level 4 section, Thursday column, 6:00 PM row (cell reads 'Rod Jansen'; site spells the act 'Rod Janzen')), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "kidrock",
+   "band": "Pierce White",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab, Main section, Friday column, 10:00 AM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "kidrock",
+   "band": "Dean James",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab, Main section, Friday column, 6:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "kidrock",
+   "band": "Mantz",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab, Main section, Friday column, 10:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "kidrock",
+   "band": "Thomas Deschamps",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab, 2nd section, Friday column, 6:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "kidrock",
+   "band": "Freel",
+   "start": "11:00",
+   "end": "15:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab, Rooftop/Level 4 section, Friday column, 11:00 AM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "kidrock",
+   "band": "Orio",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab, Rooftop/Level 4 section, Friday column, 2:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "kidrock",
+   "band": "Abby K",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab, Rooftop/Level 4 section, Friday column, 6:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "kidrock",
+   "band": "Pierce White",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab, Main section, Saturday column, 10:00 AM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "kidrock",
+   "band": "John Stone",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab, Main section, Saturday column, 2:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "kidrock",
+   "band": "Dean James",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab, Main section, Saturday column, 6:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "kidrock",
+   "band": "Rob Fercenz",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab, 2nd section, Saturday column, 2:00 PM row (cell reads 'Rob Fercenz')), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "kidrock",
+   "band": "Daniel Winfree",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab, 2nd section, Saturday column, 10:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "kidrock",
+   "band": "Aden Moore band",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "3rd Floor",
+   "source": "Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab, 3rd section, Saturday column, 6:00 PM row (cell reads 'Aden Moore band')), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "kidrock",
+   "band": "Brennan Hansen",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "3rd Floor",
+   "source": "Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab, 3rd section, Saturday column, 10:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "kidrock",
+   "band": "Abby K",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab, Rooftop/Level 4 section, Saturday column, 2:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "kidrock",
+   "band": "Ember Stokes",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab, Rooftop/Level 4 section, Saturday column, 6:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "kidrock",
+   "band": "Dean James",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab, Main section, Sunday column, 6:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "kidrock",
+   "band": "Yankee Drawl",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab, Rooftop/Level 4 section, Sunday column, 6:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "kidrock",
+   "band": "Daniel Winfree",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab, Rooftop/Level 4 section, Sunday column, 10:00 PM row), seen Dec 14 2026 9:15 AM PT"
+  },
+  {
+   "date": "2026-12-14",
+   "bar": "luckybastard",
+   "band": "Samantha Stroh",
+   "start": "16:00",
+   "end": "20:00",
+   "stage": null,
+   "source": "Lucky Bastard Saloon's own Instagram story (@luckybastardsaloon, 'December 14', posted about 8 AM PT Dec 14 2026, seen Dec 14 2026; story names no stage; story spells the act 'Ricky Rocker'): Samantha Stroh 4-8 PM"
+  },
+  {
+   "date": "2026-12-14",
+   "bar": "luckybastard",
+   "band": "Ricky Rooker",
+   "start": "20:00",
+   "end": "00:00",
+   "stage": null,
+   "source": "Lucky Bastard Saloon's own Instagram story (@luckybastardsaloon, 'December 14', posted about 8 AM PT Dec 14 2026, seen Dec 14 2026; story names no stage; story spells the act 'Ricky Rocker'): Ricky Rooker 8 PM-12 AM"
+  },
+  {
+   "date": "2026-12-14",
+   "bar": "whiskeyriver",
+   "band": "Aaron Holt",
+   "start": "12:00",
+   "end": "16:00",
+   "stage": null,
+   "source": "Whiskey River Saloon's own Instagram story (@whiskeyriversaloonnashville, posted about 7 AM PT Dec 14 2026, seen Dec 14 2026): 12-4 PM"
+  },
+  {
+   "date": "2026-12-14",
+   "bar": "whiskeyriver",
+   "band": "Zack Whitley",
+   "start": "16:00",
+   "end": "20:00",
+   "stage": null,
+   "source": "Whiskey River Saloon's own Instagram story (@whiskeyriversaloonnashville, posted about 7 AM PT Dec 14 2026, seen Dec 14 2026): 4-8 PM"
+  },
+  {
+   "date": "2026-12-14",
+   "bar": "whiskeyriver",
+   "band": "Trent Ingram",
+   "start": "20:00",
+   "end": "00:00",
+   "stage": null,
+   "source": "Whiskey River Saloon's own Instagram story (@whiskeyriversaloonnashville, posted about 7 AM PT Dec 14 2026, seen Dec 14 2026): 8 PM-12 AM"
   }
  ],
  "closures": [
+  {
+   "bar": "roberts",
+   "date": "2026-12-14",
+   "closed_from": "10:00",
+   "closed_to": "03:00",
+   "source": "Robert's Western World own Instagram post (Dec 13 2026, about 11:48 AM PT): closed Monday Dec 14; the December schedule post also marks Dec 14 CLOSED; seen Dec 14, 2026"
+  },
   {
    "bar": "roberts",
    "date": "2026-11-25",
