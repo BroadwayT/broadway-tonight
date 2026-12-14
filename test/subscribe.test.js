@@ -244,3 +244,142 @@ test('subscribe rate limit is 5 an hour per IP',async()=>{
     await new Promise(resolve=>server.close(resolve));
   }
 });
+
+function appWithBeehiiv(db,fetchFn,extra){
+  const app=express();
+  app.set('trust proxy',true);
+  app.use(express.json());
+  const analytics=A.mount(app,db,{now:()=>NOON,token:'stats-secret'});
+  SUB.mount(app,db,Object.assign({
+    analytics,
+    now:()=>NOON,
+    beehiivApiKey:'test-key',
+    beehiivPublicationId:'pub_00000000-0000-0000-0000-000000000000',
+    beehiivFetch:fetchFn
+  },extra||{}));
+  return app;
+}
+function okFetch(){
+  const calls=[];
+  const fn=async (url,init)=>{
+    calls.push({url,init});
+    return {ok:true,status:201};
+  };
+  fn.calls=calls;
+  return fn;
+}
+
+test('new signup posts to beehiiv with utm and referring page, and a beehiiv failure still saves locally',async()=>{
+  const db=mem();
+  const fetchFn=okFetch();
+  const app=appWithBeehiiv(db,fetchFn,{beehiivAutomationId:'aut_welcome'});
+  const server=await listen(app);
+  const base='http://127.0.0.1:'+server.address().port;
+  try{
+    const ok=await post(base,{
+      email:'fan@example.com',
+      source:'/bar/Tootsies/',
+      utm_source:'ig',
+      utm_medium:'social',
+      utm_campaign:'nov-picks'
+    },'203.0.113.21');
+    assert.equal(ok.status,200);
+    assert.equal(ok.body.ok,true);
+    assert.equal(db.prepare("SELECT email FROM subscribers").get().email,'fan@example.com');
+    assert.equal(fetchFn.calls.length,1);
+    const call=fetchFn.calls[0];
+    assert.equal(call.url,'https://api.beehiiv.com/v2/publications/pub_00000000-0000-0000-0000-000000000000/subscriptions');
+    assert.equal(call.init.method,'POST');
+    assert.equal(call.init.headers.Authorization,'Bearer test-key');
+    assert.equal(call.init.headers['Content-Type'],'application/json');
+    assert.deepEqual(JSON.parse(call.init.body),{
+      email:'fan@example.com',
+      reactivate_existing:false,
+      send_welcome_email:false,
+      utm_source:'ig',
+      utm_medium:'social',
+      utm_campaign:'nov-picks',
+      referring_site:'https://broadwaytonightnash.com/bar/tootsies',
+      automation_ids:['aut_welcome']
+    });
+
+    const again=await post(base,{email:'fan@example.com',source:'/'},'203.0.113.21');
+    assert.equal(again.body.duplicate,true);
+    assert.equal(fetchFn.calls.length,2);
+
+    const boom=async()=>{throw new Error('beehiiv down');};
+    const app2=appWithBeehiiv(mem(),boom);
+    const server2=await listen(app2);
+    const base2='http://127.0.0.1:'+server2.address().port;
+    try{
+      const saved=await post(base2,{email:'new@example.com',source:'/'},'203.0.113.22');
+      assert.equal(saved.status,200);
+      assert.equal(saved.body.ok,true);
+    }finally{
+      await new Promise(resolve=>server2.close(resolve));
+    }
+
+    const rejected=async()=>({ok:false,status:500});
+    const db3=mem();
+    const app3=appWithBeehiiv(db3,rejected);
+    const server3=await listen(app3);
+    const base3='http://127.0.0.1:'+server3.address().port;
+    try{
+      const saved=await post(base3,{email:'kept@example.com',source:'/'},'203.0.113.23');
+      assert.equal(saved.status,200);
+      assert.equal(db3.prepare("SELECT email FROM subscribers").get().email,'kept@example.com');
+    }finally{
+      await new Promise(resolve=>server3.close(resolve));
+    }
+
+    const unused=okFetch();
+    const db4=mem();
+    const bare=express();
+    bare.set('trust proxy',true);
+    bare.use(express.json());
+    const analytics=A.mount(bare,db4,{now:()=>NOON,token:'stats-secret'});
+    SUB.mount(bare,db4,{analytics,now:()=>NOON,beehiivFetch:unused});
+    const server4=await listen(bare);
+    const base4='http://127.0.0.1:'+server4.address().port;
+    try{
+      const noCreds=await post(base4,{email:'local-only@example.com',source:'/'},'203.0.113.24');
+      assert.equal(noCreds.status,200);
+      assert.equal(unused.calls.length,0);
+      const bot=await post(base4,{email:'bot@example.com',hp_field:'spam',source:'/'},'203.0.113.24');
+      assert.equal(bot.status,200);
+      assert.equal(unused.calls.length,0);
+    }finally{
+      await new Promise(resolve=>server4.close(resolve));
+    }
+  }finally{
+    await new Promise(resolve=>server.close(resolve));
+  }
+});
+
+test('beehiiv resubscribe sets reactivate_existing and honeypot never calls beehiiv',async()=>{
+  const db=mem();
+  const fetchFn=okFetch();
+  const app=appWithBeehiiv(db,fetchFn);
+  const server=await listen(app);
+  const base='http://127.0.0.1:'+server.address().port;
+  try{
+    await post(base,{email:'fan@example.com',source:'/'},'203.0.113.25');
+    const token=db.prepare('SELECT unsubscribe_token FROM subscribers').get().unsubscribe_token;
+    await fetch(base+'/unsubscribe?token='+token);
+    fetchFn.calls.length=0;
+    const bot=await post(base,{email:'bot@example.com',hp_field:'x',source:'/'},'203.0.113.25');
+    assert.equal(bot.status,200);
+    assert.equal(fetchFn.calls.length,0);
+    const back=await post(base,{email:'fan@example.com',source:'/lineup'},'203.0.113.25');
+    assert.equal(back.status,200);
+    assert.equal(back.body.message,SUB.MSG_OK);
+    assert.equal(fetchFn.calls.length,1);
+    const payload=JSON.parse(fetchFn.calls[0].init.body);
+    assert.equal(payload.reactivate_existing,true);
+    assert.equal(payload.email,'fan@example.com');
+    assert.equal(payload.referring_site,'https://broadwaytonightnash.com/lineup');
+    assert.equal(payload.send_welcome_email,false);
+  }finally{
+    await new Promise(resolve=>server.close(resolve));
+  }
+});
