@@ -394,6 +394,46 @@ details.earlier[open] summary:before{content:"▾ "}
 .signup .msg{margin:10px 0 0;font-size:15px;font-weight:700;line-height:1.35;color:var(--neon2)}
 .signup .msg.err{color:#ffb0c8}
 .hp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+.lineup-filter{margin:0 12px 12px;display:grid;gap:10px}
+.lf-label{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--neon);font-weight:800;margin:0 0 6px}
+.lf-ct{color:var(--neon2);letter-spacing:.08em}
+.lineup-filter select{
+  width:100%;min-height:48px;border-radius:14px;border:1px solid var(--line);
+  background:rgba(255,255,255,.05);color:var(--text);padding:0 14px;font-size:16px;
+  font-family:inherit;font-weight:700;color-scheme:dark;
+}
+.lf-pills{display:flex;flex-wrap:wrap;gap:6px}
+.lf-pill{
+  flex:1 1 calc(50% - 6px);min-height:44px;padding:8px 10px;border-radius:999px;
+  border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);color:var(--text);
+  font:700 13px/1.1 "DM Sans",system-ui,sans-serif;letter-spacing:.02em;cursor:pointer;touch-action:manipulation;
+}
+.lf-pill.on{background:var(--neon);border-color:transparent;color:#fff;box-shadow:0 0 12px rgba(255,45,149,.4)}
+.lf-pill:active{transform:scale(.98)}
+.lf-hint{margin:8px 0 0;color:var(--neon2);font-size:13px;font-weight:700;line-height:1.3}
+.lf-from-row{display:flex;align-items:center;gap:8px}
+.lf-from-row select{flex:1;min-width:0;width:auto}
+.lf-suffix{flex:0 0 auto;color:var(--muted);font-weight:700;font-size:14px}
+.lf-details{border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.04)}
+.lf-details summary{
+  list-style:none;cursor:pointer;min-height:48px;padding:12px 14px;display:flex;
+  align-items:center;justify-content:space-between;gap:8px;
+}
+.lf-details summary::-webkit-details-marker{display:none}
+.lf-details summary .lf-label{margin:0}
+.lf-sum-value{color:var(--text);font-weight:700;font-size:14px;text-align:right}
+.lf-bars{max-height:240px;overflow:auto;border-top:1px solid var(--line);padding:4px}
+.lf-bars label{
+  display:flex;align-items:center;gap:10px;min-height:44px;padding:4px 10px;border-radius:10px;
+  font-weight:700;font-size:14px;line-height:1.25;
+}
+.lf-bars input{width:20px;height:20px;accent-color:#ff2d95;flex:0 0 auto}
+.lf-summary{margin:0;color:var(--muted);font-size:13px;line-height:1.35}
+.lf-summary b{color:var(--neon2);font-weight:700}
+.lf-clear{
+  justify-self:start;min-height:44px;padding:8px 14px;border-radius:999px;border:1px solid rgba(255,214,10,.4);
+  background:transparent;color:var(--neon2);font:700 14px "DM Sans",system-ui,sans-serif;cursor:pointer;touch-action:manipulation;
+}
 </style>
 </head>
 <body>
@@ -423,6 +463,38 @@ details.earlier[open] summary:before{content:"▾ "}
   <div id="hotPick"></div>
   <div id="featured"></div>
   <div class="section-head" id="lineupAnchor"><h2>TONIGHT’S LINEUP</h2><button type="button" class="btn" onclick="shareLineup()">Share lineup</button></div>
+  <div class="lineup-filter" id="lineupFilter">
+    <div class="lf-field">
+      <label class="lf-label" for="lineupDay">Day</label>
+      <select id="lineupDay"><option value="">Today</option></select>
+    </div>
+    <div class="lf-field">
+      <div class="lf-label" id="lineupTimeLabel">Time <span class="lf-ct">CT</span></div>
+      <div class="lf-pills" role="group" aria-labelledby="lineupTimeLabel">
+        <button type="button" class="lf-pill on" data-window="all" aria-pressed="true">All day</button>
+        <button type="button" class="lf-pill" data-window="afternoon" aria-pressed="false">Afternoon</button>
+        <button type="button" class="lf-pill" data-window="evening" aria-pressed="false">Evening</button>
+        <button type="button" class="lf-pill" data-window="night" aria-pressed="false">Night</button>
+      </div>
+      <p class="lf-hint" id="lineupTimeHint">All day CT</p>
+    </div>
+    <div class="lf-field">
+      <label class="lf-label" for="lineupFrom">From</label>
+      <div class="lf-from-row">
+        <select id="lineupFrom" aria-label="From a time to close, Central time"></select>
+        <span class="lf-suffix">to close</span>
+      </div>
+    </div>
+    <details class="lf-details" id="lineupBarsDetails">
+      <summary>
+        <span class="lf-label">Bars</span>
+        <span class="lf-sum-value" id="lineupBarsCount">Any bar</span>
+      </summary>
+      <div class="lf-bars" id="lineupBars" role="group" aria-label="Bars"></div>
+    </details>
+    <p class="lf-summary" id="lineupFilterSummary"></p>
+    <button type="button" class="lf-clear" id="lineupClear" hidden>Clear filters</button>
+  </div>
   <div class="search-wrap">
     <input type="search" id="bandSearch" placeholder="Search a band…" autocomplete="off" enterkeyhint="search">
   </div>
@@ -505,6 +577,7 @@ details.earlier[open] summary:before{content:"▾ "}
 <script src="/live-band.js"></script>
 <script src="/broadway-walk.js"></script>
 <script src="/share-lineup.js"></script>
+<script src="/lineup-filter.js"></script>
 <script>
 const $=s=>document.querySelector(s);let tab='tonight';
 const PLAN_KEY='bt_tonight_plan';
@@ -1062,38 +1135,117 @@ document.addEventListener('submit',e=>{
   e.preventDefault();
   sendSignup(form);
 });
-async function lineup(){
-  let d,fromCache=false;
-  try{
-    const r=await fetch('/api/lineup?date=today');
-    if(!r.ok)throw new Error('lineup '+r.status);
-    fromCache=r.headers.get('X-BT-From-Cache')==='1';
-    d=await r.json();
-  }catch(e){
-    const note=$('#lineupOffline');
-    if(note)note.remove();
-    $('#lineup').innerHTML='<div class="card muted">The lineup is unavailable offline until this page has loaded once with a connection.</div>';
-    return;
+let lineupFilter=LineupFilter.parseQuery(location.search);
+let lineupToday='',lineupThrough='',lineupBars=[],lineupPayload=null,lineupReq=0;
+const TONIGHT_HEAD='TONIGHT\u2019S LINEUP';
+function hasLineupQuery(){
+  const q=new URLSearchParams(location.search);
+  return ['date','from','to','bars'].some(k=>q.get(k));
+}
+function lineupHref(hash){
+  if(!lineupToday)return '/'+(location.search||'')+(hash||'');
+  return '/'+LineupFilter.toQuery(lineupFilter,lineupToday)+(hash||'');
+}
+function writeLineupUrl(){
+  if(!lineupToday||location.pathname!=='/')return;
+  const cur=new URL(location.href);
+  const keep=[];
+  cur.searchParams.forEach((v,k)=>{
+    if(k==='date'||k==='from'||k==='to'||k==='bars')return;
+    keep.push(encodeURIComponent(k)+'='+encodeURIComponent(v));
+  });
+  const filter=LineupFilter.toQuery(lineupFilter,lineupToday);
+  let search='';
+  if(keep.length&&filter)search='?'+keep.join('&')+'&'+filter.slice(1);
+  else if(keep.length)search='?'+keep.join('&');
+  else search=filter;
+  const next=cur.pathname+search+cur.hash;
+  if(next!==location.pathname+location.search+location.hash)history.replaceState(history.state,'',next);
+}
+function setLineupHeading(date){
+  const h=document.querySelector('#lineupAnchor h2');
+  if(!h)return;
+  if(!date||!lineupToday||date===lineupToday){h.textContent=TONIGHT_HEAD;return;}
+  const day=(nightLabel(date).split(',')[0]||'Lineup').toUpperCase();
+  h.textContent=day+' LINEUP';
+}
+function lineupSummaryText(){
+  const date=lineupFilter.date||lineupToday;
+  const bits=[date&&date===lineupToday?'Today':(nightLabel(date)||'This day'),LineupFilter.hint(lineupFilter)];
+  const names=lineupFilter.bars.map(id=>{const b=lineupBars.find(x=>x.id===id);return b?b.name:id;});
+  if(names.length&&names.length<3)bits.push(names.join(', '));
+  else if(names.length)bits.push(names.length+' bars');
+  return bits.join(' · ');
+}
+function ensureFromOption(hm){
+  const from=$('#lineupFrom');
+  if(!from||!hm||from.querySelector('option[value="'+hm+'"]'))return;
+  const opt=document.createElement('option');
+  opt.value=hm;opt.textContent=showTime(hm);
+  from.appendChild(opt);
+}
+function renderBarChecks(){
+  const box=$('#lineupBars');if(!box)return;
+  const ids=lineupBars.map(b=>b.id).join(',');
+  if(box.dataset.ids!==ids){
+    box.innerHTML=lineupBars.map(b=>`<label><input type="checkbox" value="${esc(b.id)}"> ${esc(b.name)}</label>`).join('');
+    box.dataset.ids=ids;
   }
-  const note=$('#lineupOffline');
-  if(note)note.remove();
-  if(fromCache){
-    const p=document.createElement('p');
-    p.id='lineupOffline';p.className='offline-note';
-    p.textContent='Showing the last lineup saved on this phone.';
-    const anchor=$('#lineupAnchor');
-    if(anchor)anchor.insertAdjacentElement('afterend',p);
+  const selected=new Set(lineupFilter.bars);
+  box.querySelectorAll('input').forEach(el=>{el.checked=selected.has(el.value);});
+  const count=$('#lineupBarsCount');
+  if(!count)return;
+  if(!lineupFilter.bars.length)count.textContent='Any bar';
+  else if(lineupFilter.bars.length===1){
+    const b=lineupBars.find(x=>x.id===lineupFilter.bars[0]);
+    count.textContent=b?b.name:'1 bar';
+  }else count.textContent=lineupFilter.bars.length+' bars';
+}
+function renderLineupControls(){
+  const day=$('#lineupDay');
+  const days=LineupFilter.daysFrom(lineupToday,lineupThrough);
+  if(day&&days.length&&day.dataset.days!==days.join(',')){
+    day.innerHTML=days.map(d=>`<option value="${d}">${esc(d===lineupToday?'Today':dayLabel(d))}</option>`).join('');
+    day.dataset.days=days.join(',');
   }
+  if(day&&lineupFilter.date)day.value=lineupFilter.date;
+  const preset=LineupFilter.presetKey(lineupFilter);
+  document.querySelectorAll('#lineupFilter .lf-pill').forEach(btn=>{
+    const on=btn.dataset.window===preset;
+    btn.classList.toggle('on',on);
+    btn.setAttribute('aria-pressed',on?'true':'false');
+  });
+  const from=$('#lineupFrom');
+  if(from&&!from.dataset.ready){
+    from.innerHTML='<option value="">'+esc(LineupFilter.COPY.anyStart)+'</option>'+LineupFilter.FROM_TIMES.map(t=>`<option value="${t}">${esc(showTime(t))}</option>`).join('');
+    from.dataset.ready='1';
+  }
+  ensureFromOption(lineupFilter.from);
+  if(from)from.value=preset?'':(lineupFilter.from||'');
+  const hint=$('#lineupTimeHint');
+  if(hint)hint.textContent=LineupFilter.hint(lineupFilter);
+  renderBarChecks();
+  const summary=$('#lineupFilterSummary');
+  const filtered=!LineupFilter.isDefault(lineupFilter,lineupToday);
+  if(summary){summary.hidden=!filtered;summary.textContent=filtered?lineupSummaryText():'';}
+  const clear=$('#lineupClear');
+  if(clear)clear.hidden=!filtered;
+  setLineupHeading(lineupFilter.date||lineupToday);
+}
+function renderLineupSets(){
+  const d=lineupPayload;if(!d)return;
   const card=mountHomeSignup();
   showNight(d.date);
+  const filtered=LineupFilter.matchingSets(d.sets||[],lineupFilter);
   const bars=[];
-  for(const s of d.sets||[]){
+  for(const s of filtered){
     if(LiveBand.isNonBand(s))continue;
     let b=bars[bars.length-1];
     if(!b||b.id!==s.bar_id){b={id:s.bar_id,name:s.bar,sets:[]};bars.push(b);}
     b.sets.push(s);
   }
   let html='';
+  if(!bars.length)html='<div class="card muted">'+esc(LineupFilter.COPY.empty)+'</div>';
   bars.forEach((b,i)=>{
     const groups=stageGroups(b.sets);
     const heads=stageHeadsOn(groups);
@@ -1105,6 +1257,90 @@ async function lineup(){
   const slot=$('#signupSlot');
   if(slot&&card)slot.appendChild(card);
 }
+function applyLineupFilter(next){
+  lineupFilter={date:next.date||'',from:next.from||'',to:next.to||'',bars:(next.bars||[]).slice()};
+  if(lineupBars.length)lineupFilter.bars=LineupFilter.orderBars(lineupFilter.bars,lineupBars);
+  if(lineupToday)lineupFilter.date=LineupFilter.clampDate(lineupFilter.date||lineupToday,lineupToday,lineupThrough);
+  renderLineupControls();
+  writeLineupUrl();
+  const date=lineupFilter.date||lineupToday;
+  if(!lineupPayload||lineupPayload.date!==date)lineup(date);
+  else renderLineupSets();
+}
+function syncLineupFilterFromUrl(){
+  const next=LineupFilter.parseQuery(location.search);
+  if(LineupFilter.sameFilter(next,lineupFilter,lineupToday))return;
+  lineupFilter=next;
+  lineup(next.date||lineupToday||'today');
+}
+async function lineup(forceDate){
+  const seq=++lineupReq;
+  const requested=forceDate||lineupFilter.date||'today';
+  if(!lineupPayload||lineupPayload.date!==requested){
+    mountHomeSignup();
+    $('#lineup').innerHTML='<div class="card muted">'+esc(LineupFilter.COPY.loading)+'</div>';
+  }
+  let d,fromCache=false;
+  try{
+    const r=await fetch('/api/lineup?date='+encodeURIComponent(requested));
+    if(!r.ok)throw new Error('lineup '+r.status);
+    if(seq!==lineupReq)return;
+    fromCache=r.headers.get('X-BT-From-Cache')==='1';
+    d=await r.json();
+  }catch(e){
+    if(seq!==lineupReq)return;
+    const note=$('#lineupOffline');
+    if(note)note.remove();
+    $('#lineup').innerHTML='<div class="card muted">The lineup is unavailable offline until this page has loaded once with a connection.</div>';
+    return;
+  }
+  if(seq!==lineupReq)return;
+  const today=d.today||d.date;
+  const through=d.through&&d.through>=today?d.through:today;
+  if(today)lineupToday=today;
+  if(through)lineupThrough=through;
+  if(Array.isArray(d.bars)&&d.bars.length)lineupBars=d.bars;
+  const day=LineupFilter.clampDate(lineupFilter.date||d.date,lineupToday,lineupThrough);
+  lineupFilter={...lineupFilter,date:day||d.date,bars:LineupFilter.orderBars(lineupFilter.bars,lineupBars)};
+  if(day&&d.date!==day)return lineup(day);
+  lineupPayload=d;
+  const note=$('#lineupOffline');
+  if(note)note.remove();
+  if(fromCache){
+    const p=document.createElement('p');
+    p.id='lineupOffline';p.className='offline-note';
+    p.textContent='Showing the last lineup saved on this phone.';
+    const filter=$('#lineupFilter');
+    if(filter)filter.insertAdjacentElement('afterend',p);
+  }
+  renderLineupControls();
+  renderLineupSets();
+  writeLineupUrl();
+}
+$('#lineupDay').addEventListener('change',()=>applyLineupFilter({...lineupFilter,date:$('#lineupDay').value}));
+document.querySelectorAll('#lineupFilter .lf-pill').forEach(btn=>btn.addEventListener('click',()=>{
+  const p=LineupFilter.presetByKey(btn.dataset.window);
+  applyLineupFilter({...lineupFilter,from:p.from,to:p.to});
+}));
+$('#lineupFrom').addEventListener('change',()=>{
+  const from=$('#lineupFrom').value;
+  if(!from){
+    if(LineupFilter.presetKey(lineupFilter)){renderLineupControls();return;}
+    applyLineupFilter({...lineupFilter,from:'',to:''});
+    return;
+  }
+  applyLineupFilter({...lineupFilter,from:from,to:''});
+});
+$('#lineupBars').addEventListener('change',e=>{
+  const t=e.target;
+  if(!t||t.type!=='checkbox')return;
+  let bars=lineupFilter.bars.slice();
+  if(t.checked){if(!bars.includes(t.value))bars.push(t.value);}
+  else bars=bars.filter(id=>id!==t.value);
+  applyLineupFilter({...lineupFilter,bars});
+});
+$('#lineupClear').addEventListener('click',()=>applyLineupFilter({date:lineupToday,from:'',to:'',bars:[]}));
+renderLineupControls();
 
 function setNote(s){const n=String(s&&s.note||'').trim();return n?`<div class="set-note">${esc(n)}</div>`:'';}
 function setCard(s,opt){opt=opt||{};return `
@@ -1236,7 +1472,7 @@ function openBar(id,push=true){
   trackView('/bar/'+id);
 }
 function goHome(push=true){
-  curBar=null;if(push)history.pushState({},'','/');
+  curBar=null;if(push)history.pushState({},'',lineupHref(''));
   showPanel('home');$('#nav-home').classList.add('on');window.scrollTo(0,0);
   trackView('/');
 }
@@ -1253,17 +1489,19 @@ function scrollToSection(el,instant){
 }
 function openLineupView(instant,push){
   curBar=null;showPanel('home');markNav('#nav-lineup');
-  if(push)history.pushState({},'','/#lineup');
+  if(push)history.pushState({},'',lineupHref('#lineup'));
   const go=()=>scrollToSection($('#lineupAnchor'),instant);
   requestAnimationFrame(()=>requestAnimationFrame(go));
   trackView('/lineup');
 }
-const landOnLineup=location.pathname==='/'&&(location.hash==='#lineup'||((window.matchMedia('(display-mode: standalone)').matches||navigator.standalone===true)&&!location.hash));
+const landOnLineup=location.pathname==='/'&&(location.hash==='#lineup'||hasLineupQuery()||((window.matchMedia('(display-mode: standalone)').matches||navigator.standalone===true)&&!location.hash));
 let firstRoute=true;
 function route(){const bm=location.pathname.match(/^\/band\/([^/]+)/);if(bm)return openBand(decodeURIComponent(bm[1]),false);const m=location.pathname.match(/^\/bar\/([^/]+)/);if(m)return openBar(decodeURIComponent(m[1]),false);
-  const openLineup=location.hash==='#lineup'||(firstRoute&&landOnLineup&&location.pathname==='/'&&!location.hash);
+  const first=firstRoute;
+  const openLineup=location.hash==='#lineup'||(first&&landOnLineup&&location.pathname==='/'&&!location.hash);
   firstRoute=false;
-  if(openLineup){openLineupView(true,false);return;}
+  if(openLineup){openLineupView(true,false);if(!first)syncLineupFilterFromUrl();return;}
+  if(!first)syncLineupFilterFromUrl();
   goHome(false);}
 window.addEventListener('popstate',route);
 
@@ -1305,7 +1543,7 @@ document.querySelectorAll('.bottom-nav button').forEach(b=>b.onclick=()=>{
     openLineupView(false,location.pathname!=='/'||location.hash!=='#lineup');
     return;
   }
-  if(location.pathname!=='/'||location.hash){history.pushState({},'','/');curBar=null;}
+  if(location.pathname!=='/'||location.hash){history.pushState({},'',lineupHref(''));curBar=null;}
   const panel=b.dataset.panel;
   showPanel(panel);
   if(b.dataset.scroll==='street'){
