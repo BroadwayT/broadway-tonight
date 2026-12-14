@@ -3,7 +3,7 @@
  * behind an old cached page. Lineup responses live in a separate cache so
  * the last loaded lineup can still be used offline after a shell bump.
  */
-const SHELL_VERSION = 'v3';
+const SHELL_VERSION = 'v4';
 const SHELL_CACHE = 'bt-shell-' + SHELL_VERSION;
 const DATA_CACHE = 'bt-data';
 const CACHE_HEADER = 'X-BT-From-Cache';
@@ -20,7 +20,8 @@ const SHELL_ASSETS = [
   '/timefmt.js',
   '/live-band.js',
   '/broadway-walk.js',
-  '/share-lineup.js'
+  '/share-lineup.js',
+  '/lineup-filter.js'
 ];
 
 function isLineupApi(url) {
