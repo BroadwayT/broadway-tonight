@@ -46854,6 +46854,223 @@
    "end": "19:00",
    "stage": "First floor",
    "source": "Acme Feed & Seed own Instagram story and 'This Week!' highlight (@acmenashville), seen Dec 15 2026. First floor."
+  },
+  {
+   "date": "2026-12-16",
+   "bar": "luckybastard",
+   "band": "Andy Gibbons",
+   "start": "12:00",
+   "end": "16:00",
+   "stage": null,
+   "source": "Lucky Bastard Saloon's own live bands page https://www.luckybastardsaloon.com/live-bands (Wed Dec 16; seen Dec 15, 2026)"
+  },
+  {
+   "date": "2026-12-16",
+   "bar": "luckybastard",
+   "band": "Josh Gallagher",
+   "start": "16:00",
+   "end": "20:00",
+   "stage": null,
+   "source": "Lucky Bastard Saloon's own live bands page https://www.luckybastardsaloon.com/live-bands (Wed Dec 16; seen Dec 15, 2026)"
+  },
+  {
+   "date": "2026-12-16",
+   "bar": "luckybastard",
+   "band": "Trent Ingram",
+   "start": "20:00",
+   "end": "00:00",
+   "stage": null,
+   "source": "Lucky Bastard Saloon's own live bands page https://www.luckybastardsaloon.com/live-bands (Wed Dec 16; seen Dec 15, 2026)"
+  },
+  {
+   "date": "2026-12-15",
+   "bar": "whiskeyriver",
+   "band": "Chace Saunders",
+   "start": "12:00",
+   "end": "16:00",
+   "stage": null,
+   "source": "Whiskey River Saloon's own special events page https://www.whiskeyriversaloon.com/special-events (seen Dec 15, 2026)"
+  },
+  {
+   "date": "2026-12-15",
+   "bar": "whiskeyriver",
+   "band": "Annie Gavin",
+   "start": "16:00",
+   "end": "20:00",
+   "stage": null,
+   "source": "Whiskey River Saloon's own special events page https://www.whiskeyriversaloon.com/special-events (seen Dec 15, 2026)"
+  },
+  {
+   "date": "2026-12-15",
+   "bar": "whiskeyriver",
+   "band": "Lonestar Magnolia",
+   "start": "20:00",
+   "end": "00:00",
+   "stage": null,
+   "source": "Whiskey River Saloon's own special events page https://www.whiskeyriversaloon.com/special-events (seen Dec 15, 2026)"
+  },
+  {
+   "date": "2026-12-16",
+   "bar": "whiskeyriver",
+   "band": "Shelby Dressel",
+   "start": "12:00",
+   "end": "16:00",
+   "stage": null,
+   "source": "Whiskey River Saloon's own special events page https://www.whiskeyriversaloon.com/special-events (seen Dec 15, 2026)"
+  },
+  {
+   "date": "2026-12-16",
+   "bar": "whiskeyriver",
+   "band": "Macartney Reinhardt",
+   "start": "16:00",
+   "end": "20:00",
+   "stage": null,
+   "source": "Whiskey River Saloon's own special events page https://www.whiskeyriversaloon.com/special-events (seen Dec 15, 2026)"
+  },
+  {
+   "date": "2026-12-16",
+   "bar": "whiskeyriver",
+   "band": "Ricky Rooker",
+   "start": "20:00",
+   "end": "00:00",
+   "stage": null,
+   "source": "Whiskey River Saloon's own special events page https://www.whiskeyriversaloon.com/special-events (seen Dec 15, 2026)"
+  },
+  {
+   "date": "2026-12-15",
+   "bar": "stillery",
+   "band": "Andy Ham",
+   "start": "17:00",
+   "end": "20:00",
+   "stage": null,
+   "source": "The Stillery Downtown live music page https://www.thestillery.com/nashville/live-music/ (stage not given; seen Dec 15, 2026)"
+  },
+  {
+   "date": "2026-12-15",
+   "bar": "stillery",
+   "band": "Jon White",
+   "start": "17:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "The Stillery Downtown live music page https://www.thestillery.com/nashville/live-music/ (stage not given; seen Dec 15, 2026)"
+  },
+  {
+   "date": "2026-12-15",
+   "bar": "stillery",
+   "band": "Brett Hendrix",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "The Stillery Downtown live music page https://www.thestillery.com/nashville/live-music/ (stage not given; seen Dec 15, 2026)"
+  },
+  {
+   "date": "2026-12-15",
+   "bar": "stillery",
+   "band": "Cal Rainwater",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "The Stillery Downtown live music page https://www.thestillery.com/nashville/live-music/ (stage not given; seen Dec 15, 2026)"
+  },
+  {
+   "date": "2026-12-15",
+   "bar": "stillery",
+   "band": "Caden Compton",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "The Stillery Downtown live music page https://www.thestillery.com/nashville/live-music/ (stage not given; seen Dec 15, 2026)"
+  },
+  {
+   "date": "2026-12-15",
+   "bar": "stillery",
+   "band": "Write My Wrongs",
+   "start": "19:00",
+   "end": "22:30",
+   "stage": null,
+   "source": "The Stillery Downtown live music page https://www.thestillery.com/nashville/live-music/ (stage not given; seen Dec 15, 2026)"
+  },
+  {
+   "date": "2026-12-16",
+   "bar": "stillery",
+   "band": "Nathan Dean",
+   "start": "17:00",
+   "end": "20:00",
+   "stage": null,
+   "source": "The Stillery Downtown live music page https://www.thestillery.com/nashville/live-music/ (stage not given; seen Dec 15, 2026)"
+  },
+  {
+   "date": "2026-12-16",
+   "bar": "stillery",
+   "band": "Ronnie Presley",
+   "start": "17:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "The Stillery Downtown live music page https://www.thestillery.com/nashville/live-music/ (stage not given; seen Dec 15, 2026)"
+  },
+  {
+   "date": "2026-12-15",
+   "bar": "ajs",
+   "band": "Tawnya Reynolds",
+   "start": "11:00",
+   "end": "14:00",
+   "source": "AJ's Good Time Bar own Instagram December BAND SCHEDULE carousel, Dec 14-20 slide, first floor (slots 11AM/2PM/6PM/10PM, footer *ARTISTS SUBJECT TO CHANGE; seen Dec 15, 2026)"
+  },
+  {
+   "date": "2026-12-15",
+   "bar": "ajs",
+   "band": "Rodney Griffin",
+   "start": "14:00",
+   "end": "18:00",
+   "source": "AJ's Good Time Bar own Instagram December BAND SCHEDULE carousel, Dec 14-20 slide, first floor (slots 11AM/2PM/6PM/10PM, footer *ARTISTS SUBJECT TO CHANGE; seen Dec 15, 2026)"
+  },
+  {
+   "date": "2026-12-15",
+   "bar": "ajs",
+   "band": "Tom Baker",
+   "start": "18:00",
+   "end": "22:00",
+   "source": "AJ's Good Time Bar own Instagram December BAND SCHEDULE carousel, Dec 14-20 slide, first floor (slots 11AM/2PM/6PM/10PM, footer *ARTISTS SUBJECT TO CHANGE; seen Dec 15, 2026)"
+  },
+  {
+   "date": "2026-12-15",
+   "bar": "ajs",
+   "band": "Lew Ross",
+   "start": "22:00",
+   "end": "01:00",
+   "source": "AJ's Good Time Bar own Instagram December BAND SCHEDULE carousel, Dec 14-20 slide, first floor (slots 11AM/2PM/6PM/10PM, footer *ARTISTS SUBJECT TO CHANGE; seen Dec 15, 2026)"
+  },
+  {
+   "date": "2026-12-16",
+   "bar": "ajs",
+   "band": "James Carothers",
+   "start": "11:00",
+   "end": "14:00",
+   "source": "AJ's Good Time Bar own Instagram December BAND SCHEDULE carousel, Dec 14-20 slide, first floor (slots 11AM/2PM/6PM/10PM, footer *ARTISTS SUBJECT TO CHANGE; seen Dec 15, 2026)"
+  },
+  {
+   "date": "2026-12-16",
+   "bar": "ajs",
+   "band": "The Bruisers",
+   "start": "14:00",
+   "end": "18:00",
+   "source": "AJ's Good Time Bar own Instagram December BAND SCHEDULE carousel, Dec 14-20 slide, first floor (slots 11AM/2PM/6PM/10PM, footer *ARTISTS SUBJECT TO CHANGE; seen Dec 15, 2026)"
+  },
+  {
+   "date": "2026-12-16",
+   "bar": "ajs",
+   "band": "Travis Mobley",
+   "start": "18:00",
+   "end": "22:00",
+   "source": "AJ's Good Time Bar own Instagram December BAND SCHEDULE carousel, Dec 14-20 slide, first floor (slots 11AM/2PM/6PM/10PM, footer *ARTISTS SUBJECT TO CHANGE; seen Dec 15, 2026)"
+  },
+  {
+   "date": "2026-12-16",
+   "bar": "ajs",
+   "band": "Justin Wayne",
+   "start": "22:00",
+   "end": "01:00",
+   "source": "AJ's Good Time Bar own Instagram December BAND SCHEDULE carousel, Dec 14-20 slide, first floor (slots 11AM/2PM/6PM/10PM, footer *ARTISTS SUBJECT TO CHANGE; seen Dec 15, 2026)"
   }
  ],
  "closures": [
