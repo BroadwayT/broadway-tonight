@@ -35,7 +35,13 @@ test('playing right now keeps every act that is on, including each floor', () =>
   const now = html.slice(html.indexOf('async function nowPlaying'), html.indexOf('let walkData'));
   assert.match(now, /LiveBand\.isLiveBand/);
   assert.match(now, /#nowList/);
-  assert.doesNotMatch(now, /now-strip|nowStrip/);
+  assert.match(now, /hideSocial:true/);
+  assert.doesNotMatch(now, /now-strip|nowStrip|set-social|\+ ?more/i);
+  const nowCss = html.slice(html.indexOf('.now-list{'), html.indexOf('.sec{'));
+  assert.match(nowCss, /max-height:\s*286px/);
+  assert.match(nowCss, /overflow-y:\s*auto/);
+  assert.match(nowCss, /overflow-x:\s*hidden/);
+  assert.doesNotMatch(nowCss, /scroll-snap|overflow-x:\s*auto/);
 });
 
 test('bar initials are gone; a logo renders only when a real logo url exists', () => {
