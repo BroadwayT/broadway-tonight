@@ -206,14 +206,7 @@ details.earlier[open] summary:before{content:"▾ "}
 }
 .ticker[hidden]{display:none !important}
 .ticker .dot{width:8px;height:8px;border-radius:50%;background:var(--lime);flex-shrink:0}
-.now-list{
-  display:flex;flex-direction:column;gap:0;
-  max-height:286px;overflow-x:hidden;overflow-y:auto;
-  -webkit-overflow-scrolling:touch;overscroll-behavior:contain;
-  scrollbar-width:thin;scrollbar-color:rgba(228,197,106,.5) transparent;
-}
-.now-list::-webkit-scrollbar{width:4px}
-.now-list::-webkit-scrollbar-thumb{background:rgba(228,197,106,.5);border-radius:4px}
+.now-list{display:flex;flex-direction:column;gap:0}
 .sec{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin:14px 14px 8px}
 .sec h2{margin:0;font-family:"Bebas Neue",Impact,sans-serif;font-size:26px;font-weight:400;letter-spacing:.04em}
 .sec small,.sec-link{color:#d8d0c6;font-size:12px;font-weight:500}
@@ -477,9 +470,9 @@ a.card{display:block;color:inherit;text-decoration:none}
 </header>
 
 <div id="panel-home" class="panel on">
+  <div id="dayTabs" class="day-tabs" role="tablist" aria-label="Day"></div>
   <div class="sec" id="openTop"><h2>PLAYING RIGHT NOW</h2><small id="nowClock"></small></div>
   <div id="nowList" class="now-list"></div>
-  <div id="dayTabs" class="day-tabs" role="tablist" aria-label="Day"></div>
   <div class="lineup-filter" id="lineupFilter">
     <div class="lf-field">
       <div class="lf-label" id="lineupTimeLabel">Time <span class="lf-ct">CT</span></div>

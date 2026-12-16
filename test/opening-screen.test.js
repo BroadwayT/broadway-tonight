@@ -11,9 +11,9 @@ test('opening screen is the lineup view on the street photo, with a vertical now
   assert.match(html, /url\("\/media\/street\.jpg"\)/);
   assert.equal(fs.existsSync(path.join(ROOT, 'public', 'media', 'street.jpg')), true);
   const home = html.slice(html.indexOf('id="panel-home"'), html.indexOf('id="panel-bar"'));
+  assert.ok(home.indexOf('id="dayTabs"') < home.indexOf('PLAYING RIGHT NOW'));
   assert.ok(home.indexOf('PLAYING RIGHT NOW') < home.indexOf('id="nowList"'));
-  assert.ok(home.indexOf('id="nowList"') < home.indexOf('id="dayTabs"'));
-  assert.ok(home.indexOf('id="dayTabs"') < home.indexOf('id="lineupAnchor"'));
+  assert.ok(home.indexOf('id="nowList"') < home.indexOf('id="lineupAnchor"'));
   assert.ok(home.indexOf('id="lineupAnchor"') < home.indexOf('id="lineup"'));
   assert.ok(home.indexOf('id="lineup"') < home.indexOf('id="barOfWeek"'));
   assert.ok(home.indexOf('id="barOfWeek"') < home.indexOf('id="hotPick"') || home.indexOf('id="hotPick"') < home.indexOf('id="street"'));
@@ -38,10 +38,7 @@ test('playing right now keeps every act that is on, including each floor', () =>
   assert.match(now, /hideSocial:true/);
   assert.doesNotMatch(now, /now-strip|nowStrip|set-social|\+ ?more/i);
   const nowCss = html.slice(html.indexOf('.now-list{'), html.indexOf('.sec{'));
-  assert.match(nowCss, /max-height:\s*286px/);
-  assert.match(nowCss, /overflow-y:\s*auto/);
-  assert.match(nowCss, /overflow-x:\s*hidden/);
-  assert.doesNotMatch(nowCss, /scroll-snap|overflow-x:\s*auto/);
+  assert.doesNotMatch(nowCss, /max-height|overflow-y|overflow-x|scroll-snap/);
 });
 
 test('bar initials are gone; a logo renders only when a real logo url exists', () => {
