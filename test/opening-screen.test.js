@@ -13,9 +13,12 @@ test('opening screen is the lineup view on the street photo, with a vertical now
   const home = html.slice(html.indexOf('id="panel-home"'), html.indexOf('id="panel-bar"'));
   assert.ok(home.indexOf('id="dayTabs"') < home.indexOf('PLAYING RIGHT NOW'));
   assert.ok(home.indexOf('PLAYING RIGHT NOW') < home.indexOf('id="nowList"'));
-  assert.ok(home.indexOf('id="nowList"') < home.indexOf('id="lineupFilter"'));
-  assert.ok(home.indexOf('id="lineupFilter"') < home.indexOf('id="lineupAnchor"'));
-  assert.ok(home.indexOf('id="lineupAnchor"') < home.indexOf('id="lineup"'));
+  assert.ok(home.indexOf('id="nowList"') < home.indexOf('id="lineupAnchor"'));
+  assert.ok(home.indexOf('id="lineupAnchor"') < home.indexOf('id="lineupFilter"'));
+  assert.ok(home.indexOf('id="lineupFilter"') < home.indexOf('id="lineup"'));
+  assert.match(html, /class="time-block"/);
+  assert.match(html, /Tap to see who's playing/);
+  assert.doesNotMatch(home.slice(home.indexOf('id="lineupAnchor"'), home.indexOf('id="blockScreen"')), /data-window=/);
   assert.ok(home.indexOf('id="lineup"') < home.indexOf('id="barOfWeek"'));
   assert.ok(home.indexOf('id="barOfWeek"') < home.indexOf('id="hotPick"') || home.indexOf('id="hotPick"') < home.indexOf('id="street"'));
   assert.match(html, /class="day-tabs"/);

@@ -35,6 +35,7 @@
   --safe-t:env(safe-area-inset-top,0px);--nav-h:68px;--tap:48px;
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+[hidden]{display:none !important}
 html,body{margin:0;padding:0;height:100%;background:#07060a}
 body{
   font-family:"DM Sans",system-ui,sans-serif;
@@ -207,6 +208,33 @@ details.earlier[open] summary:before{content:"▾ "}
 .ticker[hidden]{display:none !important}
 .ticker .dot{width:8px;height:8px;border-radius:50%;background:var(--lime);flex-shrink:0}
 .now-list{display:flex;flex-direction:column;gap:0}
+.time-blocks{display:grid;gap:10px;margin:0 12px 14px}
+.time-block{
+  display:block;width:100%;text-align:left;cursor:pointer;color:inherit;font:inherit;
+  background:rgba(12,11,16,.92);border:1px solid rgba(255,255,255,.10);border-radius:14px;
+  padding:14px 14px 12px;touch-action:manipulation;
+}
+.time-block:active{transform:scale(.985)}
+.time-block-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.time-block h3{margin:0;font-family:"Bebas Neue",Impact,sans-serif;font-size:28px;font-weight:400;letter-spacing:.04em;line-height:1}
+.time-block .range{color:#cfc6b8;font-size:13px;margin-top:4px}
+.time-block .count{text-align:right;color:#e4c56a;flex:0 0 auto}
+.time-block .count b{display:block;font-family:"Bebas Neue",Impact,sans-serif;font-size:34px;font-weight:400;line-height:.85}
+.time-block .count span{display:block;font-size:11px;letter-spacing:.14em;font-weight:700;margin-top:2px}
+.time-block-foot{
+  display:flex;justify-content:space-between;align-items:center;
+  margin-top:12px;padding-top:10px;border-top:1px solid rgba(255,255,255,.08);
+  color:#d8d0c6;font-size:14px;
+}
+.time-block-foot i{font-style:normal;font-size:22px;line-height:1;color:#cfc6b8}
+.block-back{
+  display:inline-flex;align-items:center;border:0;background:transparent;color:#e4c56a;
+  font:700 16px "DM Sans",system-ui,sans-serif;min-height:44px;padding:4px 12px;cursor:pointer;
+}
+.block-title{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:2px 14px 0}
+.block-title h2{margin:0;font-size:36px}
+.block-title span{color:#cfc6b8;font-size:14px;font-weight:600;white-space:nowrap}
+.block-range{margin:2px 14px 12px;color:#cfc6b8;font-size:14px}
 .sec{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin:14px 14px 8px}
 .sec h2{margin:0;font-family:"Bebas Neue",Impact,sans-serif;font-size:26px;font-weight:400;letter-spacing:.04em}
 .sec small,.sec-link{color:#d8d0c6;font-size:12px;font-weight:500}
@@ -471,48 +499,33 @@ a.card{display:block;color:inherit;text-decoration:none}
 
 <div id="panel-home" class="panel on">
   <div id="dayTabs" class="day-tabs" role="tablist" aria-label="Day"></div>
+  <div id="homeBody">
   <div class="sec" id="openTop"><h2>PLAYING RIGHT NOW</h2><small id="nowClock"></small></div>
   <div id="nowList" class="now-list"></div>
-  <div class="lineup-filter" id="lineupFilter">
-    <div class="lf-field">
-      <div class="lf-label" id="lineupTimeLabel">Time <span class="lf-ct">CT</span></div>
-      <div class="lf-pills" role="group" aria-labelledby="lineupTimeLabel">
-        <button type="button" class="lf-pill on" data-window="all" aria-pressed="true">All day</button>
-        <button type="button" class="lf-pill" data-window="afternoon" aria-pressed="false">Afternoon</button>
-        <button type="button" class="lf-pill" data-window="evening" aria-pressed="false">Evening</button>
-        <button type="button" class="lf-pill" data-window="night" aria-pressed="false">Night</button>
-      </div>
-      <p class="lf-hint" id="lineupTimeHint">All day CT</p>
+  <div class="sec" id="lineupAnchor"><h2>TODAY’S LINEUP</h2><button type="button" class="sec-link" id="pickTime" aria-expanded="false" aria-controls="lineupFilter">Pick a time</button></div>
+  <div class="lineup-filter" id="lineupFilter" hidden>
+    <div class="lf-field" id="lineupDayField">
+      <label class="lf-label" for="lineupDay">Day</label>
+      <select id="lineupDay"><option value="">Today</option></select>
     </div>
-    <details class="lf-details" id="lineupMore">
-      <summary>
-        <span class="lf-label">From a time, or certain bars</span>
-        <span class="lf-sum-value" id="lineupBarsCount">Any bar</span>
-      </summary>
-      <div class="lf-more">
-        <div class="lf-field" id="lineupDayField">
-          <label class="lf-label" for="lineupDay">Day</label>
-          <select id="lineupDay"><option value="">Today</option></select>
-        </div>
-        <div class="lf-field">
-          <label class="lf-label" for="lineupFrom">From</label>
-          <div class="lf-from-row">
-            <select id="lineupFrom" aria-label="From a time to close, Central time"></select>
-            <span class="lf-suffix">to close</span>
-          </div>
-        </div>
-        <div class="lf-bars" id="lineupBars" role="group" aria-label="Bars"></div>
-        <p class="lf-summary" id="lineupFilterSummary"></p>
-        <button type="button" class="lf-clear" id="lineupClear" hidden>Clear filters</button>
-        <button type="button" class="lf-clear" id="lineupShare" onclick="shareLineup()">Share lineup</button>
+    <div class="lf-field">
+      <label class="lf-label" for="lineupFrom">From</label>
+      <div class="lf-from-row">
+        <select id="lineupFrom" aria-label="From a time to close, Central time"></select>
+        <span class="lf-suffix">to close</span>
       </div>
-    </details>
+    </div>
+    <p class="lf-hint" id="lineupTimeHint">All day CT</p>
+    <div class="lf-bars" id="lineupBars" role="group" aria-label="Bars"></div>
+    <p class="lf-summary" id="lineupBarsCount" hidden>Any bar</p>
+    <p class="lf-summary" id="lineupFilterSummary"></p>
+    <div class="search-wrap">
+      <input type="search" id="bandSearch" placeholder="Search a band…" autocomplete="off" enterkeyhint="search">
+    </div>
+    <div id="searchResults"></div>
+    <button type="button" class="lf-clear" id="lineupClear" hidden>Clear filters</button>
+    <button type="button" class="lf-clear" id="lineupShare" onclick="shareLineup()">Share lineup</button>
   </div>
-  <div class="sec" id="lineupAnchor"><h2>TONIGHT’S LINEUP</h2><small>Scroll down</small></div>
-  <div class="search-wrap">
-    <input type="search" id="bandSearch" placeholder="Search a band…" autocomplete="off" enterkeyhint="search">
-  </div>
-  <div id="searchResults"></div>
   <div id="lineup"></div>
   <div id="signupPark" hidden></div>
   <div id="ticker" class="ticker" hidden><span class="dot"></span><span id="tickerText"></span></div>
@@ -536,6 +549,13 @@ a.card{display:block;color:inherit;text-decoration:none}
   <h2>BROADWAY WALK</h2>
   <div class="section-sub">River → 5th · who's on stage right now, block by block</div>
   <div id="street"></div>
+  </div>
+  <div id="blockScreen" hidden>
+    <button type="button" class="block-back" id="blockBack">‹ Back to lineup</button>
+    <div class="block-title"><h2 id="blockTitle"></h2><span id="blockCount"></span></div>
+    <p class="block-range" id="blockRange"></p>
+    <div id="blockList"></div>
+  </div>
 </div>
 
 <div id="panel-bar" class="panel">
@@ -1163,7 +1183,15 @@ document.addEventListener('submit',e=>{
 });
 let lineupFilter=LineupFilter.parseQuery(location.search);
 let lineupToday='',lineupThrough='',lineupBars=[],lineupPayload=null,lineupReq=0;
-const TONIGHT_HEAD='TONIGHT\u2019S LINEUP';
+const TONIGHT_HEAD='TODAY\u2019S LINEUP';
+const TIME_BLOCKS=[
+  {key:'morning',label:'MORNING',range:'Before 12 PM',detail:'Before 12 PM CT'},
+  {key:'afternoon',label:'AFTERNOON',range:'12 to 4 PM',detail:'12 to 4 PM CT'},
+  {key:'evening',label:'EVENING',range:'4 to 8 PM',detail:'4 to 8 PM CT'},
+  {key:'night',label:'NIGHT',range:'8 PM to close',detail:'8 PM to close CT'}
+];
+let openBlockKey='';
+let lastLineupActs=[];
 function hasLineupQuery(){
   const q=new URLSearchParams(location.search);
   return ['date','from','to','bars'].some(k=>q.get(k));
@@ -1221,11 +1249,12 @@ function renderBarChecks(){
   box.querySelectorAll('input').forEach(el=>{el.checked=selected.has(el.value);});
   const count=$('#lineupBarsCount');
   if(!count)return;
-  if(!lineupFilter.bars.length)count.textContent='Any bar';
+  if(!lineupFilter.bars.length){count.textContent='Any bar';count.hidden=true;}
   else if(lineupFilter.bars.length===1){
     const b=lineupBars.find(x=>x.id===lineupFilter.bars[0]);
+    count.hidden=false;
     count.textContent=b?b.name:'1 bar';
-  }else count.textContent=lineupFilter.bars.length+' bars';
+  }else{count.hidden=false;count.textContent=lineupFilter.bars.length+' bars';}
 }
 function renderLineupControls(){
   const day=$('#lineupDay');
@@ -1302,16 +1331,55 @@ function renderLineupSets(){
     sets.push(s);
   }
   sets.sort(byStart);
-  let html='';
-  if(!sets.length)html='<div class="card muted">'+esc(LineupFilter.COPY.empty)+'</div>';
-  sets.forEach((s,i)=>{
-    html+=setCard(s,{showBar:true});
-    if(i===5)html+='<div id="signupSlot"></div>';
-  });
-  if(sets.length<6)html+='<div id="signupSlot"></div>';
-  $('#lineup').innerHTML=html;
-  const slot=$('#signupSlot');
-  if(slot&&card)slot.appendChild(card);
+  lastLineupActs=sets;
+  const groups={morning:[],afternoon:[],evening:[],night:[]};
+  for(const s of sets){
+    const key=LineupFilter.startBlock(s)||'night';
+    (groups[key]||groups.night).push(s);
+  }
+  const searching=$('#bandSearch')&&$('#bandSearch').value.trim().length>=2;
+  if(!searching){
+    $('#lineup').style.display='';
+    $('#lineup').innerHTML='<div class="time-blocks">'+TIME_BLOCKS.map(b=>{
+      const n=(groups[b.key]||[]).length;
+      return `<button type="button" class="time-block" data-block="${b.key}">
+        <div class="time-block-top"><div><h3>${b.label}</h3><div class="range">${esc(b.range)}</div></div>
+        <div class="count"><b>${n}</b><span>${n===1?'ACT':'ACTS'}</span></div></div>
+        <div class="time-block-foot"><span>Tap to see who's playing</span><i aria-hidden="true">›</i></div>
+      </button>`;
+    }).join('')+'</div><div id="signupSlot"></div>';
+    const slot=$('#signupSlot');
+    if(slot&&card)slot.appendChild(card);
+  }
+  if(openBlockKey)renderBlockScreen();
+}
+function renderBlockScreen(){
+  const spec=TIME_BLOCKS.find(b=>b.key===openBlockKey);
+  const screen=$('#blockScreen');
+  if(!spec||!screen)return;
+  const sets=lastLineupActs.filter(s=>LineupFilter.startBlock(s)===openBlockKey);
+  $('#blockTitle').textContent=spec.label;
+  $('#blockCount').textContent=sets.length+' '+(sets.length===1?'act':'acts');
+  $('#blockRange').textContent=spec.detail;
+  $('#blockList').innerHTML=sets.length?sets.map(s=>setCard(s,{showBar:true,hideSocial:true})).join(''):'<div class="card muted">'+esc(LineupFilter.COPY.empty)+'</div>';
+}
+function showTimeBlock(key){
+  openBlockKey=key;
+  const body=$('#homeBody'),tabs=$('#dayTabs'),screen=$('#blockScreen');
+  if(body)body.hidden=true;
+  if(tabs)tabs.hidden=true;
+  if(screen)screen.hidden=false;
+  renderBlockScreen();
+  window.scrollTo(0,0);
+}
+function closeTimeBlock(){
+  if(!openBlockKey)return;
+  openBlockKey='';
+  const body=$('#homeBody'),tabs=$('#dayTabs'),screen=$('#blockScreen');
+  if(screen)screen.hidden=true;
+  if(body)body.hidden=false;
+  if(tabs)tabs.hidden=false;
+  window.scrollTo(0,0);
 }
 function applyLineupFilter(next){
   lineupFilter={date:next.date||'',from:next.from||'',to:next.to||'',bars:(next.bars||[]).slice()};
@@ -1401,6 +1469,17 @@ $('#lineupBars').addEventListener('change',e=>{
   applyLineupFilter({...lineupFilter,bars});
 });
 $('#lineupClear').addEventListener('click',()=>applyLineupFilter({date:lineupToday,from:'',to:'',bars:[]}));
+$('#pickTime').addEventListener('click',()=>{
+  const box=$('#lineupFilter');
+  box.hidden=!box.hidden;
+  $('#pickTime').setAttribute('aria-expanded',box.hidden?'false':'true');
+});
+$('#lineup').addEventListener('click',e=>{
+  const btn=e.target.closest('[data-block]');
+  if(!btn)return;
+  showTimeBlock(btn.dataset.block);
+});
+$('#blockBack').addEventListener('click',()=>closeTimeBlock());
 renderLineupControls();
 
 function setNote(s){const n=String(s&&s.note||'').trim();return n?`<div class="set-note">${esc(n)}</div>`:'';}
@@ -1554,6 +1633,7 @@ function openBar(id,push=true){
   trackView('/bar/'+id);
 }
 function goHome(push=true){
+  closeTimeBlock();
   curBar=null;if(push)history.pushState({},'',lineupHref(''));
   showPanel('home');markNav('#nav-lineup');window.scrollTo(0,0);
   trackView('/');
@@ -1570,6 +1650,7 @@ function scrollToSection(el,instant){
   window.scrollTo({top:Math.max(0,top),behavior:instant?'auto':'smooth'});
 }
 function openLineupView(instant,push){
+  closeTimeBlock();
   curBar=null;showPanel('home');markNav('#nav-lineup');
   if(push)history.pushState({},'',lineupHref('#lineup'));
   const go=()=>window.scrollTo({top:0,behavior:instant?'auto':'smooth'});
@@ -1619,6 +1700,7 @@ document.querySelectorAll('#ratingsSection .tabs button').forEach(b=>b.onclick=(
 });
 
 document.querySelectorAll('.bottom-nav button').forEach(b=>b.onclick=()=>{
+  closeTimeBlock();
   document.querySelectorAll('.bottom-nav button').forEach(x=>x.classList.remove('on'));
   b.classList.add('on');
   if(b.dataset.scroll==='lineup'){

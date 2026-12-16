@@ -242,6 +242,17 @@ function isDefault(state, today) {
     return parts.length ? '?' + parts.join('&') : '';
   }
 
+  // Group by start time on the Broadway night. 2:00 AM is night, not morning.
+  function startBlock(setOrTime) {
+    const raw = setOrTime && typeof setOrTime === 'object' ? setOrTime.set_start : setOrTime;
+    const m = axisMin(raw);
+    if (m == null) return '';
+    if (m >= 6 * 60 && m < 12 * 60) return 'morning';
+    if (m >= 12 * 60 && m < 16 * 60) return 'afternoon';
+    if (m >= 16 * 60 && m < 20 * 60) return 'evening';
+    return 'night';
+  }
+
   function matchingSets(sets, state) {
     const win = windowOf(state && state.from, state && state.to);
     const bars = new Set(parseBars(((state && state.bars) || []).join(',')));
@@ -265,6 +276,7 @@ function isDefault(state, today) {
     spanOf,
     windowOf,
     overlaps,
+    startBlock,
     presetKey,
     presetByKey,
     hint,
