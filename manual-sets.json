@@ -34556,9 +34556,9 @@
    "bar": "bootleggers",
    "band": "Zack Neal",
    "start": "12:00",
-   "end": "15:00",
+   "end": "16:00",
    "stage": null,
-   "source": "Artist's Instagram DM to Broadway Tonight (@zack_neal_music), Dec 6 2026 schedule graphic"
+   "source": "Artist's Instagram DM to Broadway Tonight (@zack_neal_music), Dec 6 2026 schedule graphic; end time corrected to 4:00 PM per Bootleggers Inn own event page https://www.bootleggersnashville.com/event-details/zach-neal-2026-12-21-12-00 (seen Dec 16, 2026)"
   },
   {
    "date": "2026-12-22",
@@ -46991,24 +46991,6 @@
    "source": "The Stillery Downtown live music page https://www.thestillery.com/nashville/live-music/ (stage not given; seen Dec 15, 2026)"
   },
   {
-   "date": "2026-12-16",
-   "bar": "stillery",
-   "band": "Nathan Dean",
-   "start": "17:00",
-   "end": "20:00",
-   "stage": null,
-   "source": "The Stillery Downtown live music page https://www.thestillery.com/nashville/live-music/ (stage not given; seen Dec 15, 2026)"
-  },
-  {
-   "date": "2026-12-16",
-   "bar": "stillery",
-   "band": "Ronnie Presley",
-   "start": "17:00",
-   "end": "21:00",
-   "stage": null,
-   "source": "The Stillery Downtown live music page https://www.thestillery.com/nashville/live-music/ (stage not given; seen Dec 15, 2026)"
-  },
-  {
    "date": "2026-12-15",
    "bar": "ajs",
    "band": "Tawnya Reynolds",
@@ -47566,6 +47548,2760 @@
    "end": "14:00",
    "stage": null,
    "source": "Honky Tonk School public schedule sheet for Honky Tonk Central (https://docs.google.com/spreadsheets/d/16S6tlF0UXGmKHI3MY3VcpGAxsSX18MQj7D-upDu_WSE, linked from honkytonkschool.org/schedules, Daily schedule tab, Main section, Wednesday column, 10:00 AM row), seen Dec 15 2026 10:20 PM PT"
+  },
+  {
+   "date": "2026-12-16",
+   "bar": "honkytonkcentral",
+   "band": "Vince Band",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School public schedule sheet for Honky Tonk Central (https://docs.google.com/spreadsheets/d/16S6tlF0UXGmKHI3MY3VcpGAxsSX18MQj7D-upDu_WSE, linked from honkytonkschool.org/schedules, Daily schedule tab) (Wednesday column, 2nd section, 2:00 PM row); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-16",
+   "bar": "rippys",
+   "band": "Jacob band",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "Side Room",
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Daily schedule tab) (Wednesday column, 3rd (Sideroom) section, 6:00 PM row); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-16",
+   "bar": "tootsies",
+   "band": "Patrick Kenny",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab) (Wednesday column, Main section, 6:00 PM row); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-17",
+   "bar": "flp",
+   "band": "Tyson Hanes",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Friends in Low Places own live music schedule feed https://www.friendsbarnashville.com/api/schedule (from https://www.friendsbarnashville.com/events) (Thu Dec 17 Honky Tonk 2 pm - 6 pm; listed alongside Kelly and Sara Finck in the same slot); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-17",
+   "bar": "honkytonkcentral",
+   "band": "Matt Drum tec",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School public schedule sheet for Honky Tonk Central (https://docs.google.com/spreadsheets/d/16S6tlF0UXGmKHI3MY3VcpGAxsSX18MQj7D-upDu_WSE, linked from honkytonkschool.org/schedules, Daily schedule tab) (Thursday column, 2nd section, 10:00 PM row); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-17",
+   "bar": "kidrock",
+   "band": "Maria Wisehawkins",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab) (Thursday column, Main section, 6:00 PM row); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-17",
+   "bar": "rippys",
+   "band": "Jacob band",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "Side Room",
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Daily schedule tab) (Thursday column, 3rd (Sideroom) section, 6:00 PM row); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-17",
+   "bar": "tootsies",
+   "band": "Mallory band",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab) (Thursday column, 3rd section, 10:00 AM row); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-17",
+   "bar": "tootsies",
+   "band": "Patrick Kenny",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab) (Thursday column, Main section, 2:00 PM row); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-17",
+   "bar": "tootsies",
+   "band": "Cameron Oliver",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab), Thursday column, 3rd section, 2:00 PM row; seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-17",
+   "bar": "tootsies",
+   "band": "Joey Falcone",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab) (Thursday column, 3rd section, 6:00 PM row); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-17",
+   "bar": "tootsies",
+   "band": "Matt Drum tec",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab) (Thursday column, 2nd section, 10:00 PM row); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "ajs",
+   "band": "Easton Hamlin",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "AJ's Good Time Bar own Instagram December BAND SCHEDULE carousel https://www.instagram.com/ajsgoodtimebar/p/Dgc82RWGi1x/ , Dec 14-20 slide (posted Dec 2 2026; slide saved Dec 14 2026; not re-readable without login on Dec 16) (December 18 slot; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "ajs",
+   "band": "Jared Hovis",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": null,
+   "source": "AJ's Good Time Bar own Instagram December BAND SCHEDULE carousel https://www.instagram.com/ajsgoodtimebar/p/Dgc82RWGi1x/ , Dec 14-20 slide (posted Dec 2 2026; slide saved Dec 14 2026; not re-readable without login on Dec 16) (December 18 slot; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "ajs",
+   "band": "Chandler Brown",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "AJ's Good Time Bar own Instagram December BAND SCHEDULE carousel https://www.instagram.com/ajsgoodtimebar/p/Dgc82RWGi1x/ , Dec 14-20 slide (posted Dec 2 2026; slide saved Dec 14 2026; not re-readable without login on Dec 16) (December 18 slot; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "ajs",
+   "band": "Lew Ross",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "AJ's Good Time Bar own Instagram December BAND SCHEDULE carousel https://www.instagram.com/ajsgoodtimebar/p/Dgc82RWGi1x/ , Dec 14-20 slide (posted Dec 2 2026; slide saved Dec 14 2026; not re-readable without login on Dec 16) (December 18 slot; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "aldeans",
+   "band": "Ashley Christensen",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Dining Stage",
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/ (12/18/2026, Dining Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "aldeans",
+   "band": "Johnny Cochran",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": "Rooftop Stage",
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/ (12/18/2026, Rooftop Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "aldeans",
+   "band": "Melissa Livingstone",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Dining Stage",
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/ (12/18/2026, Dining Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "aldeans",
+   "band": "No Good Deed Band",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Rooftop Stage",
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/ (12/18/2026, Rooftop Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "aldeans",
+   "band": "Rylan Fowler",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Dining Stage",
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/ (12/18/2026, Dining Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "aldeans",
+   "band": "Brian Thomas",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Rooftop Stage",
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/ (12/18/2026, Rooftop Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "aldeans",
+   "band": "Griffin Sinclair",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Dining Stage",
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/ (12/18/2026, Dining Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "bellbottomsup",
+   "band": "Nalani Rothrock",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Dining Stage",
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/ (12/18/2026, Dining Stage; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "bellbottomsup",
+   "band": "Haden Carpenter",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": "Rooftop Stage",
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/ (12/18/2026, Rooftop Stage; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "bellbottomsup",
+   "band": "Zach Westcott",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Dining Stage",
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/ (12/18/2026, Dining Stage; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "bellbottomsup",
+   "band": "Amber DeLaCruz",
+   "start": "16:00",
+   "end": "19:00",
+   "stage": "Rooftop Stage",
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/ (12/18/2026, Rooftop Stage; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "bellbottomsup",
+   "band": "I Love You Goodbye",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Dining Stage",
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/ (12/18/2026, Dining Stage; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "bellbottomsup",
+   "band": "Aly Cutter",
+   "start": "20:00",
+   "end": "23:00",
+   "stage": "Rooftop Stage",
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/ (12/18/2026, Rooftop Stage; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "bellbottomsup",
+   "band": "Brad Redlich",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Dining Stage",
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/ (12/18/2026, Dining Stage; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "boogiebar",
+   "band": "Dan Burnell Band",
+   "start": "22:00",
+   "end": "02:30",
+   "stage": null,
+   "source": "Hank Williams Jr.'s Boogie Bar official live-music page https://www.hanksnash.com/live-music (embedded JamJuice bookings feed) (Fri Dec 18 main stage 22:00-02:30, Band; DJs skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "casarosa",
+   "band": "Jara Ward",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Cantina Rooftop",
+   "source": "Miranda Lambert's Casa Rosa official music page https://casarosanashville.com/music/ (MUSIC Lineup December 14 - December 20) (Dec 18, Cantina Rooftop; end not given, start+3h; DJ Mason Edwards skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "casarosa",
+   "band": "Devon Beck",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "First Floor",
+   "source": "Miranda Lambert's Casa Rosa official music page https://casarosanashville.com/music/ (MUSIC Lineup December 14 - December 20) (Dec 18, First Floor; end not given, start+3h; DJ Mason Edwards skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "casarosa",
+   "band": "Rachel Schumacher",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Cantina Rooftop",
+   "source": "Miranda Lambert's Casa Rosa official music page https://casarosanashville.com/music/ (MUSIC Lineup December 14 - December 20) (Dec 18, Cantina Rooftop; end not given, start+3h; DJ Mason Edwards skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "casarosa",
+   "band": "Rob Riser",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "First Floor",
+   "source": "Miranda Lambert's Casa Rosa official music page https://casarosanashville.com/music/ (MUSIC Lineup December 14 - December 20) (Dec 18, First Floor; end not given, start+3h; DJ Mason Edwards skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "casarosa",
+   "band": "Kaley & Co.",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Cantina Rooftop",
+   "source": "Miranda Lambert's Casa Rosa official music page https://casarosanashville.com/music/ (MUSIC Lineup December 14 - December 20) (Dec 18, Cantina Rooftop; end not given, start+3h; DJ Mason Edwards skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "casarosa",
+   "band": "The Beasley Brothers",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "First Floor",
+   "source": "Miranda Lambert's Casa Rosa official music page https://casarosanashville.com/music/ (MUSIC Lineup December 14 - December 20) (Dec 18, First Floor; end not given, start+3h; DJ Mason Edwards skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "casarosa",
+   "band": "Tanner Olsen",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "First Floor",
+   "source": "Miranda Lambert's Casa Rosa official music page https://casarosanashville.com/music/ (MUSIC Lineup December 14 - December 20) (Dec 18, First Floor; end not given, start+3h; DJ Mason Edwards skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "honkytonkcentral",
+   "band": "Matt Drum tec",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "3rd Floor",
+   "source": "Honky Tonk School public schedule sheet for Honky Tonk Central (https://docs.google.com/spreadsheets/d/16S6tlF0UXGmKHI3MY3VcpGAxsSX18MQj7D-upDu_WSE, linked from honkytonkschool.org/schedules, Daily schedule tab) (Friday column, 3rd section, 6:00 PM row); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "luckybastard",
+   "band": "Los Honky Tonkers",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Lucky Bastard Saloon's own live bands page https://www.luckybastardsaloon.com/live-bands ('Our Stage LineUp') (Dec 18 10:00-14:00; DJ Chip The Love Dip skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "luckybastard",
+   "band": "Cody Hodges",
+   "start": "10:30",
+   "end": "13:30",
+   "stage": "2nd Floor",
+   "source": "Lucky Bastard Saloon's own live bands page https://www.luckybastardsaloon.com/live-bands ('Our Stage LineUp') (Dec 18 10:30-13:30, tagged 2nd floor; DJ Chip The Love Dip skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "luckybastard",
+   "band": "Joyful Noise",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Lucky Bastard Saloon's own live bands page https://www.luckybastardsaloon.com/live-bands ('Our Stage LineUp') (Dec 18 14:00-18:00; DJ Chip The Love Dip skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "luckybastard",
+   "band": "Theresa Veneziano",
+   "start": "14:00",
+   "end": "17:45",
+   "stage": "2nd Floor",
+   "source": "Lucky Bastard Saloon's own live bands page https://www.luckybastardsaloon.com/live-bands ('Our Stage LineUp') (Dec 18 14:00-17:45, tagged 2nd floor; DJ Chip The Love Dip skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "luckybastard",
+   "band": "Fred",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Lucky Bastard Saloon's own live bands page https://www.luckybastardsaloon.com/live-bands ('Our Stage LineUp') (Dec 18 18:00-22:00; DJ Chip The Love Dip skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "luckybastard",
+   "band": "Too Hot for Leather",
+   "start": "22:00",
+   "end": "02:45",
+   "stage": null,
+   "source": "Lucky Bastard Saloon's own live bands page https://www.luckybastardsaloon.com/live-bands ('Our Stage LineUp') (Dec 18 22:00-02:45; DJ Chip The Love Dip skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "luke32",
+   "band": "Matt Poling",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Bank Floor Stage",
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/ (Week of December 14 - December 20) (Dec 18, Bank Floor Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "luke32",
+   "band": "Dominique Hutchinson",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Rooftop Stage",
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/ (Week of December 14 - December 20) (Dec 18, Rooftop Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "luke32",
+   "band": "Justin Bryan",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Bank Floor Stage",
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/ (Week of December 14 - December 20) (Dec 18, Bank Floor Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "luke32",
+   "band": "Bobby McClendon",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Bank Floor Stage",
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/ (Week of December 14 - December 20) (Dec 18, Bank Floor Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "luke32",
+   "band": "Henry Martin",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Rooftop Stage",
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/ (Week of December 14 - December 20) (Dec 18, Rooftop Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "luke32",
+   "band": "Tomlinson and Taylor",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Bank Floor Stage",
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/ (Week of December 14 - December 20) (Dec 18, Bank Floor Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "postys",
+   "band": "Cameron Merrell",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Main Stage",
+   "source": "Post Malone's Posty's official music page https://postysbar.com/music/ (12/18/2026, Main Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "postys",
+   "band": "Heath Bennett",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Bar and Grill Stage",
+   "source": "Post Malone's Posty's official music page https://postysbar.com/music/ (12/18/2026, Bar and Grill Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "postys",
+   "band": "Mark Burke",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Main Stage",
+   "source": "Post Malone's Posty's official music page https://postysbar.com/music/ (12/18/2026, Main Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "postys",
+   "band": "Joe Barron",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Bar and Grill Stage",
+   "source": "Post Malone's Posty's official music page https://postysbar.com/music/ (12/18/2026, Bar and Grill Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "postys",
+   "band": "Bear Redell",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Main Stage",
+   "source": "Post Malone's Posty's official music page https://postysbar.com/music/ (12/18/2026, Main Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "postys",
+   "band": "Nick Walker",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Bar and Grill Stage",
+   "source": "Post Malone's Posty's official music page https://postysbar.com/music/ (12/18/2026, Bar and Grill Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "postys",
+   "band": "Shane Rivers Band",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Main Stage",
+   "source": "Post Malone's Posty's official music page https://postysbar.com/music/ (12/18/2026, Main Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "rippys",
+   "band": "Gwynn Sisters",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": "Side Room",
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Daily schedule tab) (Friday column, 3rd (Sideroom) section, 11:00 AM rows (listed twice)); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "thisbar",
+   "band": "Jessie Rose & The Blue Collar Boys",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Main Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (12/18/2026, Main Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "thisbar",
+   "band": "Shelton & HWY TENN",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (12/18/2026, Rooftop Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "thisbar",
+   "band": "Papa Bear & The Love Den",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Club Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (12/18/2026, Club Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "thisbar",
+   "band": "Reagan Woodside",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Main Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (12/18/2026, Main Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "thisbar",
+   "band": "Ryan Ernest",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (12/18/2026, Rooftop Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "thisbar",
+   "band": "Liz Labelle",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Club Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (12/18/2026, Club Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "thisbar",
+   "band": "Lazer & Levi",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Main Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (12/18/2026, Main Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "thisbar",
+   "band": "Nathan Wilson",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (12/18/2026, Rooftop Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "thisbar",
+   "band": "Chase Ryan",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Main Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (12/18/2026, Main Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "thisbar",
+   "band": "J. Hartley",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (12/18/2026, Rooftop Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "tootsies",
+   "band": "Maria Wis Hawkins",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab) (Friday column, 2nd section, 6:00 PM row); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "whiskeyriver",
+   "band": "Josh Gallagher",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Whiskey River Saloon's own special events page https://www.whiskeyriversaloon.com/special-events (Dec 18 14:00-18:00; stage not given); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "whiskeyriver",
+   "band": "Trent Ingram",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Whiskey River Saloon's own special events page https://www.whiskeyriversaloon.com/special-events (Dec 18 18:00-22:00; stage not given); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "whiskeyriver",
+   "band": "Ricky Rooker",
+   "start": "22:00",
+   "end": "02:45",
+   "stage": null,
+   "source": "Whiskey River Saloon's own special events page https://www.whiskeyriversaloon.com/special-events (Dec 18 22:00-02:45; stage not given); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-18",
+   "bar": "whiskeyrow",
+   "band": "Justus Storm",
+   "start": "13:30",
+   "end": "17:30",
+   "stage": "Club Level",
+   "source": "Dierks Bentley's Whiskey Row official live music page https://dierkswhiskeyrow.com/nashville-tn/live-music/ (embedded Strumn feed) (Fri Dec 18 Whiskey Row Club Level 13:30-17:30, Afternoon Acoustic Set); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "ajs",
+   "band": "Blair Joseph",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "AJ's Good Time Bar own Instagram December BAND SCHEDULE carousel https://www.instagram.com/ajsgoodtimebar/p/Dgc82RWGi1x/ , Dec 14-20 slide (posted Dec 2 2026; slide saved Dec 14 2026; not re-readable without login on Dec 16) (December 19 slot; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "ajs",
+   "band": "Good Company",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": null,
+   "source": "AJ's Good Time Bar own Instagram December BAND SCHEDULE carousel https://www.instagram.com/ajsgoodtimebar/p/Dgc82RWGi1x/ , Dec 14-20 slide (posted Dec 2 2026; slide saved Dec 14 2026; not re-readable without login on Dec 16) (December 19 slot; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "ajs",
+   "band": "Easton Hamlin",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "AJ's Good Time Bar own Instagram December BAND SCHEDULE carousel https://www.instagram.com/ajsgoodtimebar/p/Dgc82RWGi1x/ , Dec 14-20 slide (posted Dec 2 2026; slide saved Dec 14 2026; not re-readable without login on Dec 16) (December 19 slot; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "ajs",
+   "band": "Trey Calloway",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "AJ's Good Time Bar own Instagram December BAND SCHEDULE carousel https://www.instagram.com/ajsgoodtimebar/p/Dgc82RWGi1x/ , Dec 14-20 slide (posted Dec 2 2026; slide saved Dec 14 2026; not re-readable without login on Dec 16) (December 19 slot; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "aldeans",
+   "band": "Zach Westcott",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Dining Stage",
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/ (12/19/2026, Dining Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "aldeans",
+   "band": "Tyler Barron",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Rooftop Stage",
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/ (12/19/2026, Rooftop Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "aldeans",
+   "band": "Ryan Ernest",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Dining Stage",
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/ (12/19/2026, Dining Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "aldeans",
+   "band": "Mark Burke",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Rooftop Stage",
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/ (12/19/2026, Rooftop Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "aldeans",
+   "band": "Melissa Livingstone",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Dining Stage",
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/ (12/19/2026, Dining Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "aldeans",
+   "band": "Bear Redell",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Rooftop Stage",
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/ (12/19/2026, Rooftop Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "aldeans",
+   "band": "Nick Walker",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Dining Stage",
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/ (12/19/2026, Dining Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "bellbottomsup",
+   "band": "Chloe Lawson",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Dining Stage",
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/ (12/19/2026, Dining Stage; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "bellbottomsup",
+   "band": "Lexie Laplante",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": "Rooftop Stage",
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/ (12/19/2026, Rooftop Stage; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "bellbottomsup",
+   "band": "Devon Beck",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Dining Stage",
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/ (12/19/2026, Dining Stage; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "bellbottomsup",
+   "band": "Ariel McReynolds",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Dining Stage",
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/ (12/19/2026, Dining Stage; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "bellbottomsup",
+   "band": "No Good Deed Band",
+   "start": "20:00",
+   "end": "23:00",
+   "stage": "Rooftop Stage",
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/ (12/19/2026, Rooftop Stage; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "bellbottomsup",
+   "band": "Rob Riser",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Dining Stage",
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/ (12/19/2026, Dining Stage; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "boogiebar",
+   "band": "Tanner Burch",
+   "start": "16:00",
+   "end": "20:00",
+   "stage": "Rooftop",
+   "source": "Hank Williams Jr.'s Boogie Bar official live-music page https://www.hanksnash.com/live-music (embedded JamJuice bookings feed) (Sat Dec 19 Rooftop Stage 16:00-20:00, Solo; DJs skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "boogiebar",
+   "band": "Dan Burnell Band",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Hank Williams Jr.'s Boogie Bar official live-music page https://www.hanksnash.com/live-music (embedded JamJuice bookings feed) (Sat Dec 19 main stage 18:00-22:00, Band; DJs skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "casarosa",
+   "band": "Ryan Jacobs",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Cantina Rooftop",
+   "source": "Miranda Lambert's Casa Rosa official music page https://casarosanashville.com/music/ (MUSIC Lineup December 14 - December 20) (Dec 19, Cantina Rooftop; end not given, start+3h; DJ Mason Edwards skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "casarosa",
+   "band": "Nick West",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "First Floor",
+   "source": "Miranda Lambert's Casa Rosa official music page https://casarosanashville.com/music/ (MUSIC Lineup December 14 - December 20) (Dec 19, First Floor; end not given, start+3h; DJ Mason Edwards skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "casarosa",
+   "band": "Amber DeLaCruz",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Cantina Rooftop",
+   "source": "Miranda Lambert's Casa Rosa official music page https://casarosanashville.com/music/ (MUSIC Lineup December 14 - December 20) (Dec 19, Cantina Rooftop; end not given, start+3h; DJ Mason Edwards skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "casarosa",
+   "band": "Dominique Hutchinson",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "First Floor",
+   "source": "Miranda Lambert's Casa Rosa official music page https://casarosanashville.com/music/ (MUSIC Lineup December 14 - December 20) (Dec 19, First Floor; end not given, start+3h; DJ Mason Edwards skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "casarosa",
+   "band": "Aly Cutter",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Cantina Rooftop",
+   "source": "Miranda Lambert's Casa Rosa official music page https://casarosanashville.com/music/ (MUSIC Lineup December 14 - December 20) (Dec 19, Cantina Rooftop; end not given, start+3h; DJ Mason Edwards skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "casarosa",
+   "band": "Liz Labelle",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "First Floor",
+   "source": "Miranda Lambert's Casa Rosa official music page https://casarosanashville.com/music/ (MUSIC Lineup December 14 - December 20) (Dec 19, First Floor; end not given, start+3h; DJ Mason Edwards skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "casarosa",
+   "band": "Josh Paige",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "First Floor",
+   "source": "Miranda Lambert's Casa Rosa official music page https://casarosanashville.com/music/ (MUSIC Lineup December 14 - December 20) (Dec 19, First Floor; end not given, start+3h; DJ Mason Edwards skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "flp",
+   "band": "Kayla Kroh",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Friends in Low Places own live music schedule feed https://www.friendsbarnashville.com/api/schedule (from https://www.friendsbarnashville.com/events) (Sat Dec 19 Honky Tonk 10 am - 2 pm; listed alongside Tanner Olsen (live)); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "honkytonkcentral",
+   "band": "Cameron Olivier band",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "3rd Floor",
+   "source": "Honky Tonk School public schedule sheet for Honky Tonk Central (https://docs.google.com/spreadsheets/d/16S6tlF0UXGmKHI3MY3VcpGAxsSX18MQj7D-upDu_WSE, linked from honkytonkschool.org/schedules, Daily schedule tab) (Saturday column, 3rd section, 2:00 PM row); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "honkytonkcentral",
+   "band": "Lauren Freebird band",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School public schedule sheet for Honky Tonk Central (https://docs.google.com/spreadsheets/d/16S6tlF0UXGmKHI3MY3VcpGAxsSX18MQj7D-upDu_WSE, linked from honkytonkschool.org/schedules, Daily schedule tab) (Saturday column, 2nd section, 10:00 PM row); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "kidrock",
+   "band": "Emi band",
+   "start": "11:00",
+   "end": "15:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab) (Saturday column, Rooftop/Level 4 section, 11:00 AM row); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "kidrock",
+   "band": "Maria Wisman",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab) (Saturday column, 2nd section, 6:00 PM row); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "kidrock",
+   "band": "Pj",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab) (Saturday column, Main section, 10:00 PM row); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "luckybastard",
+   "band": "Mariel Mae",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Lucky Bastard Saloon's own live bands page https://www.luckybastardsaloon.com/live-bands ('Our Stage LineUp') (Dec 19 10:00-14:00; DJ Chip The Love Dip skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "luckybastard",
+   "band": "Lonestar Magnolia",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Lucky Bastard Saloon's own live bands page https://www.luckybastardsaloon.com/live-bands ('Our Stage LineUp') (Dec 19 14:00-18:00; DJ Chip The Love Dip skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "luckybastard",
+   "band": "Zack Whitley",
+   "start": "14:00",
+   "end": "17:45",
+   "stage": "2nd Floor",
+   "source": "Lucky Bastard Saloon's own live bands page https://www.luckybastardsaloon.com/live-bands ('Our Stage LineUp') (Dec 19 14:00-17:45, tagged 2nd floor; DJ Chip The Love Dip skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "luckybastard",
+   "band": "Chris Essex",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Lucky Bastard Saloon's own live bands page https://www.luckybastardsaloon.com/live-bands ('Our Stage LineUp') (Dec 19 18:00-22:00; DJ Chip The Love Dip skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "luckybastard",
+   "band": "Too Hot for Leather",
+   "start": "22:00",
+   "end": "02:45",
+   "stage": null,
+   "source": "Lucky Bastard Saloon's own live bands page https://www.luckybastardsaloon.com/live-bands ('Our Stage LineUp') (Dec 19 22:00-02:45; DJ Chip The Love Dip skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "luke32",
+   "band": "Justin Bryan",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Bank Floor Stage",
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/ (Week of December 14 - December 20) (Dec 19, Bank Floor Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "luke32",
+   "band": "Mitch Carter",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Rooftop Stage",
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/ (Week of December 14 - December 20) (Dec 19, Rooftop Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "luke32",
+   "band": "Rylan Fowler",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Bank Floor Stage",
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/ (Week of December 14 - December 20) (Dec 19, Bank Floor Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "luke32",
+   "band": "Kaley & Co.",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Rooftop Stage",
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/ (Week of December 14 - December 20) (Dec 19, Rooftop Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "luke32",
+   "band": "Lazer & Levi",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Bank Floor Stage",
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/ (Week of December 14 - December 20) (Dec 19, Bank Floor Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "luke32",
+   "band": "The Beasley Brothers",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Rooftop Stage",
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/ (Week of December 14 - December 20) (Dec 19, Rooftop Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "luke32",
+   "band": "Joe Barron",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Bank Floor Stage",
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/ (Week of December 14 - December 20) (Dec 19, Bank Floor Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "postys",
+   "band": "Rob Carter",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Main Stage",
+   "source": "Post Malone's Posty's official music page https://postysbar.com/music/ (12/19/2026, Main Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "postys",
+   "band": "Reagan Woodside",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Main Stage",
+   "source": "Post Malone's Posty's official music page https://postysbar.com/music/ (12/19/2026, Main Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "postys",
+   "band": "Shelton & HWY TENN",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Bar and Grill Stage",
+   "source": "Post Malone's Posty's official music page https://postysbar.com/music/ (12/19/2026, Bar and Grill Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "postys",
+   "band": "Shane Rivers Band",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Main Stage",
+   "source": "Post Malone's Posty's official music page https://postysbar.com/music/ (12/19/2026, Main Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "postys",
+   "band": "Tomlinson and Taylor",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Bar and Grill Stage",
+   "source": "Post Malone's Posty's official music page https://postysbar.com/music/ (12/19/2026, Bar and Grill Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "postys",
+   "band": "Chase Ryan",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Main Stage",
+   "source": "Post Malone's Posty's official music page https://postysbar.com/music/ (12/19/2026, Main Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "rippys",
+   "band": "Daniel Winfree",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Daily schedule tab) (Saturday column, 2nd (Rippys rooftop) section, 10:00 PM row, 'Daniel Winfree' with fire emoji); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "thisbar",
+   "band": "Phillips Family Electric",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Main Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (12/19/2026, Main Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "thisbar",
+   "band": "Cameron Merrell",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (12/19/2026, Rooftop Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "thisbar",
+   "band": "Haden Carpenter",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Club Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (12/19/2026, Club Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "thisbar",
+   "band": "Sheyna Gee",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Main Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (12/19/2026, Main Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "thisbar",
+   "band": "Henry Martin",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (12/19/2026, Rooftop Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "thisbar",
+   "band": "Nathan Wilson",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Club Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (12/19/2026, Club Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "thisbar",
+   "band": "Brian Thomas",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Main Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (12/19/2026, Main Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "thisbar",
+   "band": "J. Hartley",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (12/19/2026, Rooftop Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "thisbar",
+   "band": "Griffin Sinclair",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Main Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (12/19/2026, Main Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "thisbar",
+   "band": "Mike Beach",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (12/19/2026, Rooftop Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "tootsies",
+   "band": "Dale band",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab) (Saturday column, 3rd section, 10:00 AM row); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "tootsies",
+   "band": "Matt Drum tec",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Tootsie's (https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef, linked from honkytonkschool.org/schedules, Daily schedule tab) (Saturday column, Main section, 6:00 PM row); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "whiskeyriver",
+   "band": "Los Honky Tonkers",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Whiskey River Saloon's own special events page https://www.whiskeyriversaloon.com/special-events (Dec 19 10:00-14:00; stage not given); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "whiskeyriver",
+   "band": "Mathew Barringer",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Whiskey River Saloon's own special events page https://www.whiskeyriversaloon.com/special-events (Dec 19 14:00-18:00; stage not given); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "whiskeyriver",
+   "band": "Trent Ingram",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Whiskey River Saloon's own special events page https://www.whiskeyriversaloon.com/special-events (Dec 19 18:00-22:00; stage not given); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "ajs",
+   "band": "Russell Brown",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "AJ's Good Time Bar own Instagram December BAND SCHEDULE carousel https://www.instagram.com/ajsgoodtimebar/p/Dgc82RWGi1x/ , Dec 14-20 slide (posted Dec 2 2026; slide saved Dec 14 2026; not re-readable without login on Dec 16) (December 20 slot; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "ajs",
+   "band": "The Bruisers",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": null,
+   "source": "AJ's Good Time Bar own Instagram December BAND SCHEDULE carousel https://www.instagram.com/ajsgoodtimebar/p/Dgc82RWGi1x/ , Dec 14-20 slide (posted Dec 2 2026; slide saved Dec 14 2026; not re-readable without login on Dec 16) (December 20 slot; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "ajs",
+   "band": "Addison Simmons",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "AJ's Good Time Bar own Instagram December BAND SCHEDULE carousel https://www.instagram.com/ajsgoodtimebar/p/Dgc82RWGi1x/ , Dec 14-20 slide (posted Dec 2 2026; slide saved Dec 14 2026; not re-readable without login on Dec 16) (December 20 slot; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "ajs",
+   "band": "90's Proof",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "AJ's Good Time Bar own Instagram December BAND SCHEDULE carousel https://www.instagram.com/ajsgoodtimebar/p/Dgc82RWGi1x/ , Dec 14-20 slide (posted Dec 2 2026; slide saved Dec 14 2026; not re-readable without login on Dec 16) (December 20 slot; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "aldeans",
+   "band": "Johnson Jay",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Dining Stage",
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/ (12/20/2026, Dining Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "aldeans",
+   "band": "Ryan Ernest",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Rooftop Stage",
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/ (12/20/2026, Rooftop Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "aldeans",
+   "band": "Ariel McReynolds",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Dining Stage",
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/ (12/20/2026, Dining Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "aldeans",
+   "band": "Griffin Sinclair",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Rooftop Stage",
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/ (12/20/2026, Rooftop Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "aldeans",
+   "band": "Chloe Lawson",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Dining Stage",
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/ (12/20/2026, Dining Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "aldeans",
+   "band": "Kaley & Co.",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Rooftop Stage",
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/ (12/20/2026, Rooftop Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "aldeans",
+   "band": "Mike Beach",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Dining Stage",
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/ (12/20/2026, Dining Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "bellbottomsup",
+   "band": "Jara Ward",
+   "start": "09:00",
+   "end": "12:00",
+   "stage": "Dining Stage",
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/ (12/20/2026, Dining Stage; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "bellbottomsup",
+   "band": "Riane Cates",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Rooftop Stage",
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/ (12/20/2026, Rooftop Stage; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "bellbottomsup",
+   "band": "I Love You Goodbye",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": "Dining Stage",
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/ (12/20/2026, Dining Stage; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "bellbottomsup",
+   "band": "Lexie Laplante",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Rooftop Stage",
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/ (12/20/2026, Rooftop Stage; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "bellbottomsup",
+   "band": "Rachel Schumacher",
+   "start": "16:00",
+   "end": "19:00",
+   "stage": "Dining Stage",
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/ (12/20/2026, Dining Stage; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "bellbottomsup",
+   "band": "Amber DeLaCruz",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Rooftop Stage",
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/ (12/20/2026, Rooftop Stage; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "bellbottomsup",
+   "band": "Dominique Hutchinson",
+   "start": "20:00",
+   "end": "23:00",
+   "stage": "Dining Stage",
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/ (12/20/2026, Dining Stage; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "boogiebar",
+   "band": "Paul Juneau",
+   "start": "08:00",
+   "end": "12:00",
+   "stage": null,
+   "source": "Hank Williams Jr.'s Boogie Bar official live-music page https://www.hanksnash.com/live-music (embedded JamJuice bookings feed) (Sun Dec 20 main stage 08:00-12:00, Solo; DJs skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "boogiebar",
+   "band": "Patrick Sharrow",
+   "start": "12:00",
+   "end": "16:00",
+   "stage": null,
+   "source": "Hank Williams Jr.'s Boogie Bar official live-music page https://www.hanksnash.com/live-music (embedded JamJuice bookings feed) (Sun Dec 20 main stage 12:00-16:00, Band; DJs skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "boogiebar",
+   "band": "Chris Rains",
+   "start": "13:30",
+   "end": "17:30",
+   "stage": "Rooftop",
+   "source": "Hank Williams Jr.'s Boogie Bar official live-music page https://www.hanksnash.com/live-music (embedded JamJuice bookings feed) (Sun Dec 20 Rooftop Stage 13:30-17:30, Solo; DJs skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "boogiebar",
+   "band": "Millie",
+   "start": "20:00",
+   "end": "00:00",
+   "stage": null,
+   "source": "Hank Williams Jr.'s Boogie Bar official live-music page https://www.hanksnash.com/live-music (embedded JamJuice bookings feed) (Sun Dec 20 main stage 20:00-00:00, Band; DJs skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "casarosa",
+   "band": "Ashley Chapman",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "First Floor",
+   "source": "Miranda Lambert's Casa Rosa official music page https://casarosanashville.com/music/ (MUSIC Lineup December 14 - December 20) (Dec 20, First Floor; end not given, start+3h; DJ Mason Edwards skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "casarosa",
+   "band": "Noah Silver",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": "Cantina Rooftop",
+   "source": "Miranda Lambert's Casa Rosa official music page https://casarosanashville.com/music/ (MUSIC Lineup December 14 - December 20) (Dec 20, Cantina Rooftop; end not given, start+3h; DJ Mason Edwards skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "casarosa",
+   "band": "Alex Graham",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "First Floor",
+   "source": "Miranda Lambert's Casa Rosa official music page https://casarosanashville.com/music/ (MUSIC Lineup December 14 - December 20) (Dec 20, First Floor; end not given, start+3h; DJ Mason Edwards skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "casarosa",
+   "band": "Jessie Rose & The Blue Collar Boys",
+   "start": "16:00",
+   "end": "19:00",
+   "stage": "Cantina Rooftop",
+   "source": "Miranda Lambert's Casa Rosa official music page https://casarosanashville.com/music/ (MUSIC Lineup December 14 - December 20) (Dec 20, Cantina Rooftop; end not given, start+3h; DJ Mason Edwards skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "casarosa",
+   "band": "Matt Poling",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "First Floor",
+   "source": "Miranda Lambert's Casa Rosa official music page https://casarosanashville.com/music/ (MUSIC Lineup December 14 - December 20) (Dec 20, First Floor; end not given, start+3h; DJ Mason Edwards skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "casarosa",
+   "band": "Rob Riser",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "First Floor",
+   "source": "Miranda Lambert's Casa Rosa official music page https://casarosanashville.com/music/ (MUSIC Lineup December 14 - December 20) (Dec 20, First Floor; end not given, start+3h; DJ Mason Edwards skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "flp",
+   "band": "Mathew Baringer",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Friends in Low Places own live music schedule feed https://www.friendsbarnashville.com/api/schedule (from https://www.friendsbarnashville.com/events) (Sun Dec 20 Honky Tonk 10 pm - 2 am; listed alongside Frankie Moody (live); feed spells it both 'Mathew Baringer' and 'Mathew Barringer'); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "jbjs",
+   "band": "Patrick Sharrow",
+   "start": "09:00",
+   "end": "11:44",
+   "stage": null,
+   "source": "JBJ's Nashville official events page https://www.jbjsnash.com/events (embedded JamJuice bookings feed) (Sun Dec 20 Main Stage 09:00-11:44; DJs skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "jbjs",
+   "band": "Diego Latorre",
+   "start": "12:00",
+   "end": "16:00",
+   "stage": null,
+   "source": "JBJ's Nashville official events page https://www.jbjsnash.com/events (embedded JamJuice bookings feed) (Sun Dec 20 Main Stage 12:00-16:00; DJs skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "jbjs",
+   "band": "Kelsey Hickman",
+   "start": "16:00",
+   "end": "20:00",
+   "stage": null,
+   "source": "JBJ's Nashville official events page https://www.jbjsnash.com/events (embedded JamJuice bookings feed) (Sun Dec 20 Main Stage 16:00-20:00; DJs skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "kidrock",
+   "band": "Freel",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab) (Sunday column, Main section, 10:00 AM row); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "kidrock",
+   "band": "Emi Band",
+   "start": "11:00",
+   "end": "15:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab) (Sunday column, Rooftop/Level 4 section, 11:00 AM row); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "kidrock",
+   "band": "Maria Wisman",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab) (Sunday column, Main section, 2:00 PM row); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "kidrock",
+   "band": "Erik F",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab) (Sunday column, Rooftop/Level 4 section, 2:00 PM row); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "kidrock",
+   "band": "Pj",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab) (Sunday column, Main section, 10:00 PM row); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "luckybastard",
+   "band": "Lonestar Magnolia",
+   "start": "10:00",
+   "end": "12:00",
+   "stage": null,
+   "source": "Lucky Bastard Saloon's own live bands page https://www.luckybastardsaloon.com/live-bands ('Our Stage LineUp') (Dec 20 10:00-12:00; DJ Chip The Love Dip skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "luckybastard",
+   "band": "Tyson Hanes",
+   "start": "12:00",
+   "end": "16:00",
+   "stage": null,
+   "source": "Lucky Bastard Saloon's own live bands page https://www.luckybastardsaloon.com/live-bands ('Our Stage LineUp') (Dec 20 12:00-16:00; DJ Chip The Love Dip skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "luckybastard",
+   "band": "Honky Tonk Heroes",
+   "start": "16:00",
+   "end": "20:00",
+   "stage": null,
+   "source": "Lucky Bastard Saloon's own live bands page https://www.luckybastardsaloon.com/live-bands ('Our Stage LineUp') (Dec 20 16:00-20:00; DJ Chip The Love Dip skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "luckybastard",
+   "band": "Ricky Rooker",
+   "start": "20:00",
+   "end": "00:00",
+   "stage": null,
+   "source": "Lucky Bastard Saloon's own live bands page https://www.luckybastardsaloon.com/live-bands ('Our Stage LineUp') (Dec 20 20:00-00:00; DJ Chip The Love Dip skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "luke32",
+   "band": "Tyler Barron",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Bank Floor Stage",
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/ (Week of December 14 - December 20) (Dec 20, Bank Floor Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "luke32",
+   "band": "Nick West",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": "Rooftop Stage",
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/ (Week of December 14 - December 20) (Dec 20, Rooftop Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "luke32",
+   "band": "Johnny Cochran",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Bank Floor Stage",
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/ (Week of December 14 - December 20) (Dec 20, Bank Floor Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "luke32",
+   "band": "Liz Labelle",
+   "start": "16:00",
+   "end": "19:00",
+   "stage": "Rooftop Stage",
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/ (Week of December 14 - December 20) (Dec 20, Rooftop Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "luke32",
+   "band": "Josh Paige",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Bank Floor Stage",
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/ (Week of December 14 - December 20) (Dec 20, Bank Floor Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "luke32",
+   "band": "TJ Watson",
+   "start": "20:00",
+   "end": "23:00",
+   "stage": "Rooftop Stage",
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/ (Week of December 14 - December 20) (Dec 20, Rooftop Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "luke32",
+   "band": "J. Hartley",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Bank Floor Stage",
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/ (Week of December 14 - December 20) (Dec 20, Bank Floor Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "postys",
+   "band": "Mitch Carter",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Main Stage",
+   "source": "Post Malone's Posty's official music page https://postysbar.com/music/ (12/20/2026, Main Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "postys",
+   "band": "Phillips Family Electric",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Main Stage",
+   "source": "Post Malone's Posty's official music page https://postysbar.com/music/ (12/20/2026, Main Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "postys",
+   "band": "Brian Thomas",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Main Stage",
+   "source": "Post Malone's Posty's official music page https://postysbar.com/music/ (12/20/2026, Main Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "postys",
+   "band": "No Good Deed Band",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Main Stage",
+   "source": "Post Malone's Posty's official music page https://postysbar.com/music/ (12/20/2026, Main Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "thisbar",
+   "band": "Sheyna Gee",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Main Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (12/20/2026, Main Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "thisbar",
+   "band": "Brad Redlich",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (12/20/2026, Rooftop Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "thisbar",
+   "band": "Rylan Fowler",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Main Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (12/20/2026, Main Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "thisbar",
+   "band": "Ivey Andrews",
+   "start": "16:00",
+   "end": "19:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (12/20/2026, Rooftop Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "thisbar",
+   "band": "Shane Rivers Band",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Main Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (12/20/2026, Main Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "thisbar",
+   "band": "Joe Barron",
+   "start": "20:00",
+   "end": "23:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (12/20/2026, Rooftop Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "thisbar",
+   "band": "Tanner Olsen",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Main Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (12/20/2026, Main Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "thisbar",
+   "band": "Bear Redell",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (12/20/2026, Rooftop Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "whiskeybent",
+   "band": "Tyler Stokes - Duo",
+   "start": "09:30",
+   "end": "12:30",
+   "stage": null,
+   "source": "Whiskey Bent Saloon official live-music page https://whiskeybentnash.com/live-music (site's own published schedule data) (Dec 20 start 09:30, is_published true; end not published, start+3h; DJ/dance club skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "whiskeyriver",
+   "band": "Jordan Rigsby",
+   "start": "10:00",
+   "end": "12:00",
+   "stage": null,
+   "source": "Whiskey River Saloon's own special events page https://www.whiskeyriversaloon.com/special-events (Dec 20 10:00-12:00; stage not given); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "whiskeyriver",
+   "band": "Mariel Mae",
+   "start": "12:00",
+   "end": "16:00",
+   "stage": null,
+   "source": "Whiskey River Saloon's own special events page https://www.whiskeyriversaloon.com/special-events (Dec 20 12:00-16:00; stage not given); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "whiskeyriver",
+   "band": "Los Honky Tonkers",
+   "start": "16:00",
+   "end": "20:00",
+   "stage": null,
+   "source": "Whiskey River Saloon's own special events page https://www.whiskeyriversaloon.com/special-events (Dec 20 16:00-20:00; stage not given); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "whiskeyriver",
+   "band": "Brook Yarnell",
+   "start": "20:00",
+   "end": "00:00",
+   "stage": null,
+   "source": "Whiskey River Saloon's own special events page https://www.whiskeyriversaloon.com/special-events (Dec 20 20:00-00:00; stage not given); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "acme",
+   "band": "The Stolen Faces",
+   "start": "19:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Acme Feed & Seed own calendar https://www.acmefeedandseed.com/calendar (calendar JSON) ('Grateful Monday ft. The Stolen Faces' Mon Dec 21 7:00 PM - 10:00 PM); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "boogiebar",
+   "band": "Hailey Dawn",
+   "start": "12:00",
+   "end": "16:00",
+   "stage": null,
+   "source": "Hank Williams Jr.'s Boogie Bar official live-music page https://www.hanksnash.com/live-music (embedded JamJuice bookings feed) (Mon Dec 21 main stage 12:00-16:00, Band; DJs skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "boogiebar",
+   "band": "Lexie Rut",
+   "start": "13:00",
+   "end": "17:00",
+   "stage": "3rd Floor",
+   "source": "Hank Williams Jr.'s Boogie Bar official live-music page https://www.hanksnash.com/live-music (embedded JamJuice bookings feed) (Mon Dec 21 3rd Floor 13:00-17:00, Solo; DJs skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "boogiebar",
+   "band": "4 Dudes 1 Fiddle",
+   "start": "16:00",
+   "end": "20:00",
+   "stage": null,
+   "source": "Hank Williams Jr.'s Boogie Bar official live-music page https://www.hanksnash.com/live-music (embedded JamJuice bookings feed) (Mon Dec 21 main stage 16:00-20:00, Band; DJs skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "bootbarn",
+   "band": "Shane Chisholm",
+   "start": "10:00",
+   "end": "14:15",
+   "stage": null,
+   "source": "Broadway Entertainment Booking calendar embedded on The Stage / Legends Corner own sites (https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get) (The Stage, Main Floor, Dec 21 10:00-14:15; rooftop marked Closed); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "bootbarn",
+   "band": "Blaine Bunting",
+   "start": "14:45",
+   "end": "18:15",
+   "stage": null,
+   "source": "Broadway Entertainment Booking calendar embedded on The Stage / Legends Corner own sites (https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get) (The Stage, Main Floor, Dec 21 14:45-18:15; rooftop marked Closed); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "bootbarn",
+   "band": "Three Lane",
+   "start": "18:45",
+   "end": "22:15",
+   "stage": null,
+   "source": "Broadway Entertainment Booking calendar embedded on The Stage / Legends Corner own sites (https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get) (The Stage, Main Floor, Dec 21 18:45-22:15; rooftop marked Closed); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "bootbarn",
+   "band": "Rachael Blount",
+   "start": "22:45",
+   "end": "02:30",
+   "stage": null,
+   "source": "Broadway Entertainment Booking calendar embedded on The Stage / Legends Corner own sites (https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get) (The Stage, Main Floor, Dec 21 22:45-02:30; rooftop marked Closed); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "bootleggers",
+   "band": "Scott Dorman",
+   "start": "15:00",
+   "end": "19:00",
+   "stage": null,
+   "source": "Bootleggers Inn own Wix events (https://www.bootleggersnashville.com/event-list and event-details pages listed in the bar's event sitemap) (Dec 21 15:00-19:00); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "bootleggers",
+   "band": "Elio and the Hank Sinatra Band",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Bootleggers Inn own Wix events (https://www.bootleggersnashville.com/event-list and event-details pages listed in the bar's event sitemap) (Dec 21 18:00-22:00); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "bootleggers",
+   "band": "John Hibbard and the Haybirds",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Bootleggers Inn own Wix events (https://www.bootleggersnashville.com/event-list and event-details pages listed in the bar's event sitemap) (Dec 21 22:00-02:00); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "flp",
+   "band": "Nathan Belt",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Friends in Low Places own live music schedule feed https://www.friendsbarnashville.com/api/schedule (from https://www.friendsbarnashville.com/events) (Mon Dec 21 Honky Tonk 11 am - 2 pm); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "flp",
+   "band": "Cash Crawford",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Friends in Low Places own live music schedule feed https://www.friendsbarnashville.com/api/schedule (from https://www.friendsbarnashville.com/events) (Mon Dec 21 Honky Tonk 2 pm - 6 pm); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "flp",
+   "band": "Tera Fister",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Friends in Low Places own live music schedule feed https://www.friendsbarnashville.com/api/schedule (from https://www.friendsbarnashville.com/events) (Mon Dec 21 Honky Tonk 6 pm - 10 pm); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "flp",
+   "band": "Liam Coleman",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Friends in Low Places own live music schedule feed https://www.friendsbarnashville.com/api/schedule (from https://www.friendsbarnashville.com/events) (Mon Dec 21 Honky Tonk 10 pm - 2 am); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "jbjs",
+   "band": "The Future Legends",
+   "start": "16:00",
+   "end": "20:00",
+   "stage": null,
+   "source": "JBJ's Nashville official events page https://www.jbjsnash.com/events (embedded JamJuice bookings feed) (Mon Dec 21 Main Stage 16:00-20:00; DJs skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "kanebrown",
+   "band": "Tyler Cannon Band",
+   "start": "12:00",
+   "end": "16:00",
+   "stage": null,
+   "source": "Kane Brown's On Broadway official live-music page https://kanebrownsonbroadway.com/live-music/ (embedded Strumn feed) (Dec 21 12:00-16:00); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "kanebrown",
+   "band": "Jake Holder and The Misfits",
+   "start": "16:00",
+   "end": "20:00",
+   "stage": null,
+   "source": "Kane Brown's On Broadway official live-music page https://kanebrownsonbroadway.com/live-music/ (embedded Strumn feed) (Dec 21 16:00-20:00); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "kanebrown",
+   "band": "Selena Brills",
+   "start": "20:00",
+   "end": "00:00",
+   "stage": null,
+   "source": "Kane Brown's On Broadway official live-music page https://kanebrownsonbroadway.com/live-music/ (embedded Strumn feed) (Dec 21 20:00-00:00); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "legends",
+   "band": "Noah Tellish",
+   "start": "10:00",
+   "end": "14:15",
+   "stage": null,
+   "source": "Broadway Entertainment Booking calendar embedded on The Stage / Legends Corner own sites (https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get) (Legends Corner, Dec 21 10:00-14:15); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "legends",
+   "band": "Katie Marie",
+   "start": "14:45",
+   "end": "18:15",
+   "stage": null,
+   "source": "Broadway Entertainment Booking calendar embedded on The Stage / Legends Corner own sites (https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get) (Legends Corner, Dec 21 14:45-18:15); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "legends",
+   "band": "T.J. Powers",
+   "start": "18:45",
+   "end": "22:15",
+   "stage": null,
+   "source": "Broadway Entertainment Booking calendar embedded on The Stage / Legends Corner own sites (https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get) (Legends Corner, Dec 21 18:45-22:15); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "legends",
+   "band": "Aaron Patrick",
+   "start": "22:45",
+   "end": "02:30",
+   "stage": null,
+   "source": "Broadway Entertainment Booking calendar embedded on The Stage / Legends Corner own sites (https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get) (Legends Corner, Dec 21 22:45-02:30); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "olered",
+   "band": "Morgan Alexander",
+   "start": "11:00",
+   "end": "15:00",
+   "stage": null,
+   "source": "Ole Red Nashville official daily calendar widget (https://olered.com/nashville/live-music/, per-day calendar call on olered.com/nashville; rows labeled 'Ole Red Nashville' only) (Monday December 21, 2026, Ole Red Nashville); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "olered",
+   "band": "Trevor Panarello",
+   "start": "12:00",
+   "end": "16:00",
+   "stage": null,
+   "source": "Ole Red Nashville official daily calendar widget (https://olered.com/nashville/live-music/, per-day calendar call on olered.com/nashville; rows labeled 'Ole Red Nashville' only) (Monday December 21, 2026, Ole Red Nashville); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "olered",
+   "band": "Andrew Marshall",
+   "start": "15:30",
+   "end": "19:30",
+   "stage": null,
+   "source": "Ole Red Nashville official daily calendar widget (https://olered.com/nashville/live-music/, per-day calendar call on olered.com/nashville; rows labeled 'Ole Red Nashville' only) (Monday December 21, 2026, Ole Red Nashville); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "olered",
+   "band": "Ross Livermore",
+   "start": "16:30",
+   "end": "20:30",
+   "stage": null,
+   "source": "Ole Red Nashville official daily calendar widget (https://olered.com/nashville/live-music/, per-day calendar call on olered.com/nashville; rows labeled 'Ole Red Nashville' only) (Monday December 21, 2026, Ole Red Nashville); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "olered",
+   "band": "Todd Cameron",
+   "start": "20:00",
+   "end": "00:00",
+   "stage": null,
+   "source": "Ole Red Nashville official daily calendar widget (https://olered.com/nashville/live-music/, per-day calendar call on olered.com/nashville; rows labeled 'Ole Red Nashville' only) (Monday December 21, 2026, Ole Red Nashville); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "redneckriviera",
+   "band": "Robert Leonard",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "John Rich's Redneck Riviera official events page https://redneckrivieranashville.com/events/ (Dec 21 11:00 start; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "redneckriviera",
+   "band": "Mark Charming",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": null,
+   "source": "John Rich's Redneck Riviera official events page https://redneckrivieranashville.com/events/ (Dec 21 12:00 start; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "redneckriviera",
+   "band": "Jay Bragg",
+   "start": "15:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "John Rich's Redneck Riviera official events page https://redneckrivieranashville.com/events/ (Dec 21 15:00 start; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "redneckriviera",
+   "band": "Jenna Jane",
+   "start": "19:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "John Rich's Redneck Riviera official events page https://redneckrivieranashville.com/events/ (Dec 21 19:00 start; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "roberts",
+   "band": "Aaron Till",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": null,
+   "source": "Robert's Western World own Band Schedule page https://www.robertswesternworld.com/band-schedule (December Band Schedule image) (December 21 10:00; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "roberts",
+   "band": "John England & The Western Swingers",
+   "start": "14:30",
+   "end": "17:30",
+   "stage": null,
+   "source": "Robert's Western World own Band Schedule page https://www.robertswesternworld.com/band-schedule (December Band Schedule image) (December 21 14:30; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "roberts",
+   "band": "Joshua Hedley & The Hedliners",
+   "start": "18:30",
+   "end": "21:30",
+   "stage": null,
+   "source": "Robert's Western World own Band Schedule page https://www.robertswesternworld.com/band-schedule (December Band Schedule image) (December 21 18:30; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "tinroof",
+   "band": "Sam Rife",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Tin Roof Broadway official live music page https://tinroofbroadway.com/live-music-events/ (embedded Strumn feed) (Dec 21 11:00-14:00, 'Daytime Set'); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "tinroof",
+   "band": "Millie Martin",
+   "start": "14:30",
+   "end": "18:00",
+   "stage": null,
+   "source": "Tin Roof Broadway official live music page https://tinroofbroadway.com/live-music-events/ (embedded Strumn feed) (Dec 21 14:30-18:00, 'Afternoon Set'); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "tinroof",
+   "band": "Goose Gossett",
+   "start": "18:30",
+   "end": "22:00",
+   "stage": null,
+   "source": "Tin Roof Broadway official live music page https://tinroofbroadway.com/live-music-events/ (embedded Strumn feed) (Dec 21 18:30-22:00, 'Evening Set'); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "tinroof",
+   "band": "Jabe Burgess",
+   "start": "22:30",
+   "end": "02:30",
+   "stage": null,
+   "source": "Tin Roof Broadway official live music page https://tinroofbroadway.com/live-music-events/ (embedded Strumn feed) (Dec 21 22:30-02:30, 'Late Night Set'); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "whiskeybent",
+   "band": "Mike Leatherman - Duo",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": null,
+   "source": "Whiskey Bent Saloon official live-music page https://whiskeybentnash.com/live-music (site's own published schedule data) (Dec 21 start 12:00, is_published true; end not published, start+3h; DJ/dance club skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "whiskeybent",
+   "band": "Bill Roemer - Solo Artist",
+   "start": "15:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Whiskey Bent Saloon official live-music page https://whiskeybentnash.com/live-music (site's own published schedule data) (Dec 21 start 15:00, is_published true; end not published, start+3h; DJ/dance club skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "whiskeybent",
+   "band": "Dave Baker Band",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "Whiskey Bent Saloon official live-music page https://whiskeybentnash.com/live-music (site's own published schedule data) (Dec 21 start 18:00, is_published true; end not published, start+3h; DJ/dance club skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "whiskeybent",
+   "band": "The Snake Farmers",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "Whiskey Bent Saloon official live-music page https://whiskeybentnash.com/live-music (site's own published schedule data) (Dec 21 start 22:00, is_published true; end not published, start+3h; DJ/dance club skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "whiskeyrow",
+   "band": "Liam Slater",
+   "start": "11:00",
+   "end": "14:30",
+   "stage": null,
+   "source": "Dierks Bentley's Whiskey Row official live music page https://dierkswhiskeyrow.com/nashville-tn/live-music/ (embedded Strumn feed) (Dec 21 Whiskey Row 1st Floor 11:00-14:30; rooftop/club DJs skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "whiskeyrow",
+   "band": "Hunter Chastain",
+   "start": "15:00",
+   "end": "18:30",
+   "stage": null,
+   "source": "Dierks Bentley's Whiskey Row official live music page https://dierkswhiskeyrow.com/nashville-tn/live-music/ (embedded Strumn feed) (Dec 21 Whiskey Row 1st Floor 15:00-18:30; rooftop/club DJs skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "whiskeyrow",
+   "band": "Landon Parker",
+   "start": "19:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Dierks Bentley's Whiskey Row official live music page https://dierkswhiskeyrow.com/nashville-tn/live-music/ (embedded Strumn feed) (Dec 21 Whiskey Row 1st Floor 19:00-22:00; rooftop/club DJs skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "whiskeyrow",
+   "band": "Ryan Spencer",
+   "start": "22:30",
+   "end": "02:30",
+   "stage": null,
+   "source": "Dierks Bentley's Whiskey Row official live music page https://dierkswhiskeyrow.com/nashville-tn/live-music/ (embedded Strumn feed) (Dec 21 Whiskey Row 1st Floor 22:30-02:30; rooftop/club DJs skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "wildhorse",
+   "band": "Payton Taylor",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": null,
+   "source": "Luke Combs' Category 10 Nashville official calendar (https://www.category10.com/nashville/calendar/, per-day calendar call) (Monday Dec. 21, 2026); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "wildhorse",
+   "band": "Mike Riley",
+   "start": "15:30",
+   "end": "18:30",
+   "stage": null,
+   "source": "Luke Combs' Category 10 Nashville official calendar (https://www.category10.com/nashville/calendar/, per-day calendar call) (Monday Dec. 21, 2026); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "wildhorse",
+   "band": "Josh Gallagher",
+   "start": "17:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "Luke Combs' Category 10 Nashville official calendar (https://www.category10.com/nashville/calendar/, per-day calendar call) (Monday Dec. 21, 2026); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "wildhorse",
+   "band": "Johnny Widner",
+   "start": "19:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Luke Combs' Category 10 Nashville official calendar (https://www.category10.com/nashville/calendar/, per-day calendar call) (Monday Dec. 21, 2026); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "acme",
+   "band": "Les Tonky",
+   "start": "19:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Acme Feed & Seed own calendar https://www.acmefeedandseed.com/calendar (calendar JSON) ('Twang Tuesday ft. Les Tonky: A Night of Backbeat Twang' Tue Dec 22 7:00 PM - 10:00 PM); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "boogiebar",
+   "band": "Hailey Dawn",
+   "start": "12:00",
+   "end": "16:00",
+   "stage": null,
+   "source": "Hank Williams Jr.'s Boogie Bar official live-music page https://www.hanksnash.com/live-music (embedded JamJuice bookings feed) (Tue Dec 22 main stage 12:00-16:00, Band; DJs skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "boogiebar",
+   "band": "Chris Rains",
+   "start": "13:00",
+   "end": "17:00",
+   "stage": "3rd Floor",
+   "source": "Hank Williams Jr.'s Boogie Bar official live-music page https://www.hanksnash.com/live-music (embedded JamJuice bookings feed) (Tue Dec 22 3rd Floor 13:00-17:00, Solo; DJs skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "boogiebar",
+   "band": "Sean Kirkland",
+   "start": "16:00",
+   "end": "20:00",
+   "stage": null,
+   "source": "Hank Williams Jr.'s Boogie Bar official live-music page https://www.hanksnash.com/live-music (embedded JamJuice bookings feed) (Tue Dec 22 main stage 16:00-20:00, Band; DJs skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "bootbarn",
+   "band": "Easton Hamlin",
+   "start": "10:00",
+   "end": "14:15",
+   "stage": null,
+   "source": "Broadway Entertainment Booking calendar embedded on The Stage / Legends Corner own sites (https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get) (The Stage, Main Floor, Dec 22 10:00-14:15; rooftop marked Closed); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "bootbarn",
+   "band": "Sarah Montgomery",
+   "start": "14:45",
+   "end": "18:15",
+   "stage": null,
+   "source": "Broadway Entertainment Booking calendar embedded on The Stage / Legends Corner own sites (https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get) (The Stage, Main Floor, Dec 22 14:45-18:15; rooftop marked Closed); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "bootbarn",
+   "band": "Mike Kindel",
+   "start": "18:45",
+   "end": "22:15",
+   "stage": null,
+   "source": "Broadway Entertainment Booking calendar embedded on The Stage / Legends Corner own sites (https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get) (The Stage, Main Floor, Dec 22 18:45-22:15; rooftop marked Closed); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "bootbarn",
+   "band": "Mike Coll",
+   "start": "22:45",
+   "end": "02:30",
+   "stage": null,
+   "source": "Broadway Entertainment Booking calendar embedded on The Stage / Legends Corner own sites (https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get) (The Stage, Main Floor, Dec 22 22:45-02:30; rooftop marked Closed); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "bootleggers",
+   "band": "Mark Hatt",
+   "start": "12:00",
+   "end": "16:00",
+   "stage": null,
+   "source": "Bootleggers Inn own Wix events (https://www.bootleggersnashville.com/event-list and event-details pages listed in the bar's event sitemap) (Dec 22 12:00-16:00); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "bootleggers",
+   "band": "Scott Dorman",
+   "start": "15:00",
+   "end": "19:00",
+   "stage": null,
+   "source": "Bootleggers Inn own Wix events (https://www.bootleggersnashville.com/event-list and event-details pages listed in the bar's event sitemap) (Dec 22 15:00-19:00); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "bootleggers",
+   "band": "Christen Ball Band",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Bootleggers Inn own Wix events (https://www.bootleggersnashville.com/event-list and event-details pages listed in the bar's event sitemap) (Dec 22 18:00-22:00); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "bootleggers",
+   "band": "Jake Holder Duo",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Bootleggers Inn own Wix events (https://www.bootleggersnashville.com/event-list and event-details pages listed in the bar's event sitemap) (Dec 22 22:00-02:00); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "flp",
+   "band": "Angie K",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Friends in Low Places own live music schedule feed https://www.friendsbarnashville.com/api/schedule (from https://www.friendsbarnashville.com/events) (Tue Dec 22 Honky Tonk 11 am - 2 pm); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "flp",
+   "band": "Myles Baker",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Friends in Low Places own live music schedule feed https://www.friendsbarnashville.com/api/schedule (from https://www.friendsbarnashville.com/events) (Tue Dec 22 Honky Tonk 2 pm - 6 pm); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "flp",
+   "band": "Melissa Livingstone",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Friends in Low Places own live music schedule feed https://www.friendsbarnashville.com/api/schedule (from https://www.friendsbarnashville.com/events) (Tue Dec 22 Honky Tonk 6 pm - 10 pm); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "flp",
+   "band": "Colby Deitz",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Friends in Low Places own live music schedule feed https://www.friendsbarnashville.com/api/schedule (from https://www.friendsbarnashville.com/events) (Tue Dec 22 Honky Tonk 6 pm - 10 pm); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "flp",
+   "band": "Ryan Spencer",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Friends in Low Places own live music schedule feed https://www.friendsbarnashville.com/api/schedule (from https://www.friendsbarnashville.com/events) (Tue Dec 22 Honky Tonk 10 pm - 2 am); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "jbjs",
+   "band": "Patrick Sharrow",
+   "start": "12:00",
+   "end": "16:00",
+   "stage": null,
+   "source": "JBJ's Nashville official events page https://www.jbjsnash.com/events (embedded JamJuice bookings feed) (Tue Dec 22 Main Stage 12:00-16:00; DJs skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "jbjs",
+   "band": "Riley’s Naked",
+   "start": "16:00",
+   "end": "20:00",
+   "stage": null,
+   "source": "JBJ's Nashville official events page https://www.jbjsnash.com/events (embedded JamJuice bookings feed) (Tue Dec 22 Main Stage 16:00-20:00; DJs skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "jbjs",
+   "band": "Tesla Dawn",
+   "start": "20:00",
+   "end": "00:00",
+   "stage": null,
+   "source": "JBJ's Nashville official events page https://www.jbjsnash.com/events (embedded JamJuice bookings feed) (Tue Dec 22 Main Stage 20:00-00:00; DJs skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "kanebrown",
+   "band": "Michael Simeon",
+   "start": "12:00",
+   "end": "16:00",
+   "stage": null,
+   "source": "Kane Brown's On Broadway official live-music page https://kanebrownsonbroadway.com/live-music/ (embedded Strumn feed) (Dec 22 12:00-16:00); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "kanebrown",
+   "band": "Krista Dudley band",
+   "start": "16:00",
+   "end": "20:00",
+   "stage": null,
+   "source": "Kane Brown's On Broadway official live-music page https://kanebrownsonbroadway.com/live-music/ (embedded Strumn feed) (Dec 22 16:00-20:00); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "kanebrown",
+   "band": "Andrew Vendelis",
+   "start": "20:00",
+   "end": "00:00",
+   "stage": null,
+   "source": "Kane Brown's On Broadway official live-music page https://kanebrownsonbroadway.com/live-music/ (embedded Strumn feed) (Dec 22 20:00-00:00); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "legends",
+   "band": "T.J. Powers",
+   "start": "10:00",
+   "end": "14:15",
+   "stage": null,
+   "source": "Broadway Entertainment Booking calendar embedded on The Stage / Legends Corner own sites (https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get) (Legends Corner, Dec 22 10:00-14:15); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "legends",
+   "band": "Chad Caprio",
+   "start": "14:45",
+   "end": "18:15",
+   "stage": null,
+   "source": "Broadway Entertainment Booking calendar embedded on The Stage / Legends Corner own sites (https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get) (Legends Corner, Dec 22 14:45-18:15); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "legends",
+   "band": "Jason McPhail",
+   "start": "18:45",
+   "end": "22:45",
+   "stage": null,
+   "source": "Broadway Entertainment Booking calendar embedded on The Stage / Legends Corner own sites (https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get) (Legends Corner, Dec 22 18:45-22:45); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "legends",
+   "band": "Blake Dixon",
+   "start": "22:45",
+   "end": "02:30",
+   "stage": null,
+   "source": "Broadway Entertainment Booking calendar embedded on The Stage / Legends Corner own sites (https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get) (Legends Corner, Dec 22 22:45-02:30); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "olered",
+   "band": "Clayton Shay",
+   "start": "11:00",
+   "end": "15:00",
+   "stage": null,
+   "source": "Ole Red Nashville official daily calendar widget (https://olered.com/nashville/live-music/, per-day calendar call on olered.com/nashville; rows labeled 'Ole Red Nashville' only) (Tuesday December 22, 2026, Ole Red Nashville); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "olered",
+   "band": "Dennis Drummond",
+   "start": "12:00",
+   "end": "16:00",
+   "stage": null,
+   "source": "Ole Red Nashville official daily calendar widget (https://olered.com/nashville/live-music/, per-day calendar call on olered.com/nashville; rows labeled 'Ole Red Nashville' only) (Tuesday December 22, 2026, Ole Red Nashville); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "olered",
+   "band": "Isaac Cole",
+   "start": "15:30",
+   "end": "19:30",
+   "stage": null,
+   "source": "Ole Red Nashville official daily calendar widget (https://olered.com/nashville/live-music/, per-day calendar call on olered.com/nashville; rows labeled 'Ole Red Nashville' only) (Tuesday December 22, 2026, Ole Red Nashville); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "olered",
+   "band": "Magnolia Trace",
+   "start": "16:30",
+   "end": "20:30",
+   "stage": null,
+   "source": "Ole Red Nashville official daily calendar widget (https://olered.com/nashville/live-music/, per-day calendar call on olered.com/nashville; rows labeled 'Ole Red Nashville' only) (Tuesday December 22, 2026, Ole Red Nashville); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "olered",
+   "band": "Walker Wilson",
+   "start": "20:00",
+   "end": "00:00",
+   "stage": null,
+   "source": "Ole Red Nashville official daily calendar widget (https://olered.com/nashville/live-music/, per-day calendar call on olered.com/nashville; rows labeled 'Ole Red Nashville' only) (Tuesday December 22, 2026, Ole Red Nashville); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "redneckriviera",
+   "band": "Camryn Gardner",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "John Rich's Redneck Riviera official events page https://redneckrivieranashville.com/events/ (Dec 22 11:00 start; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "redneckriviera",
+   "band": "Hunter West",
+   "start": "19:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "John Rich's Redneck Riviera official events page https://redneckrivieranashville.com/events/ (Dec 22 19:00 start; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "roberts",
+   "band": "Aaron Till",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": null,
+   "source": "Robert's Western World own Band Schedule page https://www.robertswesternworld.com/band-schedule (December Band Schedule image) (December 22 10:00; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "roberts",
+   "band": "The Royal Hounds",
+   "start": "14:30",
+   "end": "17:30",
+   "stage": null,
+   "source": "Robert's Western World own Band Schedule page https://www.robertswesternworld.com/band-schedule (December Band Schedule image) (December 22 14:30; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "roberts",
+   "band": "Chris Casello Trio",
+   "start": "18:30",
+   "end": "21:30",
+   "stage": null,
+   "source": "Robert's Western World own Band Schedule page https://www.robertswesternworld.com/band-schedule (December Band Schedule image) (December 22 18:30; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "roberts",
+   "band": "Robbie Muzick",
+   "start": "22:30",
+   "end": "01:30",
+   "stage": null,
+   "source": "Robert's Western World own Band Schedule page https://www.robertswesternworld.com/band-schedule (December Band Schedule image) (December 22 22:30; end not given, start+3h); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "tinroof",
+   "band": "John Pate",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Tin Roof Broadway official live music page https://tinroofbroadway.com/live-music-events/ (embedded Strumn feed) (Dec 22 11:00-14:00, 'Daytime Set'); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "tinroof",
+   "band": "Naughty Input",
+   "start": "18:30",
+   "end": "22:00",
+   "stage": null,
+   "source": "Tin Roof Broadway official live music page https://tinroofbroadway.com/live-music-events/ (embedded Strumn feed) (Dec 22 18:30-22:00, 'Evening Set'); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "whiskeybent",
+   "band": "Jake Bleau - Solo Artist",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": null,
+   "source": "Whiskey Bent Saloon official live-music page https://whiskeybentnash.com/live-music (site's own published schedule data) (Dec 22 start 12:00, is_published true; end not published, start+3h; DJ/dance club skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "whiskeybent",
+   "band": "The Randy Nations Band",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "Whiskey Bent Saloon official live-music page https://whiskeybentnash.com/live-music (site's own published schedule data) (Dec 22 start 18:00, is_published true; end not published, start+3h; DJ/dance club skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "whiskeybent",
+   "band": "The Lou Molich Band",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "Whiskey Bent Saloon official live-music page https://whiskeybentnash.com/live-music (site's own published schedule data) (Dec 22 start 22:00, is_published true; end not published, start+3h; DJ/dance club skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "whiskeyrow",
+   "band": "Jason Craig",
+   "start": "11:00",
+   "end": "14:30",
+   "stage": null,
+   "source": "Dierks Bentley's Whiskey Row official live music page https://dierkswhiskeyrow.com/nashville-tn/live-music/ (embedded Strumn feed) (Dec 22 Whiskey Row 1st Floor 11:00-14:30; rooftop/club DJs skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "whiskeyrow",
+   "band": "Selena Brills",
+   "start": "15:00",
+   "end": "18:30",
+   "stage": null,
+   "source": "Dierks Bentley's Whiskey Row official live music page https://dierkswhiskeyrow.com/nashville-tn/live-music/ (embedded Strumn feed) (Dec 22 Whiskey Row 1st Floor 15:00-18:30; rooftop/club DJs skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "whiskeyrow",
+   "band": "Chase Ryan",
+   "start": "19:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Dierks Bentley's Whiskey Row official live music page https://dierkswhiskeyrow.com/nashville-tn/live-music/ (embedded Strumn feed) (Dec 22 Whiskey Row 1st Floor 19:00-22:00; rooftop/club DJs skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "whiskeyrow",
+   "band": "Logan Layman",
+   "start": "22:30",
+   "end": "02:30",
+   "stage": null,
+   "source": "Dierks Bentley's Whiskey Row official live music page https://dierkswhiskeyrow.com/nashville-tn/live-music/ (embedded Strumn feed) (Dec 22 Whiskey Row 1st Floor 22:30-02:30; rooftop/club DJs skipped); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "wildhorse",
+   "band": "Lydia Simonds",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": null,
+   "source": "Luke Combs' Category 10 Nashville official calendar (https://www.category10.com/nashville/calendar/, per-day calendar call) (Tuesday Dec. 22, 2026; Nick Smith 5-9 PM already live); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "wildhorse",
+   "band": "Tawna Goforth",
+   "start": "15:30",
+   "end": "18:30",
+   "stage": null,
+   "source": "Luke Combs' Category 10 Nashville official calendar (https://www.category10.com/nashville/calendar/, per-day calendar call) (Tuesday Dec. 22, 2026; Nick Smith 5-9 PM already live); seen Dec 16, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "wildhorse",
+   "band": "Morgan Alexander",
+   "start": "19:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Luke Combs' Category 10 Nashville official calendar (https://www.category10.com/nashville/calendar/, per-day calendar call) (Tuesday Dec. 22, 2026; Nick Smith 5-9 PM already live); seen Dec 16, 2026"
   }
  ],
  "closures": [
