@@ -33,6 +33,24 @@ function seedFeaturedIfMissing(){
   }catch(e){console.error('featured seed',e.message);}
 }
 seedFeaturedIfMissing();
+// Featured Artist and Featured Bar stay on the host disk. Hot Right Now is the daily
+// pick in data/featured.json, so a deploy replaces only that block.
+function syncHotRightNowFromSeed(){
+  if(path.resolve(FEATURED_PATH)===path.resolve(FEATURED_SEED))return;
+  let seed,cur;
+  try{seed=JSON.parse(fs.readFileSync(FEATURED_SEED,'utf8'));}catch(e){return;}
+  try{cur=JSON.parse(fs.readFileSync(FEATURED_PATH,'utf8'));}catch(e){return;}
+  const next=seed&&seed.hotRightNow;
+  if(!next||typeof next!=='object')return;
+  const hot={barId:String(next.barId||'').trim().slice(0,40),band:String(next.band||'').trim().slice(0,80),line:String(next.line||'').trim().slice(0,180)};
+  if(!hot.barId&&!hot.band)return;
+  const prev=cur.hotRightNow||{};
+  if(String(prev.barId||'')===hot.barId&&String(prev.band||'')===hot.band&&String(prev.line||'')===hot.line)return;
+  cur.hotRightNow=hot;
+  try{fs.mkdirSync(path.dirname(FEATURED_PATH),{recursive:true});fs.writeFileSync(FEATURED_PATH,JSON.stringify(cur,null,2)+'\n');}
+  catch(e){console.error('hot right now sync',e.message);}
+}
+syncHotRightNowFromSeed();
 const BAR_ENGAGE_NOTE='Bands that follow us, comment or send us a DM get spotlighted sooner.';
 const blankFeatured=()=>({_note:'',barOfTheWeek:{barId:'',blurb:'',history:'',offers:[],website:'',sourceUrl:'',image:'',imageCredit:'',handle:'',weekOf:'',bands:[],engageNote:BAR_ENGAGE_NOTE},bandSpotlight:{name:'',photo:'',photoCredit:'',story:'',nextBroadwaySets:[],instagram:'',tiktok:'',website:'',video:null,engageNote:''},hotRightNow:{barId:'',band:'',line:''}});
 function readFeatured(){
