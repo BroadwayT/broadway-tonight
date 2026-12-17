@@ -41503,10 +41503,10 @@
    "date": "2026-12-17",
    "bar": "bootbarn",
    "band": "Tanglewood",
-   "start": "20:45",
+   "start": "20:15",
    "end": "00:30",
    "stage": "Rooftop",
-   "source": "The Stage on Broadway official calendar (embedded Broadway Entertainment Booking widget JSON https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get); Rooftop 20:45-00:30 CT, Thursday Dec 17; seen 2026-12-11)"
+   "source": "The Stage on Broadway official Instagram story (@stageonbroadway, Thursday rooftop lineup, posted the morning of Dec 17, 2026): Rooftop 8:15 PM-12:30 AM Tanglewood; seen Dec 17, 2026. Newer than the bar's calendar listing of 8:45 PM"
   },
   {
    "date": "2026-12-17",
@@ -49694,20 +49694,20 @@
   {
    "date": "2026-12-21",
    "bar": "roberts",
-   "band": "John England & The Western Swingers",
+   "band": "Dave Cox",
    "start": "14:30",
    "end": "17:30",
    "stage": null,
-   "source": "Robert's Western World own Band Schedule page https://www.robertswesternworld.com/band-schedule (December Band Schedule image) (December 21 14:30; end not given, start+3h); seen Dec 16, 2026"
+   "source": "Robert's Western World own Band Schedule page https://www.robertswesternworld.com/band-schedule (December Band Schedule image) (December 21 2:30 PM Dave Cox; end not given, start+3h); seen Dec 17, 2026"
   },
   {
    "date": "2026-12-21",
    "bar": "roberts",
-   "band": "Joshua Hedley & The Hedliners",
+   "band": "John England & The Western Swingers",
    "start": "18:30",
    "end": "21:30",
    "stage": null,
-   "source": "Robert's Western World own Band Schedule page https://www.robertswesternworld.com/band-schedule (December Band Schedule image) (December 21 18:30; end not given, start+3h); seen Dec 16, 2026"
+   "source": "Robert's Western World own Band Schedule page https://www.robertswesternworld.com/band-schedule (December Band Schedule image) (December 21 6:30 PM John England & The Western Swingers; end not given, start+3h); seen Dec 17, 2026"
   },
   {
    "date": "2026-12-21",
@@ -50311,6 +50311,520 @@
    "end": "14:00",
    "stage": null,
    "source": "Honky Tonk School public schedule sheet for Honky Tonk Central (https://docs.google.com/spreadsheets/d/16S6tlF0UXGmKHI3MY3VcpGAxsSX18MQj7D-upDu_WSE, linked from honkytonkschool.org/schedules, Daily schedule tab, Main section, Friday column, 10:00 AM row), seen Dec 16 2026 10:15 PM PT; cell reads \"Neely closed Christmas\", with \"closed Christmas\" treated as a Christmas Day note because the Friday column matches the live Dec 18 sets"
+  },
+  {
+   "date": "2026-12-17",
+   "bar": "luckybastard",
+   "band": "Joyful Noise",
+   "start": "10:00",
+   "end": "14:00",
+   "source": "Lucky Bastard Saloon's own Instagram story 'LIVE MUSIC DECEMBER 17' (saved by the social-side check as /workspace/morning-1217/ig/02-luckybastard-story-dec17-fullres.png, captured Dec 17 about 9:03 AM PT) (Joyful Noise 10:00PM-2:00PM, printed as PM but the first daytime slot; Kaitlin Walker 2:00PM-6:00PM, Too Hot for Leather 6-10, Lonestar Magnolia 10-2:45. Today's story puts Joyful Noise in the 10 AM slot and Kaitlin at 2 PM, which matches live kaitlin walker 14-18. The bar's live bands page still lists both Joyful Noise and Kaitlin Walker at 10:00 am - 2:00 pm; newest post wins. Jules confirms); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "goodnight",
+   "band": "FOXHOLE FRIENDS",
+   "start": "18:30",
+   "end": "22:00",
+   "source": "Jelly Roll's Goodnight Nashville official calendar (embedded Strumn public feed, https://api.strumn.com/api/v1/public/events, city=Nashville filtered to venue 'Jelly Roll's Goodnight Nashville') (Sat Dec 19 18:30-22:00, Prime Time Full Band Set); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "goodnight",
+   "band": "Maniac",
+   "start": "22:30",
+   "end": "03:00",
+   "source": "Jelly Roll's Goodnight Nashville official calendar (embedded Strumn public feed, https://api.strumn.com/api/v1/public/events, city=Nashville filtered to venue 'Jelly Roll's Goodnight Nashville') (Sat Dec 19 22:30-03:00, Closer Full Band Set); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "honkytonkcentral",
+   "band": "Cameron Oliver band",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School public schedule sheet for Honky Tonk Central (https://docs.google.com/spreadsheets/d/16S6tlF0UXGmKHI3MY3VcpGAxsSX18MQj7D-upDu_WSE, Daily schedule tab) (Saturday column, 2nd section, 10:00 AM row H21, changed since Dec 16 from 'Acoustic' to 'Cameron Oliver band'. Live HTC Dec 19 has no 2nd Floor 10 AM row); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "honkytonkcentral",
+   "band": "Jacob Martin",
+   "start": "22:00",
+   "end": "02:00",
+   "source": "Honky Tonk School public schedule sheet for Honky Tonk Central (https://docs.google.com/spreadsheets/d/16S6tlF0UXGmKHI3MY3VcpGAxsSX18MQj7D-upDu_WSE, Daily schedule tab) (Saturday column, Main section, 10:00 PM row ('Jacob Martin'). Live HTC Dec 19 has no Main 10 PM row); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "goodnight",
+   "band": "Jabe Burgess",
+   "start": "10:00",
+   "end": "14:00",
+   "source": "Jelly Roll's Goodnight Nashville official calendar (embedded Strumn public feed, https://api.strumn.com/api/v1/public/events, city=Nashville filtered to venue 'Jelly Roll's Goodnight Nashville') (Sun Dec 20 10:00-14:00, Morning Trio); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "goodnight",
+   "band": "Maggie Baker",
+   "start": "14:30",
+   "end": "18:00",
+   "source": "Jelly Roll's Goodnight Nashville official calendar (embedded Strumn public feed, https://api.strumn.com/api/v1/public/events, city=Nashville filtered to venue 'Jelly Roll's Goodnight Nashville') (Sun Dec 20 14:30-18:00, Afternoon Full Band Set); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "goodnight",
+   "band": "RATILLA",
+   "start": "18:30",
+   "end": "22:00",
+   "source": "Jelly Roll's Goodnight Nashville official calendar (embedded Strumn public feed, https://api.strumn.com/api/v1/public/events, city=Nashville filtered to venue 'Jelly Roll's Goodnight Nashville') (Sun Dec 20 18:30-22:00, Prime Time Full Band Set); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "goodnight",
+   "band": "Francelle",
+   "start": "22:30",
+   "end": "03:00",
+   "source": "Jelly Roll's Goodnight Nashville official calendar (embedded Strumn public feed, https://api.strumn.com/api/v1/public/events, city=Nashville filtered to venue 'Jelly Roll's Goodnight Nashville') (Sun Dec 20 22:30-03:00, Closer Full Band Set); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "layla",
+   "band": "Kyler Sullivan",
+   "start": "22:00",
+   "end": "02:00",
+   "source": "Kyler Sullivan's own events page https://kylersullivan.com/events/ (Sun Dec 20 @ 10:00 pm - 2:00 am, Layla's Honky Tonk. Layla's own pages still show only January 2022); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "goodnight",
+   "band": "Brian Russell Collins/Kenzi Whittington and The Boyz",
+   "start": "16:30",
+   "end": "20:30",
+   "source": "Jelly Roll's Goodnight Nashville official calendar (embedded Strumn public feed, https://api.strumn.com/api/v1/public/events, city=Nashville filtered to venue 'Jelly Roll's Goodnight Nashville') (Mon Dec 21 16:30-20:30, Prime Time Full Band Set; name as printed, contains a slash); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "goodnight",
+   "band": "Layken Urie",
+   "start": "21:00",
+   "end": "01:00",
+   "source": "Jelly Roll's Goodnight Nashville official calendar (embedded Strumn public feed, https://api.strumn.com/api/v1/public/events, city=Nashville filtered to venue 'Jelly Roll's Goodnight Nashville') (Mon Dec 21 21:00-01:00, Closer Full Band Set); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "goodnight",
+   "band": "Thomas Larson",
+   "start": "12:00",
+   "end": "16:00",
+   "source": "Jelly Roll's Goodnight Nashville official calendar (embedded Strumn public feed, https://api.strumn.com/api/v1/public/events, city=Nashville filtered to venue 'Jelly Roll's Goodnight Nashville') (Tue Dec 22 12:00-16:00, Morning Duo); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "goodnight",
+   "band": "Brooks Herring",
+   "start": "16:30",
+   "end": "20:30",
+   "source": "Jelly Roll's Goodnight Nashville official calendar (embedded Strumn public feed, https://api.strumn.com/api/v1/public/events, city=Nashville filtered to venue 'Jelly Roll's Goodnight Nashville') (Tue Dec 22 16:30-20:30, Prime Time Full Band Set); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "goodnight",
+   "band": "RATILLA",
+   "start": "21:00",
+   "end": "01:00",
+   "source": "Jelly Roll's Goodnight Nashville official calendar (embedded Strumn public feed, https://api.strumn.com/api/v1/public/events, city=Nashville filtered to venue 'Jelly Roll's Goodnight Nashville') (Tue Dec 22 21:00-01:00, Closer Full Band Set); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "olered",
+   "band": "Emily Brooke",
+   "start": "11:00",
+   "end": "15:00",
+   "source": "Ole Red Nashville official daily calendar widget (https://olered.com/nashville/live-music/, per-day calendar call on olered.com/nashville; rows labeled 'Ole Red Nashville' only) (Wednesday December 23, 2026, Ole Red Nashville 11:00 AM - 3:00 PM); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "olered",
+   "band": "Isaac Cole",
+   "start": "15:30",
+   "end": "19:30",
+   "source": "Ole Red Nashville official daily calendar widget (https://olered.com/nashville/live-music/, per-day calendar call on olered.com/nashville; rows labeled 'Ole Red Nashville' only) (Wednesday December 23, 2026, Ole Red Nashville 3:30 PM - 7:30 PM); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "wildhorse",
+   "band": "Brandon Whitley",
+   "start": "12:00",
+   "end": "15:00",
+   "source": "Luke Combs' Category 10 Nashville official calendar (https://www.category10.com/nashville/calendar/, per-day calendar call); /nashville/shows/ lists only a Jan 15 event (Wednesday Dec. 23, 2026, 12:00-15:00); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "wildhorse",
+   "band": "Tanglewood",
+   "start": "15:30",
+   "end": "18:30",
+   "source": "Luke Combs' Category 10 Nashville official calendar (https://www.category10.com/nashville/calendar/, per-day calendar call); /nashville/shows/ lists only a Jan 15 event (Wednesday Dec. 23, 2026, 15:30-18:30); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "wildhorse",
+   "band": "J.P. Burr",
+   "start": "17:00",
+   "end": "21:00",
+   "source": "Luke Combs' Category 10 Nashville official calendar (https://www.category10.com/nashville/calendar/, per-day calendar call); /nashville/shows/ lists only a Jan 15 event (Wednesday Dec. 23, 2026, 17:00-21:00); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "wildhorse",
+   "band": "Mike Riley",
+   "start": "19:00",
+   "end": "22:00",
+   "source": "Luke Combs' Category 10 Nashville official calendar (https://www.category10.com/nashville/calendar/, per-day calendar call); /nashville/shows/ lists only a Jan 15 event (Wednesday Dec. 23, 2026, 19:00-22:00); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "acme",
+   "band": "The Bankshafts",
+   "start": "19:00",
+   "end": "22:00",
+   "source": "Acme Feed & Seed own calendar https://www.acmefeedandseed.com/calendar (calendar JSON ?format=json&month=12-2026) ('Local Love ft. The Bankshafts' Wed Dec 23 7:00 PM - 10:00 PM); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "flp",
+   "band": "Chris Monhollen",
+   "start": "11:00",
+   "end": "14:00",
+   "source": "Friends in Low Places own live music schedule feed https://www.friendsbarnashville.com/api/schedule (from https://www.friendsbarnashville.com/events) (Wed Dec 23 Honky Tonk 11 am - 2 pm); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "flp",
+   "band": "Lydia Simonds",
+   "start": "14:00",
+   "end": "18:00",
+   "source": "Friends in Low Places own live music schedule feed https://www.friendsbarnashville.com/api/schedule (from https://www.friendsbarnashville.com/events) (Wed Dec 23 Honky Tonk 2 pm - 6 pm); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "flp",
+   "band": "Mac Watts",
+   "start": "18:00",
+   "end": "22:00",
+   "source": "Friends in Low Places own live music schedule feed https://www.friendsbarnashville.com/api/schedule (from https://www.friendsbarnashville.com/events) (Wed Dec 23 Honky Tonk 6 pm - 10 pm); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "flp",
+   "band": "Chris Shrader",
+   "start": "18:00",
+   "end": "22:00",
+   "source": "Friends in Low Places own live music schedule feed https://www.friendsbarnashville.com/api/schedule (from https://www.friendsbarnashville.com/events) (Wed Dec 23 Honky Tonk 6 pm - 10 pm); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "flp",
+   "band": "Ben Law",
+   "start": "22:00",
+   "end": "02:00",
+   "source": "Friends in Low Places own live music schedule feed https://www.friendsbarnashville.com/api/schedule (from https://www.friendsbarnashville.com/events) (Wed Dec 23 Honky Tonk 10 pm - 2 am); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "boogiebar",
+   "band": "Sara Avalos",
+   "start": "12:00",
+   "end": "16:00",
+   "source": "Hank Williams Jr.'s Boogie Bar official live-music page https://www.hanksnash.com/live-music (embedded JamJuice bookings feed) (Wed Dec 23 main stage 12:00-16:00, Band); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "boogiebar",
+   "band": "Chris Rains",
+   "start": "13:00",
+   "end": "17:00",
+   "stage": "3rd Floor",
+   "source": "Hank Williams Jr.'s Boogie Bar official live-music page https://www.hanksnash.com/live-music (embedded JamJuice bookings feed) (Wed Dec 23 3rd Floor 13:00-17:00, Solo); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "boogiebar",
+   "band": "4 Dudes 1 Fiddle",
+   "start": "16:00",
+   "end": "20:00",
+   "source": "Hank Williams Jr.'s Boogie Bar official live-music page https://www.hanksnash.com/live-music (embedded JamJuice bookings feed) (Wed Dec 23 main stage 16:00-20:00, Band); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "jbjs",
+   "band": "Patrick Sharrow",
+   "start": "12:00",
+   "end": "15:00",
+   "source": "JBJ's Nashville official events page https://www.jbjsnash.com/events (embedded JamJuice bookings feed) (Wed Dec 23 Main Stage 12:00-15:00, Band); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "kanebrown",
+   "band": "Bryce Reeg",
+   "start": "12:00",
+   "end": "16:00",
+   "source": "Kane Brown's On Broadway official live-music page https://kanebrownsonbroadway.com/live-music/ (embedded Strumn feed) (Dec 23 12:00-16:00); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "kanebrown",
+   "band": "Krista Dudley band",
+   "start": "16:00",
+   "end": "20:00",
+   "source": "Kane Brown's On Broadway official live-music page https://kanebrownsonbroadway.com/live-music/ (embedded Strumn feed) (Dec 23 16:00-20:00); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "kanebrown",
+   "band": "Noah Ferrell and The Northern Lights Band",
+   "start": "20:00",
+   "end": "00:00",
+   "source": "Kane Brown's On Broadway official live-music page https://kanebrownsonbroadway.com/live-music/ (embedded Strumn feed) (Dec 23 20:00-00:00); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "whiskeyrow",
+   "band": "Thomas Larson",
+   "start": "11:00",
+   "end": "14:30",
+   "source": "Dierks Bentley's Whiskey Row official live music page https://dierkswhiskeyrow.com/nashville-tn/live-music/ (embedded Strumn feed) (Wed Dec 23 Whiskey Row 1st Floor 11:00-14:30); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "whiskeyrow",
+   "band": "matt bennett",
+   "start": "15:00",
+   "end": "18:30",
+   "source": "Dierks Bentley's Whiskey Row official live music page https://dierkswhiskeyrow.com/nashville-tn/live-music/ (embedded Strumn feed) (Wed Dec 23 Whiskey Row 1st Floor 15:00-18:30); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "whiskeyrow",
+   "band": "CJ Fiandra",
+   "start": "19:00",
+   "end": "22:00",
+   "source": "Dierks Bentley's Whiskey Row official live music page https://dierkswhiskeyrow.com/nashville-tn/live-music/ (embedded Strumn feed) (Wed Dec 23 Whiskey Row 1st Floor 19:00-22:00); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "goodnight",
+   "band": "Timothy James",
+   "start": "12:00",
+   "end": "16:00",
+   "source": "Jelly Roll's Goodnight Nashville official calendar (embedded Strumn public feed, https://api.strumn.com/api/v1/public/events, city=Nashville filtered to venue 'Jelly Roll's Goodnight Nashville') (Wed Dec 23 12:00-16:00, Afternoon DUO); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "goodnight",
+   "band": "Natalie Brady",
+   "start": "16:30",
+   "end": "20:30",
+   "source": "Jelly Roll's Goodnight Nashville official calendar (embedded Strumn public feed, https://api.strumn.com/api/v1/public/events, city=Nashville filtered to venue 'Jelly Roll's Goodnight Nashville') (Wed Dec 23 16:30-20:30, Prime Time Full Band Set); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "goodnight",
+   "band": "Mike Kindel",
+   "start": "21:00",
+   "end": "01:00",
+   "source": "Jelly Roll's Goodnight Nashville official calendar (embedded Strumn public feed, https://api.strumn.com/api/v1/public/events, city=Nashville filtered to venue 'Jelly Roll's Goodnight Nashville') (Wed Dec 23 21:00-01:00, Closer Full Band Set); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "whiskeybent",
+   "band": "Bill Roemer - Solo Artist",
+   "start": "12:00",
+   "end": "15:00",
+   "source": "Whiskey Bent Saloon official live-music page https://whiskeybentnash.com/live-music (site's own published schedule data) (Dec 23 start 12:00, is_published true; end not published, start+3h); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "whiskeybent",
+   "band": "Isaac Mathews - Solo Artist",
+   "start": "15:00",
+   "end": "18:00",
+   "source": "Whiskey Bent Saloon official live-music page https://whiskeybentnash.com/live-music (site's own published schedule data) (Dec 23 start 15:00, is_published true; end not published, start+3h); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "whiskeybent",
+   "band": "The Garrett Browning band",
+   "start": "18:00",
+   "end": "21:00",
+   "source": "Whiskey Bent Saloon official live-music page https://whiskeybentnash.com/live-music (site's own published schedule data) (Dec 23 start 18:00, is_published true; end not published, start+3h); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "whiskeybent",
+   "band": "Redneck Rodeo Band",
+   "start": "22:00",
+   "end": "01:00",
+   "source": "Whiskey Bent Saloon official live-music page https://whiskeybentnash.com/live-music (site's own published schedule data) (Dec 23 start 22:00, is_published true; end not published, start+3h); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "redneckriviera",
+   "band": "Megan Golden",
+   "start": "11:00",
+   "end": "14:00",
+   "source": "John Rich's Redneck Riviera official events page https://redneckrivieranashville.com/events/ (Wednesday 12/23 11am; end not given, start+3h); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "redneckriviera",
+   "band": "Rachel Hall",
+   "start": "15:00",
+   "end": "18:00",
+   "source": "John Rich's Redneck Riviera official events page https://redneckrivieranashville.com/events/ (Wednesday 12/23 3pm; end not given, start+3h); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "redneckriviera",
+   "band": "Hayden Helms",
+   "start": "19:00",
+   "end": "22:00",
+   "source": "John Rich's Redneck Riviera official events page https://redneckrivieranashville.com/events/ (Wednesday 12/23 7pm; end not given, start+3h); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "bootleggers",
+   "band": "Robert Meza",
+   "start": "12:00",
+   "end": "16:00",
+   "source": "Bootleggers Inn own Wix events (https://www.bootleggersnashville.com/event-list and event-details pages listed in the bar's event sitemap) (Dec 23, 2026, 12:00 PM - 4:00 PM); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "bootleggers",
+   "band": "Bill Roemer",
+   "start": "15:00",
+   "end": "18:00",
+   "source": "Bootleggers Inn own Wix events (https://www.bootleggersnashville.com/event-list and event-details pages listed in the bar's event sitemap) (Dec 23, 2026, 3:00 PM - 6:00 PM); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "bootleggers",
+   "band": "Trevor Finlay Trio",
+   "start": "18:00",
+   "end": "22:00",
+   "source": "Bootleggers Inn own Wix events (https://www.bootleggersnashville.com/event-list and event-details pages listed in the bar's event sitemap) (Dec 23, 2026, 6:00 PM - 10:00 PM); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "bootleggers",
+   "band": "John Hibbard and the Haybirds",
+   "start": "22:00",
+   "end": "02:00",
+   "source": "Bootleggers Inn own Wix events (https://www.bootleggersnashville.com/event-list and event-details pages listed in the bar's event sitemap) (Dec 23, 2026, 10:00 PM - 2:00 AM); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "roberts",
+   "band": "Dave Cox",
+   "start": "10:00",
+   "end": "13:00",
+   "source": "Robert's Western World own Band Schedule page https://www.robertswesternworld.com/band-schedule (December Band Schedule image) (December 23 10:00; end not given, start+3h); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "roberts",
+   "band": "Paul Kramer",
+   "start": "14:30",
+   "end": "17:30",
+   "source": "Robert's Western World own Band Schedule page https://www.robertswesternworld.com/band-schedule (December Band Schedule image) (December 23 2:30PM (image prints PAUL KRAMER; live Dec 19 names the same act Paul Kramer & The Meech Boys); end not given, start+3h); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "roberts",
+   "band": "Kelley's Heroes",
+   "start": "18:30",
+   "end": "21:30",
+   "source": "Robert's Western World own Band Schedule page https://www.robertswesternworld.com/band-schedule (December Band Schedule image) (December 23 6:30PM; end not given, start+3h); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "roberts",
+   "band": "The Cowpokes",
+   "start": "22:30",
+   "end": "01:30",
+   "source": "Robert's Western World own Band Schedule page https://www.robertswesternworld.com/band-schedule (December Band Schedule image) (December 23 10:30PM; end not given, start+3h); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "bootbarn",
+   "band": "Easton Hamlin",
+   "start": "10:00",
+   "end": "14:15",
+   "source": "Broadway Entertainment Booking calendar embedded on The Stage / Legends Corner own sites (https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get) (The Stage, Main Floor, Dec 23 10:00-14:15; rooftop marked Closed); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "bootbarn",
+   "band": "Reckless Sidemen",
+   "start": "14:45",
+   "end": "18:15",
+   "source": "Broadway Entertainment Booking calendar embedded on The Stage / Legends Corner own sites (https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get) (The Stage, Main Floor, Dec 23 14:45-18:15; rooftop marked Closed); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "bootbarn",
+   "band": "Mike Coll",
+   "start": "18:45",
+   "end": "22:15",
+   "source": "Broadway Entertainment Booking calendar embedded on The Stage / Legends Corner own sites (https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get) (The Stage, Main Floor, Dec 23 18:45-22:15; rooftop marked Closed); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "bootbarn",
+   "band": "Zach Westcott",
+   "start": "22:45",
+   "end": "02:30",
+   "source": "Broadway Entertainment Booking calendar embedded on The Stage / Legends Corner own sites (https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get) (The Stage, Main Floor, Dec 23 22:45-02:30; rooftop marked Closed); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "legends",
+   "band": "Noah Tellish",
+   "start": "10:00",
+   "end": "14:15",
+   "source": "Broadway Entertainment Booking calendar embedded on The Stage / Legends Corner own sites (https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get) (Legends Corner, Dec 23 10:00-14:15); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "legends",
+   "band": "Mark Ramsey",
+   "start": "14:45",
+   "end": "18:15",
+   "source": "Broadway Entertainment Booking calendar embedded on The Stage / Legends Corner own sites (https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get) (Legends Corner, Dec 23 14:45-18:15); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "legends",
+   "band": "Blaine Bunting",
+   "start": "18:45",
+   "end": "22:15",
+   "source": "Broadway Entertainment Booking calendar embedded on The Stage / Legends Corner own sites (https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get) (Legends Corner, Dec 23 18:45-22:15); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "legends",
+   "band": "Ken Williams",
+   "start": "22:45",
+   "end": "02:30",
+   "source": "Broadway Entertainment Booking calendar embedded on The Stage / Legends Corner own sites (https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get) (Legends Corner, Dec 23 22:45-02:30); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "roberts",
+   "band": "Joshua Hedley & The Hedliners",
+   "start": "22:30",
+   "end": "01:30",
+   "source": "Robert's Western World own Band Schedule page https://www.robertswesternworld.com/band-schedule (December Band Schedule image) (December 21 10:30 PM; end not given, start+3h); seen Dec 17, 2026"
   }
  ],
  "closures": [
