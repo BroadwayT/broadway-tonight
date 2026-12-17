@@ -174,7 +174,7 @@ function publicPicks(){
   const botw=bar?{barId:bar.id,name:bar.name,address:bar.address,blurb:clip(w.blurb,280),history:clip(w.history,700),offers:cleanOffers(w.offers),website:httpsUrl(w.website)?w.website:'',sourceUrl:httpsUrl(w.sourceUrl)?w.sourceUrl:'',image:siteImage(image)?image:'',imageCredit:clip(w.imageCredit,140),handle:clip(w.handle,40).replace(/^@/,''),weekOf,engageNote:engageCopy(w.engageNote,BAR_ENGAGE_NOTE),playing:playingHere(bar.id,w.bands),tonightAt:tonightAtBar(bar.id)}:null;
   const hb=h.barId?barBrief(h.barId):null;
   const band=clip(h.band,80),line=clip(h.line,180);
-  const hot=(hb||band)&&!LB.isNonBand(band)?{barId:hb?hb.id:'',barName:hb?hb.name:'',band,line}:null;
+  const hot=(hb||band)&&!LB.isNonBand(band)?{barId:hb?hb.id:'',barName:hb?hb.name:'',band,slug:band?bandLinkFor(band):'',line}:null;
   const spotName=clip(s.name,80);
   const photo=clip(s.photo,400);
   let video=null;try{video=cleanVideo(s.video);}catch(e){video=null;}

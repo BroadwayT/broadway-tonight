@@ -90,6 +90,13 @@ test('the verified files keep quotes, ampersands, apostrophes, and non-ASCII nam
   assert.deepEqual(SOCIAL.forBand('BØØM'), {instagram:null, tiktok:'iamboommusic'});
   assert.deepEqual(SOCIAL.forBand('Krystal Steel'), {instagram:'krystalsteelmusic', tiktok:'krystalsteelmusic'});
   assert.deepEqual(SOCIAL.forBand('Blair Joseph'), {instagram:null, tiktok:null});
+  assert.equal(SOCIAL.forBand('Joe Barron').instagram, 'joebarronmusic');
+  assert.equal(SOCIAL.forBand('Mac Watts').instagram, 'macwattsmusic');
+  assert.equal(SOCIAL.forBand('Timothy James').instagram, 'timothyjamesofficial');
+  assert.equal(SOCIAL.forBand('Christen Ball Band').instagram, 'christenballmusic');
+  assert.equal(SOCIAL.forBand('Friends With Bennys').instagram, 'bennythomasband');
+  assert.equal(SOCIAL.forBand('Warren Garret').instagram, 'warrengarrettmusic');
+  assert.equal(SOCIAL.forBand('Warren Garrett').instagram, null);
   assert.equal(SOCIAL.barInstagram('whiskeybent'), 'whiskeybentsaloon');
   assert.equal(SOCIAL.barInstagram(''), null);
 });

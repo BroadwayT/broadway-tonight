@@ -88,6 +88,20 @@ test('bad query values are dropped and bars follow the catalog order', () => {
   assert.equal(F.parseQuery('?from=20:00&to=16:00').to, '');
 });
 
+test('start time puts a set in one part of the day, and 2 AM stays night', () => {
+  assert.equal(F.startBlock({ set_start: '10:00' }), 'morning');
+  assert.equal(F.startBlock({ set_start: '11:30' }), 'morning');
+  assert.equal(F.startBlock({ set_start: '12:00' }), 'afternoon');
+  assert.equal(F.startBlock({ set_start: '15:30' }), 'afternoon');
+  assert.equal(F.startBlock({ set_start: '16:00' }), 'evening');
+  assert.equal(F.startBlock({ set_start: '19:45' }), 'evening');
+  assert.equal(F.startBlock({ set_start: '20:00' }), 'night');
+  assert.equal(F.startBlock({ set_start: '23:30' }), 'night');
+  assert.equal(F.startBlock({ set_start: '00:30' }), 'night');
+  assert.equal(F.startBlock({ set_start: '02:00' }), 'night');
+  assert.equal(F.startBlock({ set_start: '' }), '');
+});
+
 test('day list runs from today through the furthest date', () => {
   assert.deepEqual(F.daysFrom('2026-12-14', '2026-12-16'), ['2026-12-14', '2026-12-15', '2026-12-16']);
   assert.deepEqual(F.daysFrom('2026-12-14', '2026-12-14'), ['2026-12-14']);
@@ -107,11 +121,8 @@ test('new filter copy has no exclamation marks or dashes', () => {
   assert.equal(text.includes('\u2014'), false);
   assert.equal(text.includes('\u2013'), false);
   const block = HTML.slice(HTML.indexOf('id="lineupFilter"'), HTML.indexOf('id="bandSearch"'));
-  assert.ok(block.includes('All day'));
-  assert.ok(block.includes('Afternoon'));
-  assert.ok(block.includes('Evening'));
-  assert.ok(block.includes('Night'));
   assert.ok(block.includes('to close'));
+  assert.equal(block.includes('data-window'), false);
   assert.equal(block.includes('!'), false);
   assert.equal(block.includes('\u2014'), false);
   assert.equal(block.includes('\u2013'), false);

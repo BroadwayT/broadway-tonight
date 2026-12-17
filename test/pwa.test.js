@@ -83,14 +83,22 @@ test('Add to Home Screen is dismissible, hidden in standalone, and shows iPhone 
   assert.doesNotMatch(sheet, /\u2014|\u2013/);
 });
 
-test('home-screen launch lands on tonight lineup without a smooth scroll from the top', () => {
+test('home-screen launch opens the lineup screen at the top, so featured cards cannot push it down', () => {
   const html = read('index.html');
   assert.match(html, /function openLineupView/);
   assert.match(html, /markNav\('#nav-lineup'\)/);
-  assert.match(html, /scrollToSection\(\$\('#lineupAnchor'\),instant\)/);
   assert.match(html, /landOnLineup/);
   assert.match(html, /behavior:instant\?'auto':'smooth'/);
   assert.match(html, /openLineupView\(true,false\)/);
+  const open = html.slice(html.indexOf('function openLineupView'), html.indexOf('const landOnLineup'));
+  assert.match(open, /scrollTo\(\{top:0,behavior:instant\?'auto':'smooth'\}/);
+  assert.doesNotMatch(open, /lineupAnchor/);
+  const home = html.slice(html.indexOf('id="panel-home"'), html.indexOf('id="panel-bar"'));
+  const nowAt = home.indexOf('id="nowList"');
+  const daysAt = home.indexOf('id="dayTabs"');
+  const lineupAt = home.indexOf('id="lineupAnchor"');
+  const featuredAt = home.indexOf('id="barOfWeek"');
+  assert.ok(daysAt > 0 && daysAt < nowAt && nowAt < lineupAt && featuredAt > lineupAt, 'opening order is day tabs, playing now, lineup, then featured cards');
 });
 
 test('service worker uses a versioned shell cache and network-first lineup', () => {
