@@ -29,10 +29,14 @@ function clearSampleBands(fromDate){return db.prepare("UPDATE sets SET band_id=?
 const slotFor=h=>h<3?3:h<14?0:h<18?1:h<22?2:3;
 // Named main-floor set (blank stage) whose start falls in this grid slot already occupies it.
 function slotTaken(bar,date,si,exceptId){return db.prepare("SELECT set_start FROM sets WHERE bar_id=? AND date=? AND band_id<>? AND COALESCE(stage,'')='' AND id<>?").all(bar,date,TBA_ID,exceptId||'').some(r=>slotFor(+String(r.set_start).slice(0,2))===si);}
-function bandIdFor(name){const ex=db.prepare('SELECT id FROM bands WHERE lower(name)=lower(?)').get(name);if(ex)return ex.id;
+// Act name aliases: schedule sheets list Matt Diuk's band One Last Troubadour as "Matt Drum tec" (he also repairs drum kits for Tootsie's). Matt told us on TikTok Dec 17 2026.
+const ACT_ALIASES={'matt drum tec':'One Last Troubadour','matt drum tek':'One Last Troubadour','matt drum tech':'One Last Troubadour','matt diuk':'One Last Troubadour'};
+function aliasActName(name){const k=String(name||'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();return ACT_ALIASES[k]||name;}
+function bandIdFor(name){name=aliasActName(name);const ex=db.prepare('SELECT id FROM bands WHERE lower(name)=lower(?)').get(name);if(ex)return ex.id;
  const id='act_'+(name.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,40)||'band');db.prepare('INSERT OR IGNORE INTO bands(id,name) VALUES(?,?)').run(id,name);return id;}
 // Manual sets (manual-sets.json): artist/Jules-provided dates the scrapers miss. Kept as source='manual', never overwritten.
 let MANUAL=[];try{MANUAL=(require('./manual-sets.json').sets||[]).filter(m=>m&&/^\d{4}-\d{2}-\d{2}$/.test(m.date)&&m.bar&&m.band&&/^\d\d:\d\d$/.test(m.start));}catch(e){console.error('[lineup] manual-sets',e.message)}
+MANUAL=MANUAL.map(m=>{const b=aliasActName(m.band);return b===m.band?m:{...m,band:b};});
 // Night-relative minutes (sets starting before 6 AM belong to the previous night) and "same set" test (starts within 90 min).
 const nMin=t=>{const [h,m]=String(t).split(':').map(Number);return (h<6?h+24:h)*60+(m||0);};
 const near=(a,b)=>Math.abs(nMin(a)-nMin(b))<=90;
@@ -40,7 +44,7 @@ const normName=s=>String(s||'').toLowerCase().replace(/&/g,' and ').replace(/[^a
 // Band ids for a manual act: exact (case-insensitive) name plus any band whose normalized name matches.
 function bandIdsFor(name,bid){const n=normName(name),ids=new Set([bid]);if(n)for(const b of db.prepare('SELECT id,name FROM bands').all())if(normName(b.name)===n)ids.add(b.id);return [...ids];}
 // True if a manual set already covers this scraped listing (same bar/night/artist, start within 90 min): the artist's own times win.
-function manualCovers(bar,date,name,start){if(!MANUAL.length)return false;const n=normName(name);
+function manualCovers(bar,date,name,start){if(!MANUAL.length)return false;const n=normName(aliasActName(name));
  return MANUAL.some(m=>m.bar===bar&&m.date===date&&normName(m.band)===n&&near(m.start,start));}
 const rated=id=>!!db.prepare('SELECT 1 FROM ratings WHERE set_id=? LIMIT 1').get(id);
 // Blank stage = main floor (fills the grid, same as before). A name is another floor
