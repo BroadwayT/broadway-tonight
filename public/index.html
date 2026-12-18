@@ -250,6 +250,9 @@ details.earlier[open] summary:before{content:"▾ "}
 .sched .where{color:#d8d0c6;font-size:12px;margin-top:2px}
 .sched .set-actions{margin-top:6px}
 .sched .set-note{margin-top:2px}
+.engaged-ig{display:inline-block;margin-top:3px;font-size:12px;font-weight:600;line-height:1.2;color:#f0d27a;text-decoration:none;letter-spacing:.01em}
+.engaged-ig:hover,.engaged-ig:focus-visible{text-decoration:underline}
+.on-now .engaged-ig{display:block;margin-top:6px;font-size:14px}
 .sched.tap{cursor:pointer;touch-action:manipulation}
 .sched.tap:active{transform:scale(.985)}
 .sched.ended{opacity:.6}
@@ -1482,6 +1485,15 @@ $('#lineup').addEventListener('click',e=>{
 $('#blockBack').addEventListener('click',()=>closeTimeBlock());
 renderLineupControls();
 
+// Engaged-artist perk: their Instagram handle as a small link under the name.
+// Skipped when the row already shows that handle in its social buttons.
+function engagedIgLink(s,opt){
+  opt=opt||{};
+  if(!s||!s.engaged||!s.engagedIg||!LiveBand.isLiveBand(s))return '';
+  if(!opt.hideSocial&&s.ig&&s.igUrl)return '';
+  const h=String(s.engagedIg).replace(/^@/,'');
+  return `<a class="engaged-ig" href="https://www.instagram.com/${encodeURIComponent(h)}/" target="_blank" rel="noopener" aria-label="Instagram @${esc(h)}" onclick="event.stopPropagation()">@${esc(h)}</a>`;
+}
 function setNote(s){const n=String(s&&s.note||'').trim();return n?`<div class="set-note">${esc(n)}</div>`:'';}
 function setCard(s,opt){
   opt=opt||{};
@@ -1494,7 +1506,7 @@ function setCard(s,opt){
   return `<div class="sched${opt.ended?' ended':''}${open?' tap':''}"${open}>
     <div class="when"><b>${esc(showTime(s.set_start))}</b>${s.set_end?`<span>to ${esc(showTime(s.set_end))}</span>`:''}</div>
     <div class="sched-main">
-      <div class="who">${opt.now&&s.engaged?`<span class="set-live">${onNowPill()}</span> `:''}${who}${setNote(s)}</div>
+      <div class="who">${opt.now&&LiveBand.isLiveBand(s)?`<span class="set-live">${onNowPill()}</span> `:''}${who}${engagedIgLink(s,opt)?`<div>${engagedIgLink(s,opt)}</div>`:''}${setNote(s)}</div>
       ${where?`<div class="where">${esc(where)}</div>`:''}
       ${opt.hideSocial?'':setActions(s)}
     </div>
@@ -1586,13 +1598,13 @@ function onNowBlock(list,nextNamed){
   }
   const set=sets[0];
   const tba=isTba(set);
-  const pill=set.engaged&&!tba?onNowPill():'';
+  const pill=!tba&&LiveBand.isLiveBand(set)?onNowPill():'';
   const kicker=pill?'':`<div class="on-now-kicker">Playing right now</div>`;
   const who=tba?'Live bands all day':bandName(set);
   const next=tba&&nextNamed?`<div class="next">Next listed: <b>${esc(nextNamed.band)}</b> · ${withStage(esc(showRange(nextNamed.set_start,nextNamed.set_end)),nextNamed.stage)}</div>`:'';
   const sched=!tba&&set.engaged?'<div class="next">On the schedule right now</div>':'';
   const stageNote=stageOf(set)?`<span class="on-now-stage"> · ${esc(walkStage(stageOf(set)))}</span>`:'';
-  return `<div class="on-now"><div class="on-now-top">${kicker}${pill}</div><div class="who${tba?'':' namey'}">${who}</div><div class="when">${esc(showRange(set.set_start,set.set_end))}${stageNote}</div>${sched}${next}</div>`;
+  return `<div class="on-now"><div class="on-now-top">${kicker}${pill}</div><div class="who${tba?'':' namey'}">${who}</div><div class="when">${esc(showRange(set.set_start,set.set_end))}${stageNote}</div>${engagedIgLink(set,{hideSocial:true})}${sched}${next}</div>`;
 }
 function barSetsHtml(sets,hm,id){
   if(!sets.length)return '<div class="card muted">No sets listed tonight.</div>';
@@ -1684,7 +1696,7 @@ async function runSearch(){
     <div class="card set tap" role="link" onclick="openBar('${m.barId}')">
       <div class="row set-line">
         <div class="set-main">
-          <div class="set-band">${m.live&&m.engaged?`<div class="set-live">${onNowPill()}</div>`:''}${esc(m.band)}</div>
+          <div class="set-band">${m.live&&LiveBand.isLiveBand(m)?`<div class="set-live">${onNowPill()}</div>`:''}${esc(m.band)}${engagedIgLink(m)?`<div>${engagedIgLink(m)}</div>`:''}</div>
           ${setNote(m)}
           <div class="muted">${esc(m.bar)}${m.stage?` · ${esc(m.stage)}`:''} · ${esc(m.address)}</div>
         </div>

@@ -20,7 +20,7 @@ function orderBarSets(rows){
   return main.concat(...stages.map(g=>g.rows));
 }
 function orderLineup(rows){const out=[];for(let i=0;i<rows.length;){const id=rows[i].bar_id;let j=i;while(j<rows.length&&rows[j].bar_id===id)j++;out.push(...orderBarSets(rows.slice(i,j)));i=j;}return out;}
-const tagEngaged=rows=>CONF.tagConfirmed((rows||[]).map(r=>({...r,engaged:ENG.isEngaged(r)})));
+const tagEngaged=rows=>CONF.tagConfirmed((rows||[]).map(r=>{const engaged=ENG.isEngaged(r);return {...r,engaged,engagedIg:engaged?(ENG.engagedInstagram(r)||null):null};}));
 const DATA_DIR=process.env.DATA_DIR||(process.env.DB_PATH?path.dirname(process.env.DB_PATH):path.join(__dirname,'data'));
 const FEATURED_SEED=path.join(__dirname,'data','featured.json');
 const FEATURED_PATH=process.env.FEATURED_PATH||path.join(DATA_DIR,'featured.json');
@@ -356,7 +356,7 @@ app.get('/api/search',(req,res)=>{
   const date=nightNow();
   const rows=TIPS.decorate(db.prepare(`SELECT s.*,b.name bar,b.address,bd.name band FROM sets s JOIN bars b ON b.id=s.bar_id JOIN bands bd ON bd.id=s.band_id WHERE s.date=? AND lower(bd.name) LIKE ? ORDER BY s.set_start`).all(date,'%'+q+'%'));
   const hm=ctHM();
-  res.json({q,date,matches:hideNonBands(rows).map(r=>({barId:r.bar_id,bar:r.bar,address:r.address,band:r.band,set_start:r.set_start,set_end:r.set_end,stage:stageOf(r)||null,note:r.note||null,live:inSet(hm,r.set_start,r.set_end),engaged:ENG.isEngaged(r),ig:r.ig||null,igUrl:r.igUrl||null,tt:r.tt||null,ttUrl:r.ttUrl||null}))});
+  res.json({q,date,matches:hideNonBands(rows).map(r=>({barId:r.bar_id,bar:r.bar,address:r.address,band:r.band,set_start:r.set_start,set_end:r.set_end,stage:stageOf(r)||null,note:r.note||null,live:inSet(hm,r.set_start,r.set_end),engaged:ENG.isEngaged(r),engagedIg:ENG.engagedInstagram(r)||null,ig:r.ig||null,igUrl:r.igUrl||null,tt:r.tt||null,ttUrl:r.ttUrl||null}))});
 });
 // ---- owner magic links ----
 const ownerBar=t=>{const r=db.prepare('SELECT bar_id FROM owner_tokens WHERE token=?').get(String(t||''));return r&&db.prepare('SELECT id,name,address FROM bars WHERE id=?').get(r.bar_id);};
