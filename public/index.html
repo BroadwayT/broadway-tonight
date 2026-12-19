@@ -140,6 +140,7 @@ details.earlier[open] summary:before{content:"▾ "}
 .set-band{font-weight:700;font-size:16px;line-height:1.25;flex:1;min-width:0}
 .set-note{display:block;margin-top:2px;font-size:11px;line-height:1.3;font-weight:500;color:var(--muted)}
 .card.set{margin:6px 12px;padding:11px 12px;border-radius:14px;box-shadow:0 6px 18px rgba(0,0,0,.28)}
+.card.set .night-pick{margin-top:8px}
 .set-line{align-items:center;gap:10px}
 .set-main{min-width:0;flex:1}
 .set-live{margin-bottom:4px}
@@ -256,6 +257,43 @@ details.earlier[open] summary:before{content:"▾ "}
 .sched.tap{cursor:pointer;touch-action:manipulation}
 .sched.tap:active{transform:scale(.985)}
 .sched.ended{opacity:.6}
+.sched.pickable{grid-template-columns:104px 1fr auto}
+.night-pick{
+  flex:0 0 auto;min-width:64px;min-height:44px;padding:8px 10px;border-radius:999px;
+  border:1px solid rgba(228,197,106,.45);background:rgba(228,197,106,.1);color:var(--neon2);
+  font:700 12px/1 "DM Sans",sans-serif;letter-spacing:.04em;cursor:pointer;touch-action:manipulation;
+}
+.night-pick.on{background:var(--neon);border-color:var(--neon);color:var(--ink)}
+.night-pick:active{transform:scale(.97)}
+.night-plan-bar{
+  position:fixed;left:50%;transform:translateX(-50%);bottom:calc(var(--nav-h) + var(--safe-b));
+  width:100%;max-width:430px;z-index:26;display:none;padding:8px 12px 10px;
+  background:transparent;pointer-events:none;
+}
+.night-plan-bar.on{display:block}
+.night-plan-bar button{
+  pointer-events:auto;width:100%;min-height:48px;border:1px solid rgba(228,197,106,.55);
+  border-radius:999px;background:rgba(18,16,22,.96);color:var(--text);
+  font:700 15px/1 "DM Sans",sans-serif;box-shadow:0 10px 28px rgba(0,0,0,.4);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);cursor:pointer;touch-action:manipulation;
+}
+.night-plan-bar button span{color:var(--neon2)}
+#nightPlanSheet .sheet{max-width:430px;width:100%;max-height:92dvh;overflow:hidden;display:flex;flex-direction:column}
+.night-plan-scroll{overflow:auto;min-height:0;flex:1 1 auto;-webkit-overflow-scrolling:touch}
+#nightPlanImg{display:block;width:auto;max-width:100%;max-height:38dvh;height:auto;border-radius:12px;border:1px solid var(--line);margin:4px auto 12px;background:#07060a}
+#nightPlanSheet .btn-row{flex:0 0 auto}
+.night-plan-list{display:grid;gap:8px;margin:0 0 12px}
+.night-plan-row{
+  display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center;
+  padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.04);
+}
+.night-plan-row b{display:block;font-size:14px;line-height:1.25}
+.night-plan-row span{display:block;margin-top:2px;color:var(--muted);font-size:12px;line-height:1.3}
+.night-plan-row button{
+  min-height:40px;padding:8px 10px;border-radius:999px;border:1px solid var(--line);
+  background:transparent;color:var(--muted);font:700 12px "DM Sans",sans-serif;cursor:pointer;
+}
+.night-plan-empty{color:var(--muted);font-size:13px;margin:0 0 12px}
 .day-tabs{display:flex;gap:6px;margin:12px 12px 8px;overflow:hidden}
 .day-tabs button{
   flex:1 1 0;min-width:0;text-align:center;border:1px solid rgba(255,255,255,.14);border-radius:12px;
@@ -573,12 +611,35 @@ a.card{display:block;color:inherit;text-decoration:none}
   <div class="plan-chips" id="planChips"></div>
 </div>
 
+<div class="night-plan-bar" id="nightPlanBar">
+  <button type="button" id="nightPlanTrigger" onclick="openNightPlan()">My Broadway Night (0) · Share</button>
+</div>
+
 <div class="sheet-bg" id="nightCardSheet" role="dialog" aria-modal="true" aria-labelledby="nightCardTitle" onclick="if(event.target===this)this.classList.remove('on')">
   <div class="sheet">
     <h3 id="nightCardTitle">My Broadway Night</h3>
     <div class="hint">Saved to your downloads. Press and hold the card to save or share it.</div>
     <img id="nightCardImg" alt="My Broadway Night card">
     <div class="btn-row"><a class="btn primary" id="nightCardDl" download="my-broadway-night.png" href="#">Download PNG</a><button type="button" class="btn" onclick="document.getElementById('nightCardSheet').classList.remove('on')">Close</button></div>
+  </div>
+</div>
+
+<div class="sheet-bg" id="nightPlanSheet" role="dialog" aria-modal="true" aria-labelledby="nightPlanTitle" onclick="if(event.target===this)closeNightPlan()">
+  <div class="sheet">
+    <h3 id="nightPlanTitle">My Broadway Night</h3>
+    <div class="hint" id="nightPlanHint">Your picked sets for this day.</div>
+    <div class="btn-row">
+      <button type="button" class="btn primary" id="nightPlanShareBtn" onclick="shareNightPlanCard()">Share / Save Card</button>
+      <button type="button" class="btn" id="nightPlanCopyBtn" onclick="copyNightPlanText()">Copy as Text</button>
+    </div>
+    <div class="night-plan-scroll">
+      <img id="nightPlanImg" alt="My Broadway Night card">
+      <div class="night-plan-list" id="nightPlanList"></div>
+    </div>
+    <div class="btn-row">
+      <button type="button" class="btn" id="nightPlanClearBtn" onclick="clearNightPlan()">Clear plan</button>
+      <button type="button" class="btn" onclick="closeNightPlan()">Close</button>
+    </div>
   </div>
 </div>
 
@@ -624,6 +685,8 @@ a.card{display:block;color:inherit;text-decoration:none}
 <script src="/broadway-walk.js"></script>
 <script src="/share-lineup.js"></script>
 <script src="/lineup-filter.js"></script>
+<script src="/qr-matrix.js"></script>
+<script src="/night-plan.js"></script>
 <script>
 const $=s=>document.querySelector(s);let tab='tonight';
 const PLAN_KEY='bt_tonight_plan';
@@ -802,12 +865,14 @@ function togglePlan(id,name){
 }
 function renderPlan(){
   const p=getPlan();const bar=$('#planBar');
-  if(!p.length){bar.classList.remove('on');document.body.style.paddingBottom=`calc(var(--nav-h) + var(--safe-b) + 16px)`;return;}
-  bar.classList.add('on');
-  document.body.style.paddingBottom=`calc(var(--nav-h) + var(--safe-b) + 104px)`;
-  $('#planChips').innerHTML=p.map(x=>`
+  if(!p.length){bar.classList.remove('on');}
+  else{
+    bar.classList.add('on');
+    $('#planChips').innerHTML=p.map(x=>`
     <span class="plan-chip"><a href="/bar/${encodeURIComponent(x.id)}" onclick="event.preventDefault();openBar('${x.id}')" style="color:inherit;text-decoration:none">${esc(x.name)}</a>
     <button type="button" aria-label="Remove" onclick="togglePlan('${x.id}','${jsStr(x.name)}')">×</button></span>`).join('');
+  }
+  syncBottomChrome();
 }
 
 async function pulse(){
@@ -932,7 +997,8 @@ async function nowPlaying(){
     list.innerHTML='<div class="card muted">Nothing on the schedule right now. Check the lineup.</div>';
     return;
   }
-  list.innerHTML=rows.map(x=>setCard(x,{openBar:true,showBar:true,now:true,hideSocial:true})).join('');
+  const pickNow=!viewedNightDate()||viewedNightDate()===d.date;
+  list.innerHTML=rows.map(x=>setCard({...x,id:x.setId||x.id,bar_id:x.bar_id||x.barId,date:d.date},{openBar:true,showBar:true,now:true,hideSocial:true,pick:pickNow,pickDate:d.date})).join('');
 }
 
 let walkData=null,walkSets=[],walkSlot='now',walkFilter='all';
@@ -1364,7 +1430,7 @@ function renderBlockScreen(){
   $('#blockTitle').textContent=spec.label;
   $('#blockCount').textContent=sets.length+' '+(sets.length===1?'act':'acts');
   $('#blockRange').textContent=spec.detail;
-  $('#blockList').innerHTML=sets.length?sets.map(s=>setCard(s,{showBar:true,hideSocial:true})).join(''):'<div class="card muted">'+esc(LineupFilter.COPY.empty)+'</div>';
+  $('#blockList').innerHTML=sets.length?sets.map(s=>setCard(s,{showBar:true,hideSocial:true,pick:true,pickDate:(lineupPayload&&lineupPayload.date)||s.date})).join(''):'<div class="card muted">'+esc(LineupFilter.COPY.empty)+'</div>';
 }
 function showTimeBlock(key){
   openBlockKey=key;
@@ -1392,7 +1458,7 @@ function applyLineupFilter(next){
   writeLineupUrl();
   const date=lineupFilter.date||lineupToday;
   if(!lineupPayload||lineupPayload.date!==date)lineup(date);
-  else renderLineupSets();
+  else {renderLineupSets();renderNightPlanBar();nowPlaying();}
 }
 function syncLineupFilterFromUrl(){
   const next=LineupFilter.parseQuery(location.search);
@@ -1443,6 +1509,8 @@ async function lineup(forceDate){
   renderLineupControls();
   renderLineupSets();
   writeLineupUrl();
+  renderNightPlanBar();
+  nowPlaying();
 }
 $('#lineupDay').addEventListener('change',()=>applyLineupFilter({...lineupFilter,date:$('#lineupDay').value}));
 $('#dayTabs').addEventListener('click',e=>{
@@ -1503,13 +1571,15 @@ function setCard(s,opt){
   const id=s.bar_id||s.barId||'';
   const open=opt.openBar&&id?` role="link" tabindex="0" onclick="openBar('${jsStr(id)}')"`:'';
   const who=opt.who||bandName(s);
-  return `<div class="sched${opt.ended?' ended':''}${open?' tap':''}"${open}>
+  const pick=opt.pick?nightPickBtn(s,opt.pickDate):'';
+  return `<div class="sched${opt.ended?' ended':''}${open?' tap':''}${pick?' pickable':''}"${open}>
     <div class="when"><b>${esc(showTime(s.set_start))}</b>${s.set_end?`<span>to ${esc(showTime(s.set_end))}</span>`:''}</div>
     <div class="sched-main">
       <div class="who">${opt.now&&LiveBand.isLiveBand(s)?`<span class="set-live">${onNowPill()}</span> `:''}${who}${engagedIgLink(s,opt)?`<div>${engagedIgLink(s,opt)}</div>`:''}${setNote(s)}</div>
       ${where?`<div class="where">${esc(where)}</div>`:''}
       ${opt.hideSocial?'':setActions(s)}
     </div>
+    ${pick}
   </div>`;
 }
 
@@ -1702,6 +1772,7 @@ async function runSearch(){
         </div>
         <span class="time-pill">${esc(showRange(m.set_start,m.set_end))}</span>
       </div>
+      ${nightPickBtn({...m,bar_id:m.barId,date:d.date||lineupToday}, d.date||lineupToday)}
       ${socialLinks(m)}
     </div>`).join('');
 }
@@ -1813,6 +1884,168 @@ function registerSw(){
   navigator.serviceWorker.register('/sw.js').catch(()=>{});
 }
 
+const NIGHT_SETS={};
+let nightPlanCardUrl='';
+let nightPlanCopyTimer=null;
+function viewedNightDate(){
+  return (lineupPayload&&lineupPayload.date)||lineupFilter.date||lineupToday||'';
+}
+function nightPickDate(s,fallback){
+  return (s&&s.date)||fallback||viewedNightDate();
+}
+function nightPickBtn(s,date){
+  if(!s||!window.NightPlan)return '';
+  const day=nightPickDate(s,date);
+  const id=NightPlan.pickId(s);
+  if(!id||!day)return '';
+  NIGHT_SETS[id]={...s,id:s.id||s.setId||id,date:day,bar:s.bar||'',bar_id:s.bar_id||s.barId||'',stage:s.stage||''};
+  const on=NightPlan.has(day,id);
+  return `<button type="button" class="night-pick${on?' on':''}" data-night-id="${esc(id)}" data-night-date="${esc(day)}" aria-pressed="${on?'true':'false'}" onclick="event.stopPropagation();toggleNightPick('${jsStr(id)}')">${on?NightPlan.COPY.picked:NightPlan.COPY.plan}</button>`;
+}
+function syncBottomChrome(){
+  const planOn=$('#planBar')&&$('#planBar').classList.contains('on');
+  const nightOn=$('#nightPlanBar')&&$('#nightPlanBar').classList.contains('on');
+  let extra=16;
+  if(planOn)extra=104;
+  if(nightOn)extra+=64;
+  document.body.style.paddingBottom=`calc(var(--nav-h) + var(--safe-b) + ${extra}px)`;
+  const nightBar=$('#nightPlanBar');
+  if(nightBar)nightBar.style.bottom=planOn?`calc(var(--nav-h) + var(--safe-b) + 92px)`:`calc(var(--nav-h) + var(--safe-b))`;
+  const toast=$('#toast');
+  if(toast)toast.style.bottom=`calc(var(--nav-h) + var(--safe-b) + ${nightOn||planOn?76:12}px)`;
+}
+function renderNightPlanBar(){
+  const bar=$('#nightPlanBar');
+  const btn=$('#nightPlanTrigger');
+  if(!bar||!btn||!window.NightPlan)return;
+  const date=viewedNightDate();
+  const n=date?NightPlan.load(date).length:0;
+  if(!n){bar.classList.remove('on');syncBottomChrome();return;}
+  btn.innerHTML=`<span>${esc(NightPlan.COPY.trigger(n))}</span>`;
+  bar.classList.add('on');
+  syncBottomChrome();
+}
+function refreshNightPickButtons(){
+  document.querySelectorAll('.night-pick').forEach(btn=>{
+    const id=btn.getAttribute('data-night-id');
+    const date=btn.getAttribute('data-night-date');
+    const on=NightPlan.has(date,id);
+    btn.classList.toggle('on',on);
+    btn.setAttribute('aria-pressed',on?'true':'false');
+    btn.textContent=on?NightPlan.COPY.picked:NightPlan.COPY.plan;
+  });
+}
+function toggleNightPick(id){
+  const set=NIGHT_SETS[id];
+  if(!set||!window.NightPlan)return;
+  NightPlan.toggle(set.date,set);
+  refreshNightPickButtons();
+  renderNightPlanBar();
+  if($('#nightPlanSheet')&&$('#nightPlanSheet').classList.contains('on'))renderNightPlanSheet();
+}
+function nightPlanRows(date){
+  return NightPlan.load(date||viewedNightDate());
+}
+function renderNightPlanList(date){
+  const box=$('#nightPlanList');
+  if(!box)return;
+  const rows=nightPlanRows(date);
+  if(!rows.length){box.innerHTML='<p class="night-plan-empty">'+esc(NightPlan.COPY.empty)+'</p>';return;}
+  box.innerHTML=rows.map(s=>{
+    const floor=NightPlan.floorOf(s);
+    const meta=[NightPlan.plain(s.bar),floor].filter(Boolean).join(' · ');
+    return `<div class="night-plan-row"><div><b>${esc(NightPlan.formatStart(s.set_start))} · ${esc(NightPlan.plain(s.band))}</b><span>${esc(meta)}</span></div><button type="button" onclick="removeNightPick('${jsStr(s.id)}')">${esc(NightPlan.COPY.remove)}</button></div>`;
+  }).join('');
+}
+async function drawNightPlanCard(date){
+  const canvas=document.createElement('canvas');
+  try{await Promise.all([document.fonts.load('120px "Bebas Neue"'),document.fonts.load('700 40px "DM Sans"'),document.fonts.load('500 28px "DM Sans"')]);}catch(e){}
+  NightPlan.drawCard(canvas,{date:date,sets:nightPlanRows(date)});
+  const url=canvas.toDataURL('image/png');
+  window.__lastNightPlanCard=url;
+  nightPlanCardUrl=url;
+  return {canvas,url};
+}
+async function renderNightPlanSheet(){
+  const date=viewedNightDate();
+  const hint=$('#nightPlanHint');
+  if(hint)hint.textContent=(NightPlan.formatCardDate(date)||'This day')+' · your picked sets';
+  renderNightPlanList(date);
+  const img=$('#nightPlanImg');
+  if(!nightPlanRows(date).length){
+    if(img)img.removeAttribute('src');
+    return;
+  }
+  const drawn=await drawNightPlanCard(date);
+  if(img)img.src=drawn.url;
+}
+async function openNightPlan(){
+  if(!nightPlanRows().length)return;
+  const sheet=$('#nightPlanSheet');
+  if(sheet)sheet.classList.add('on');
+  await renderNightPlanSheet();
+}
+function closeNightPlan(){
+  const sheet=$('#nightPlanSheet');
+  if(sheet)sheet.classList.remove('on');
+}
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape')closeNightPlan();
+});
+function removeNightPick(id){
+  const date=viewedNightDate();
+  NightPlan.remove(date,id);
+  refreshNightPickButtons();
+  renderNightPlanBar();
+  if(!NightPlan.load(date).length){closeNightPlan();return;}
+  renderNightPlanSheet();
+}
+function clearNightPlan(){
+  NightPlan.clear(viewedNightDate());
+  refreshNightPickButtons();
+  renderNightPlanBar();
+  closeNightPlan();
+}
+function downloadNightPlanCard(url){
+  const a=document.createElement('a');
+  a.href=url||nightPlanCardUrl;
+  a.download='my-broadway-night.png';
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+}
+async function shareNightPlanCard(){
+  const date=viewedNightDate();
+  if(!NightPlan.load(date).length)return;
+  const drawn=nightPlanCardUrl?{url:nightPlanCardUrl}:await drawNightPlanCard(date);
+  const blob=await (await fetch(drawn.url)).blob();
+  const file=typeof File==='function'?new File([blob],'my-broadway-night.png',{type:'image/png'}):null;
+  try{
+    if(file&&navigator.canShare&&navigator.canShare({files:[file]})&&navigator.share){
+      await navigator.share({files:[file],title:NightPlan.COPY.title,text:NightPlan.copyText(NightPlan.load(date),date)});
+      return;
+    }
+  }catch(e){if(e&&e.name==='AbortError')return;}
+  downloadNightPlanCard(drawn.url);
+}
+async function copyNightPlanText(){
+  const date=viewedNightDate();
+  const text=NightPlan.copyText(NightPlan.load(date),date);
+  const btn=$('#nightPlanCopyBtn');
+  try{await navigator.clipboard.writeText(text);}
+  catch(e){
+    const ta=document.createElement('textarea');
+    ta.value=text;document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');}catch(e2){}
+    ta.remove();
+  }
+  if(btn){
+    btn.textContent=NightPlan.COPY.copied;
+    clearTimeout(nightPlanCopyTimer);
+    nightPlanCopyTimer=setTimeout(()=>{btn.textContent=NightPlan.COPY.copyText;},1800);
+  }
+}
+
 async function initRatings(){
   for(const t of ['tonight','week','streak']){
     const rows=boardRows(await j('/api/leaderboards/'+t),t);
@@ -1825,7 +2058,7 @@ async function initRatings(){
   }
   $('#ratingsSection').hidden=true;
 }
-picks();featured();initRatings();lineup();pulse();nowPlaying();street();renderPlan();maybeInstall();registerSw();route();
+picks();featured();initRatings();lineup();pulse();nowPlaying();street();renderPlan();renderNightPlanBar();maybeInstall();registerSw();route();
 setInterval(()=>{picks();board();pulse();nowPlaying();streetCache=null;street();},60000);
 </script>
 </body>
