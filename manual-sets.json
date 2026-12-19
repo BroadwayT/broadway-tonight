@@ -25182,8 +25182,8 @@
    "bar": "jbjs",
    "band": "Nick Smith",
    "start": "15:00",
-   "end": "18:00",
-   "source": "Nick Smith's own Instagram post (@nicksmithnashville, December Nashville schedule, posted about Nov 29 2026; sent by Jules Nov 30 2026) https://www.instagram.com/nicksmithnashville/"
+   "end": "19:00",
+   "source": "JBJ's Nashville official events page https://www.jbjsnash.com/events embedded JamJuice feed, Wed Dec 23 Main Stage Nick Smith 3:00-7:00 PM CT; seen Dec 19, 2026 9:08 AM PT. Newer bar source than Nick Smith's own Instagram schedule posted about Nov 29, 2026."
   },
   {
    "date": "2026-12-23",
@@ -43221,11 +43221,11 @@
   {
    "date": "2026-12-19",
    "bar": "wildhorse",
-   "band": "Lauren Gottshall",
+   "band": "Grace West",
    "start": "11:00",
    "end": "13:45",
    "stage": null,
-   "source": "Category 10 Nashville official calendar https://www.category10.com/nashville/calendar/ (Sat Dec 19 day view, 11:00 AM - 1:45 PM); seen Dec 13, 2026"
+   "source": "Category 10 Nashville official calendar https://www.category10.com/nashville/calendar/ (Sat Dec 19 day view, Grace West 11:00 AM - 1:45 PM, replacing Lauren Gottshall); seen Dec 19, 2026 9:07 AM PT"
   },
   {
    "date": "2026-12-19",
@@ -43266,11 +43266,11 @@
   {
    "date": "2026-12-19",
    "bar": "wildhorse",
-   "band": "Landon Wall",
+   "band": "Lucas John",
    "start": "19:00",
    "end": "22:00",
    "stage": null,
-   "source": "Category 10 Nashville official calendar https://www.category10.com/nashville/calendar/ (Sat Dec 19 day view, 7:00 PM - 10:00 PM); seen Dec 13, 2026"
+   "source": "Category 10 Nashville official calendar https://www.category10.com/nashville/calendar/ (Sat Dec 19 day view, Lucas John 7:00 PM - 10:00 PM, replacing Landon Wall); seen Dec 19, 2026 9:07 AM PT"
   },
   {
    "date": "2026-12-19",
@@ -43424,15 +43424,6 @@
    "end": "02:30",
    "stage": null,
    "source": "The Stage on Broadway official calendar https://thestageonbroadway.com/calendar/ (embedded Broadway Entertainment Booking widget JSON https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get; Main Floor 22:41-02:30 CT, Sat Dec 19); seen Dec 13, 2026)"
-  },
-  {
-   "date": "2026-12-19",
-   "bar": "bootbarn",
-   "band": "Annie Gavin",
-   "start": "17:45",
-   "end": "21:15",
-   "stage": "2nd Floor",
-   "source": "The Stage on Broadway official calendar https://thestageonbroadway.com/calendar/ (embedded Broadway Entertainment Booking widget JSON https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get; Second Floor 17:45-21:15 CT, Sat Dec 19); seen Dec 13, 2026)"
   },
   {
    "date": "2026-12-19",
@@ -49570,9 +49561,9 @@
    "bar": "kanebrown",
    "band": "Selena Brills",
    "start": "20:00",
-   "end": "00:00",
+   "end": "22:00",
    "stage": null,
-   "source": "Kane Brown's On Broadway official live-music page https://kanebrownsonbroadway.com/live-music/ (embedded Strumn feed) (Dec 21 20:00-00:00); seen Dec 16, 2026"
+   "source": "Kane Brown's On Broadway official live-music page https://kanebrownsonbroadway.com/live-music/ (embedded Strumn feed), Mon Dec 21 Selena Brills 20:00-22:00; seen Dec 19, 2026 9:10 AM PT"
   },
   {
    "date": "2026-12-21",
@@ -50888,6 +50879,483 @@
    "end": "14:00",
    "stage": "Main Stage (Livestream)",
    "source": "Rodney Griffin's own Instagram weekend schedule post (@rodneygriffin_music, tagged @broadwaytonightnash), screenshot sent by Jules Dec 19, 2026: Sunday 12/20 Full Band at AJ's Good Time Bar 11 AM-2 PM, Livestream. Approved by Jules Dec 19, 2026"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "honkytonkcentral",
+   "band": "Lanndon L",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Honky Tonk Central https://docs.google.com/spreadsheets/d/16S6tlF0UXGmKHI3MY3VcpGAxsSX18MQj7D-upDu_WSE (Daily schedule, Saturday column H, Main, 2:00 PM row H11 Lanndon L); seen Dec 19, 2026 9:06 AM PT"
+  },
+  {
+   "date": "2026-12-19",
+   "bar": "tootsies",
+   "band": "Anita",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School public schedule sheet for Tootsie's https://docs.google.com/spreadsheets/d/1S1l1yAVr9UmXcqJDsoBNulut6aVjdJef (Daily schedule, Saturday column H, Rooftop section, 2:00 PM row H35 Anita); seen Dec 19, 2026 9:06 AM PT"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "honkytonkcentral",
+   "band": "Lanndon",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Honky Tonk School public schedule sheet for Honky Tonk Central https://docs.google.com/spreadsheets/d/16S6tlF0UXGmKHI3MY3VcpGAxsSX18MQj7D-upDu_WSE (Daily schedule, Sunday column I, Main, 2:00 PM row I11 Lanndon); seen Dec 19, 2026 9:06 AM PT"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "jbjs",
+   "band": "Hand Over Face",
+   "start": "20:00",
+   "end": "00:00",
+   "source": "JBJ's Nashville official events page https://www.jbjsnash.com/events, embedded JamJuice feed, Mon Dec 21 Main Stage Hand Over Face 8:00 PM-12:00 AM; seen Dec 19, 2026 9:08 AM PT"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "goodnight",
+   "band": "Brian Allison",
+   "start": "12:00",
+   "end": "16:00",
+   "source": "Jelly Roll's Goodnight Nashville own Strumn feed, Mon Dec 21 12:00-16:00 Afternoon DUO Brian Allison; seen Dec 19, 2026 9:10 AM PT"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "luckybastard",
+   "band": "Los Honky Tonkers",
+   "start": "12:00",
+   "end": "16:00",
+   "source": "Lucky Bastard Saloon own live bands page https://www.luckybastardsaloon.com/live-bands, Mon, Dec 21, 12:00 pm - 4:00 pm; seen Dec 19, 2026 9:09 AM PT"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "luckybastard",
+   "band": "Samantha Stroh",
+   "start": "16:00",
+   "end": "20:00",
+   "source": "Lucky Bastard Saloon own live bands page https://www.luckybastardsaloon.com/live-bands, Mon, Dec 21, 4:00 pm - 8:00 pm; seen Dec 19, 2026 9:09 AM PT"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "luckybastard",
+   "band": "Ricky Rooker",
+   "start": "20:00",
+   "end": "00:00",
+   "source": "Lucky Bastard Saloon own live bands page https://www.luckybastardsaloon.com/live-bands, Mon, Dec 21, 8:00 pm - Tue, Dec 22, 12:00 am; seen Dec 19, 2026 9:09 AM PT"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "whiskeyriver",
+   "band": "Aaron Holt",
+   "start": "12:00",
+   "end": "16:00",
+   "source": "Whiskey River Saloon own events list https://www.whiskeyriversaloon.com/events and event page, Monday, December 21, 2026 at 12:00 PM - 4:00 PM; seen Dec 19, 2026 9:09 AM PT"
+  },
+  {
+   "date": "2026-12-21",
+   "bar": "whiskeyriver",
+   "band": "Trent Ingram",
+   "start": "20:00",
+   "end": "00:00",
+   "source": "Whiskey River Saloon own events list https://www.whiskeyriversaloon.com/events, Mon, Dec 21, 8:00 pm - Tue, Dec 22, 12:00 am; seen Dec 19, 2026 9:09 AM PT"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "layla",
+   "band": "David Graham",
+   "start": "18:00",
+   "end": "21:00",
+   "source": "David Graham & the Eskimo Brothers own tour page https://eskimobrothers.net/tour-dates/, December 22, 2026 - Layla's Nashville 6pm; seen Dec 19, 2026 9:06 AM PT. No end time given, so start plus 3 hours."
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "tinroof",
+   "band": "Sarah Jade",
+   "start": "14:30",
+   "end": "18:00",
+   "source": "Tin Roof own Strumn feed (venueId 185), Tue Dec 22 14:30-18:00 Afternoon Set Sarah Jade; seen Dec 19, 2026 9:10 AM PT"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "luckybastard",
+   "band": "Krista Dudley",
+   "start": "12:00",
+   "end": "16:00",
+   "source": "Lucky Bastard Saloon own live bands page https://www.luckybastardsaloon.com/live-bands, Tue, Dec 22, 12:00 pm - 4:00 pm; seen Dec 19, 2026 9:09 AM PT"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "luckybastard",
+   "band": "Cullen Greer",
+   "start": "12:00",
+   "end": "16:00",
+   "source": "Lucky Bastard Saloon own live bands page https://www.luckybastardsaloon.com/live-bands, Tue, Dec 22, 12:00 pm - 4:00 pm; seen Dec 19, 2026 9:09 AM PT. Listed at the same time as Krista Dudley; stage not named."
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "luckybastard",
+   "band": "Ricky Rooker",
+   "start": "20:00",
+   "end": "00:00",
+   "source": "Lucky Bastard Saloon own live bands page https://www.luckybastardsaloon.com/live-bands, Tue, Dec 22, 8:00 pm - Wed, Dec 23, 12:00 am; seen Dec 19, 2026 9:09 AM PT"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "whiskeyriver",
+   "band": "Annie Gavin",
+   "start": "16:00",
+   "end": "20:00",
+   "source": "Whiskey River Saloon own events list https://www.whiskeyriversaloon.com/events and event page, Tuesday, December 22, 2026 at 4:00 PM - 8:00 PM; seen Dec 19, 2026 9:09 AM PT"
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "whiskeyriver",
+   "band": "Tanglewood Band",
+   "start": "16:00",
+   "end": "00:00",
+   "source": "Whiskey River Saloon own events list https://www.whiskeyriversaloon.com/events, Tue, Dec 22, 4:00 pm - Wed, Dec 23, 12:00 am; seen Dec 19, 2026 9:09 AM PT"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "layla",
+   "band": "David Graham",
+   "start": "18:00",
+   "end": "21:00",
+   "source": "David Graham & the Eskimo Brothers own tour page https://eskimobrothers.net/tour-dates/, December 23, 2026 - Layla's Nashville 6pm; seen Dec 19, 2026 9:06 AM PT. No end time given, so start plus 3 hours."
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "luckybastard",
+   "band": "Lonestar Magnolia",
+   "start": "12:00",
+   "end": "16:00",
+   "source": "Lucky Bastard Saloon own live bands page https://www.luckybastardsaloon.com/live-bands, Wed, Dec 23, 12:00 pm - 4:00 pm; seen Dec 19, 2026 9:09 AM PT"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "luckybastard",
+   "band": "Josh Gallagher",
+   "start": "16:00",
+   "end": "20:00",
+   "source": "Lucky Bastard Saloon own live bands page https://www.luckybastardsaloon.com/live-bands, Wed, Dec 23, 4:00 pm - 8:00 pm; seen Dec 19, 2026 9:09 AM PT"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "luckybastard",
+   "band": "Trent Ingram",
+   "start": "20:00",
+   "end": "00:00",
+   "source": "Lucky Bastard Saloon own live bands page https://www.luckybastardsaloon.com/live-bands, Wed, Dec 23, 8:00 pm - Thu, Dec 24, 12:00 am; seen Dec 19, 2026 9:09 AM PT"
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "acme",
+   "band": "Toppers Lite",
+   "start": "19:00",
+   "end": "22:00",
+   "source": "Acme Feed & Seed own calendar https://www.acmefeedandseed.com/calendar?format=json&month=12-2026, Toppers Lite Thu Dec 24 7:00-10:00 PM; seen Dec 19, 2026 9:06 AM PT"
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "olered",
+   "band": "Chelsey Stallings",
+   "start": "11:00",
+   "end": "14:00",
+   "source": "Ole Red Nashville official calendar https://olered.com/nashville/live-music/, Thu Dec 24 Ole Red Nashville Chelsey Stallings 11:00 AM - 2:00 PM; seen Dec 19, 2026 9:07 AM PT"
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "olered",
+   "band": "The Magi",
+   "start": "14:00",
+   "end": "18:00",
+   "source": "Ole Red Nashville official calendar https://olered.com/nashville/live-music/, Thu Dec 24 Ole Red Nashville The Magi 2:00 PM - 6:00 PM; seen Dec 19, 2026 9:07 AM PT"
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "wildhorse",
+   "band": "HWY 80",
+   "start": "12:00",
+   "end": "15:00",
+   "source": "Category 10 Nashville official calendar https://www.category10.com/nashville/calendar/, Thu Dec 24 HWY 80 12:00 PM - 3:00 PM; seen Dec 19, 2026 9:07 AM PT"
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "jbjs",
+   "band": "Sara Avalos",
+   "start": "12:00",
+   "end": "15:00",
+   "source": "JBJ's Nashville official events page embedded JamJuice feed, Thu Dec 24 Main Stage Sara Avalos 12:00-3:00 PM; seen Dec 19, 2026 9:08 AM PT"
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "jbjs",
+   "band": "Hand Over Face",
+   "start": "15:00",
+   "end": "18:00",
+   "source": "JBJ's Nashville official events page embedded JamJuice feed, Thu Dec 24 Main Stage Hand Over Face 3:00-6:00 PM; seen Dec 19, 2026 9:08 AM PT"
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "boogiebar",
+   "band": "Ben Owens",
+   "start": "13:00",
+   "end": "17:00",
+   "stage": "3rd Floor",
+   "source": "Hank Williams Jr.'s Boogie Bar official JamJuice feed embedded on https://www.hanksnash.com/live-music, Thu Dec 24 3rd Floor Ben Owens 1:00-5:00 PM; seen Dec 19, 2026"
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "kanebrown",
+   "band": "Jake Holder and The Misfits",
+   "start": "14:00",
+   "end": "18:00",
+   "source": "Kane Brown's On Broadway own Strumn feed (venueId 198), Thu Dec 24 14:00-18:00 Band Jake Holder and The Misfits; seen Dec 19, 2026 9:10 AM PT"
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "kanebrown",
+   "band": "Noah Ferrell and The Northern Lights Band",
+   "start": "18:00",
+   "end": "22:00",
+   "source": "Kane Brown's On Broadway own Strumn feed (venueId 198), Thu Dec 24 18:00-22:00 Band Noah Ferrell and The Northern Lights Band; seen Dec 19, 2026 9:10 AM PT"
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "kanebrown",
+   "band": "Noah Ferrell and The Northern Lights Band",
+   "start": "22:00",
+   "end": "02:30",
+   "source": "Kane Brown's On Broadway own Strumn feed (venueId 198), Thu Dec 24 22:00-02:30 Band Noah Ferrell and The Northern Lights Band; seen Dec 19, 2026 9:10 AM PT"
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "luckybastard",
+   "band": "Trent Ingram",
+   "start": "13:00",
+   "end": "17:00",
+   "source": "Lucky Bastard Saloon own live bands page https://www.luckybastardsaloon.com/live-bands, Thu, Dec 24, 1:00 pm - 5:00 pm; seen Dec 19, 2026 9:09 AM PT"
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "luckybastard",
+   "band": "Los Honky Tonkers",
+   "start": "17:00",
+   "end": "21:00",
+   "source": "Lucky Bastard Saloon own live bands page https://www.luckybastardsaloon.com/live-bands, Thu, Dec 24, 5:00 pm - 9:00 pm; seen Dec 19, 2026 9:09 AM PT"
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "luckybastard",
+   "band": "Cullen Greer",
+   "start": "21:00",
+   "end": "01:00",
+   "source": "Lucky Bastard Saloon own live bands page https://www.luckybastardsaloon.com/live-bands, Thu, Dec 24, 9:00 pm - Fri, Dec 25, 1:00 am; seen Dec 19, 2026 9:09 AM PT"
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "whiskeybent",
+   "band": "Jon Sachar Band - Trio",
+   "start": "11:00",
+   "end": "14:00",
+   "source": "Whiskey Bent Saloon own live-music schedule https://whiskeybentnash.com/live-music, Thu Dec 24 11:00 Jon Sachar Band - Trio; seen Dec 19, 2026. No end time given, so start plus 3 hours."
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "whiskeybent",
+   "band": "Tyler Stokes - Duo",
+   "start": "14:00",
+   "end": "17:00",
+   "source": "Whiskey Bent Saloon own live-music schedule https://whiskeybentnash.com/live-music, Thu Dec 24 14:00 Tyler Stokes - Duo; seen Dec 19, 2026. No end time given, so start plus 3 hours."
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "whiskeybent",
+   "band": "Jesse Cain Band",
+   "start": "22:00",
+   "end": "01:00",
+   "source": "Whiskey Bent Saloon own live-music schedule https://whiskeybentnash.com/live-music, Thu Dec 24 22:00 Jesse Cain Band; seen Dec 19, 2026. No end time given, so start plus 3 hours."
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "whiskeyrow",
+   "band": "Noah Garner",
+   "start": "11:00",
+   "end": "14:30",
+   "source": "Whiskey Row own Strumn feed, Thu Dec 24 1st Floor Noah Garner 11:00-14:30; seen Dec 19, 2026"
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "whiskeyrow",
+   "band": "Sheyna Gee",
+   "start": "15:00",
+   "end": "18:30",
+   "source": "Whiskey Row own Strumn feed, Thu Dec 24 1st Floor Sheyna Gee 15:00-18:30; seen Dec 19, 2026"
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "roberts",
+   "band": "Wendy Newcomer",
+   "start": "10:00",
+   "end": "14:30",
+   "source": "Robert's Western World own December schedule image https://www.robertswesternworld.com/band-schedule, Thu 24 10:00AM Wendy Newcomer; seen Dec 19, 2026 9:10 AM PT"
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "roberts",
+   "band": "Sarah Gayle Meech",
+   "start": "14:30",
+   "end": "18:30",
+   "source": "Robert's Western World own December schedule image https://www.robertswesternworld.com/band-schedule, Thu 24 2:30PM Sarah Gayle Meech; seen Dec 19, 2026 9:10 AM PT"
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "roberts",
+   "band": "John England & The Western Swingers",
+   "start": "18:30",
+   "end": "22:00",
+   "source": "Robert's Western World own December schedule image https://www.robertswesternworld.com/band-schedule, Thu 24 6:30PM John England & The Western Swingers, closes at 10 PM; seen Dec 19, 2026 9:10 AM PT"
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "redneckriviera",
+   "band": "Megan Golden",
+   "start": "10:00",
+   "end": "13:00",
+   "source": "Redneck Riviera own events page https://redneckrivieranashville.com/events/, Thursday 12/24 10am Megan Golden; seen Dec 19, 2026. No end time given, so start plus 3 hours."
+  },
+  {
+   "date": "2026-12-25",
+   "bar": "luckybastard",
+   "band": "Krista Dudley",
+   "start": "13:00",
+   "end": "17:00",
+   "source": "Lucky Bastard Saloon own live bands page https://www.luckybastardsaloon.com/live-bands, Fri, Dec 25, 1:00 pm - 5:00 pm; seen Dec 19, 2026 9:09 AM PT"
+  },
+  {
+   "date": "2026-12-25",
+   "bar": "luckybastard",
+   "band": "Ricky Rooker",
+   "start": "17:00",
+   "end": "21:00",
+   "source": "Lucky Bastard Saloon own live bands page https://www.luckybastardsaloon.com/live-bands, Fri, Dec 25, 5:00 pm - 9:00 pm; seen Dec 19, 2026 9:09 AM PT"
+  },
+  {
+   "date": "2026-12-25",
+   "bar": "luckybastard",
+   "band": "Tanglewood Band",
+   "start": "21:00",
+   "end": "01:00",
+   "source": "Lucky Bastard Saloon own live bands page https://www.luckybastardsaloon.com/live-bands, Fri, Dec 25, 9:00 pm - Sat, Dec 26, 1:00 am; seen Dec 19, 2026 9:09 AM PT"
+  },
+  {
+   "date": "2026-12-25",
+   "bar": "jbjs",
+   "band": "Ben Owens",
+   "start": "15:00",
+   "end": "18:00",
+   "source": "JBJ's Nashville official events page embedded JamJuice feed, Fri Dec 25 Main Stage Ben Owens 3:00-6:00 PM; seen Dec 19, 2026 9:08 AM PT"
+  },
+  {
+   "date": "2026-12-25",
+   "bar": "jbjs",
+   "band": "Hand Over Face",
+   "start": "21:00",
+   "end": "00:00",
+   "source": "JBJ's Nashville official events page embedded JamJuice feed, Fri Dec 25 Main Stage Hand Over Face 9:00 PM-12:00 AM; seen Dec 19, 2026 9:08 AM PT"
+  },
+  {
+   "date": "2026-12-25",
+   "bar": "boogiebar",
+   "band": "4 Dudes 1 Fiddle",
+   "start": "14:00",
+   "end": "18:00",
+   "source": "Hank Williams Jr.'s Boogie Bar official JamJuice feed embedded on https://www.hanksnash.com/live-music, Fri Dec 25 main stage 4 Dudes 1 Fiddle 2:00-6:00 PM; seen Dec 19, 2026"
+  },
+  {
+   "date": "2026-12-25",
+   "bar": "boogiebar",
+   "band": "Dixon Darling",
+   "start": "15:00",
+   "end": "19:00",
+   "stage": "3rd Floor",
+   "source": "Hank Williams Jr.'s Boogie Bar official JamJuice feed embedded on https://www.hanksnash.com/live-music, Fri Dec 25 3rd Floor Dixon Darling 3:00-7:00 PM; seen Dec 19, 2026"
+  },
+  {
+   "date": "2026-12-25",
+   "bar": "goodnight",
+   "band": "Francelle",
+   "start": "18:00",
+   "end": "22:00",
+   "source": "Jelly Roll's Goodnight Nashville own Strumn feed, Fri Dec 25 18:00-22:00 CHRISTMAS Full Band Set Francelle; seen Dec 19, 2026"
+  },
+  {
+   "date": "2026-12-25",
+   "bar": "goodnight",
+   "band": "Shot By Cheney",
+   "start": "22:30",
+   "end": "03:00",
+   "source": "Jelly Roll's Goodnight Nashville own Strumn feed, Fri Dec 25 22:30-03:00 CHRISTMAS Closer Full Band Set Shot By Cheney; seen Dec 19, 2026"
+  },
+  {
+   "date": "2026-12-25",
+   "bar": "whiskeyrow",
+   "band": "Eva Maxine",
+   "start": "18:00",
+   "end": "22:00",
+   "source": "Whiskey Row own Strumn feed, Fri Dec 25 1st Floor Eva Maxine 18:00-22:00; seen Dec 19, 2026"
+  },
+  {
+   "date": "2026-12-25",
+   "bar": "whiskeyrow",
+   "band": "Michael Simeon",
+   "start": "22:30",
+   "end": "02:30",
+   "source": "Whiskey Row own Strumn feed, Fri Dec 25 1st Floor Michael Simeon 22:30-02:30; seen Dec 19, 2026"
+  },
+  {
+   "date": "2026-12-25",
+   "bar": "roberts",
+   "band": "Brazilbilly & Friends",
+   "start": "14:30",
+   "end": "18:30",
+   "source": "Robert's Western World own December schedule image https://www.robertswesternworld.com/band-schedule, Fri 25 Christmas opening at 2PM, 2:30PM Brazilbilly & Friends; seen Dec 19, 2026 9:10 AM PT"
+  },
+  {
+   "date": "2026-12-25",
+   "bar": "roberts",
+   "band": "John England & The Western Swingers",
+   "start": "18:30",
+   "end": "22:30",
+   "source": "Robert's Western World own December schedule image https://www.robertswesternworld.com/band-schedule, Fri 25 6:30PM John England & The Western Swingers; seen Dec 19, 2026 9:10 AM PT"
+  },
+  {
+   "date": "2026-12-25",
+   "bar": "roberts",
+   "band": "Joshua Hedley & The Hedliners",
+   "start": "22:30",
+   "end": "01:30",
+   "source": "Robert's Western World own December schedule image https://www.robertswesternworld.com/band-schedule, Fri 25 10:30PM Joshua Hedley & The Hedliners; seen Dec 19, 2026 9:10 AM PT"
+  },
+  {
+   "date": "2026-12-25",
+   "bar": "redneckriviera",
+   "band": "Buck McCoy",
+   "start": "14:00",
+   "end": "17:00",
+   "source": "Redneck Riviera own events page https://redneckrivieranashville.com/events/, Friday 12/25 2pm Buck McCoy; seen Dec 19, 2026. No end time given, so start plus 3 hours."
+  },
+  {
+   "date": "2026-12-25",
+   "bar": "redneckriviera",
+   "band": "Christopher Griffiths",
+   "start": "18:00",
+   "end": "21:00",
+   "source": "Redneck Riviera own events page https://redneckrivieranashville.com/events/, Friday 12/25 6pm Christopher Griffiths, closed for Christmas Day at 10pm; seen Dec 19, 2026. No end time given, so start plus 3 hours."
   }
  ],
  "closures": [
