@@ -101,7 +101,12 @@ async function fetchSource(src,d){const diag={type:src.type,url:src.url};
  ev=ev.filter(e=>e.start&&e.name&&e.name.length<=80&&!NONMUSIC.test(e.raw||e.name)&&!/^(tbd|tba)\b/i.test(e.name)&&keepAct(src,e)).map(e=>({...e,end:e.end||plus3(e.start),url:e.url||src.url}));
  const seen=new Set();ev=ev.filter(e=>{const k=e.start+e.name.toLowerCase();if(seen.has(k))return false;seen.add(k);return true;});
  diag.status='ok';diag.events=ev.length;return {diag,events:ev};}
+// Scraped listings an artist told us are stale for one night (the bar's own page was not updated). Skipped so the refresh does not put the old bar back.
+const STALE=[
+ {bar:'luke32',date:'2026-12-19',name:/^joe barron$/i,start:'22:00'}, // Joe Barron's Instagram DM, Dec 19 2026: "they moved us over to postys side stage tonight"; approved by Jules
+];
+const isStale=(barId,d,e)=>STALE.some(x=>x.bar===barId&&x.date===d&&x.name.test(String(e.name||'').trim())&&x.start===e.start);
 async function barEvents(barId,d){const list=SOURCES[barId]||[];const diags=[];
- for(const s of list){const r=await fetchSource(s,d);diags.push(r.diag);if(r.events.length)return {source:s,events:r.events,diags};await new Promise(r=>setTimeout(r,1500));}
+ for(const s of list){const r=await fetchSource(s,d);diags.push(r.diag);if(r.events.length){r.events=r.events.filter(e=>!isStale(barId,d,e));if(!r.events.length)continue;return {source:s,events:r.events,diags};}await new Promise(r=>setTimeout(r,1500));}
  return {source:null,events:[],diags};}
-module.exports={SOURCES,barEvents,fetchSource,robotsOk,P,toText,DJ,keepAct};
+module.exports={SOURCES,barEvents,isStale,fetchSource,robotsOk,P,toText,DJ,keepAct};

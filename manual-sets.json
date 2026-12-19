@@ -48604,12 +48604,12 @@
   },
   {
    "date": "2026-12-19",
-   "bar": "luke32",
+   "bar": "postys",
    "band": "Joe Barron",
    "start": "22:00",
    "end": "01:00",
-   "stage": "Bank Floor Stage",
-   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/ (Week of December 14 - December 20) (Dec 19, Bank Floor Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
+   "stage": "Side Stage",
+   "source": "Joe Barron's Instagram DM to Broadway Tonight, Dec 19, 2026: \"they moved us over to postys side stage tonight\". Moved from Luke's 32 Bridge Bank Floor Stage (Luke's site still lists him there). Approved by Jules Dec 19, 2026. Previously: Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/ (Week of December 14 - December 20) (Dec 19, Bank Floor Stage; end not given, start+3h; DJ sets skipped); seen Dec 16, 2026"
   },
   {
    "date": "2026-12-19",
@@ -51493,6 +51493,13 @@
    "closed_from": "10:00",
    "closed_to": "22:00",
    "source": "Category 10 Nashville official calendar https://www.category10.com/nashville/calendar/ (Wed Dec 16 day view): 'Closed for Private Event' 12:00 PM - 10:00 PM; seen Dec 12, 2026"
+  },
+  {
+   "bar": "luke32",
+   "date": "2026-12-19",
+   "closed_from": "22:00",
+   "closed_to": "03:00",
+   "source": "Not a closure: omits only the empty 10 PM 'Live bands all day' placeholder left at Luke's 32 Bridge after Joe Barron moved to Posty's Side Stage (Joe Barron's Instagram DM, Dec 19, 2026: \"they moved us over to postys side stage tonight\"; approved by Jules Dec 19, 2026). Luke's 32 Bridge stays open; its other Dec 19 sets are unchanged."
   }
  ]
 }
