@@ -50834,6 +50834,24 @@
    "start": "22:30",
    "end": "01:30",
    "source": "Robert's Western World own Band Schedule page https://www.robertswesternworld.com/band-schedule (December Band Schedule image) (December 21 10:30 PM; end not given, start+3h); seen Dec 17, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "layla",
+   "band": "David Graham",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Artist's own tour page, David Graham & the Eskimo Brothers (https://eskimobrothers.net/tour-dates/, 'Nashville & on the road' show list), entry 'December 20, 2026 - Layla's Nashville 6-10pm', seen Dec 18 2026 10:15 PM PT. Band name 'David Graham' matches how the site already lists this act at Layla's on Sun Dec 13, Tue Dec 15 and Wed Dec 16."
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "jbjs",
+   "band": "Hand Over Face",
+   "start": "20:00",
+   "end": "00:00",
+   "stage": null,
+   "source": "JBJ's Nashville official site events page (https://www.jbjsnash.com/events), embedded JamJuice public bookings feed (https://jamjuice.com/api/embed/organizations/69d54190c06349ba162ae753/bookings), Sun Dec 20 Main Stage 'Band @ JBJs Nashville' Hand Over Face 8:00 PM-12:00 AM CT, seen Dec 18 2026 10:14 PM PT"
   }
  ],
  "closures": [
