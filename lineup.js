@@ -17,7 +17,7 @@ const nRel=t=>{const [h,m]=String(t).split(':').map(Number);return (h<6?h+24:h)*
 function isClosed(bar,date,start){const x=nRel(start);return CLOSED.some(c=>c.bar===bar&&c.date===date&&x>=nRel(c.closed_from)&&x<nRel(c.closed_to));}
 // Remove empty TBA grid rows inside a closure (never owner-edited or rated rows). Idempotent.
 function applyClosures(fromDate){let n=0;for(const c of CLOSED){if(c.date<fromDate)continue;
- for(const r of db.prepare("SELECT id,set_start FROM sets WHERE bar_id=? AND date=? AND band_id=? AND COALESCE(source,'grid')='grid' AND id NOT IN (SELECT DISTINCT set_id FROM ratings WHERE set_id IS NOT NULL)").all(c.bar,c.date,TBA_ID))
+ for(const r of db.prepare("SELECT id,set_start FROM sets WHERE bar_id=? AND date=? AND band_id=? AND COALESCE(source,'grid')='grid' AND id NOT IN (SELECT DISTINCT set_id FROM ratings WHERE set_id IS NOT NULL AND COALESCE(device_id,'') NOT LIKE 'seed-dev-%')").all(c.bar,c.date,TBA_ID))
   if(isClosed(c.bar,c.date,r.set_start))n+=db.prepare('DELETE FROM sets WHERE id=?').run(r.id).changes;}return n;}
 // Create the 4-slot grid for every bar on a night (idempotent).
 function ensureDay(date){db.prepare('INSERT OR IGNORE INTO bands(id,name) VALUES(?,?)').run(TBA_ID,TBA_NAME);
@@ -47,6 +47,8 @@ function bandIdsFor(name,bid){const n=normName(name),ids=new Set([bid]);if(n)for
 function manualCovers(bar,date,name,start){if(!MANUAL.length)return false;const n=normName(aliasActName(name));
  return MANUAL.some(m=>m.bar===bar&&m.date===date&&normName(m.band)===n&&near(m.start,start));}
 const rated=id=>!!db.prepare('SELECT 1 FROM ratings WHERE set_id=? LIMIT 1').get(id);
+// Demo ratings written by scripts/seed.js on an empty DB (every fresh boot on Render) are not real ratings, so they do not pin a removed manual row or an omitted placeholder.
+const ratedReal=id=>!!db.prepare("SELECT 1 FROM ratings WHERE set_id=? AND COALESCE(device_id,'') NOT LIKE 'seed-dev-%' LIMIT 1").get(id);
 // Blank stage = main floor (fills the grid, same as before). A name is another floor
 // (Rooftop, 2nd Floor, 3rd Floor, …). Those rows are added beside the main floor.
 function manualStage(m){const s=m&&m.stage==null?'':String(m.stage).trim();return s?s.slice(0,80):null;}
@@ -97,7 +99,7 @@ function collapseManualDupes(fromDate){const rows=db.prepare("SELECT id,bar_id,b
 // Manual rows for today or later that left manual-sets.json: grid slots go back to TBA, extras are deleted. Owner and rated rows stay.
 // The start has to match. A nearby replacement time for the same act does not keep the old row.
 function dropRemovedManual(fromDate){const rows=db.prepare("SELECT id,bar_id,band_id,date,set_start,stage FROM sets WHERE date>=? AND source='manual' AND band_id<>?").all(fromDate,TBA_ID);let n=0;
- for(const r of rows){if(rated(r.id))continue;const b=db.prepare('SELECT name FROM bands WHERE id=?').get(r.band_id);
+ for(const r of rows){if(ratedReal(r.id))continue;const b=db.prepare('SELECT name FROM bands WHERE id=?').get(r.band_id);
   const name=normName(b&&b.name),st=String(r.stage||'').trim();
   if(MANUAL.some(m=>m.bar===r.bar_id&&m.date===r.date&&normName(m.band)===name&&m.start===String(r.set_start).slice(0,5)&&(manualStage(m)||'')===st))continue;
   const gm=String(r.id).match(new RegExp('^'+r.date+'-'+r.bar_id+'-([0-3])$'));
