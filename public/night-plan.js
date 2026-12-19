@@ -240,10 +240,10 @@
     const n = Math.max(0, count | 0);
     if (n <= 1) return { rowH: 420, gap: 28, time: 52, name: 68, meta: 36, pad: 48, radius: 32 };
     if (n === 2) return { rowH: 228, gap: 28, time: 36, name: 46, meta: 28, pad: 32, radius: 26 };
-    if (n <= 4) return { rowH: 188, gap: 22, time: 32, name: 40, meta: 26, pad: 28, radius: 22 };
-    if (n <= 6) return { rowH: 148, gap: 16, time: 28, name: 34, meta: 24, pad: 22, radius: 20 };
-    if (n <= 8) return { rowH: 118, gap: 12, time: 24, name: 28, meta: 22, pad: 18, radius: 16 };
-    return { rowH: 92, gap: 8, time: 22, name: 24, meta: 20, pad: 14, radius: 14 };
+    if (n <= 4) return { rowH: 196, gap: 22, time: 32, name: 40, meta: 26, pad: 30, radius: 22 };
+    if (n <= 6) return { rowH: 156, gap: 16, time: 28, name: 34, meta: 24, pad: 24, radius: 20 };
+    if (n <= 8) return { rowH: 140, gap: 12, time: 24, name: 28, meta: 22, pad: 22, radius: 16 };
+    return { rowH: 108, gap: 8, time: 22, name: 24, meta: 20, pad: 16, radius: 14 };
   }
 
   function qrMatrix(url) {
@@ -378,20 +378,25 @@
 
         const textX = 180;
         const textW = W - 280;
-        const textTop = top + Math.max(lay.pad, Math.round((h - (lay.time + lay.name + lay.meta + 28)) / 2));
+        const lineGap = sets.length <= 4 ? 10 : 8;
+        const textBlock = lay.time + lineGap + lay.name + lineGap + lay.meta;
+        const textTop = top + Math.max(lay.pad, Math.round((h - textBlock) / 2));
+        const timeY = textTop + lay.time;
+        const nameY = timeY + lineGap + lay.name;
+        const metaY = Math.min(nameY + lineGap + lay.meta, top + h - lay.pad);
         ctx.fillStyle = '#f0d27a';
         ctx.font = '700 ' + lay.time + 'px "DM Sans", sans-serif';
-        ctx.fillText(formatStart(set.set_start), textX, textTop + lay.time);
+        ctx.fillText(formatStart(set.set_start), textX, timeY);
 
         ctx.fillStyle = '#f6f1e8';
         ctx.font = '700 ' + lay.name + 'px "DM Sans", sans-serif';
         const nameLines = wrapText(ctx, plain(set.band || ''), textW);
         const name = ellipsize(ctx, nameLines[0], textW);
-        ctx.fillText(name, textX, textTop + lay.time + lay.name + 10);
+        ctx.fillText(name, textX, nameY);
 
         ctx.fillStyle = '#cfc6b8';
         ctx.font = '500 ' + lay.meta + 'px "DM Sans", sans-serif';
-        ctx.fillText(ellipsize(ctx, meta, textW), textX, textTop + lay.time + lay.name + lay.meta + 28);
+        ctx.fillText(ellipsize(ctx, meta, textW), textX, metaY);
       }
       y += h + gap;
     });
