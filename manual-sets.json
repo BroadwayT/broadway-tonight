@@ -46056,11 +46056,11 @@
   {
    "date": "2026-12-19",
    "bar": "kidrock",
-   "band": "Pierce White",
+   "band": "Pierce White and the Enablers",
    "start": "10:00",
    "end": "14:00",
-   "stage": null,
-   "source": "Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab, Main section, Saturday column, 10:00 AM row), seen Dec 14 2026 9:15 AM PT"
+   "stage": "Main Stage",
+   "source": "Pierce White and the Enablers' bandmate Zach Gilbert TikTok DM to Broadway Tonight, Dec 19, 2026 (Kid Rock's Main Stage: Wednesday/Thursday 11 AM, Friday/Saturday 10 AM). Approved by Jules Dec 19, 2026. Earlier source: Honky Tonk School public schedule sheet for Kid Rock's (https://docs.google.com/spreadsheets/d/1ifvu4Ur8zPvrQ01tbze1w8efdQF0gyOWEfZRTUDpIKU, linked from honkytonkschool.org/schedules, Sheet1 tab, Main section, Saturday column, 10:00 AM row), seen Dec 14 2026 9:15 AM PT"
   },
   {
    "date": "2026-12-19",
@@ -50852,6 +50852,42 @@
    "end": "00:00",
    "stage": null,
    "source": "JBJ's Nashville official site events page (https://www.jbjsnash.com/events), embedded JamJuice public bookings feed (https://jamjuice.com/api/embed/organizations/69d54190c06349ba162ae753/bookings), Sun Dec 20 Main Stage 'Band @ JBJs Nashville' Hand Over Face 8:00 PM-12:00 AM CT, seen Dec 18 2026 10:14 PM PT"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "kidrock",
+   "band": "Pierce White and the Enablers",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": "Main Stage",
+   "source": "Pierce White and the Enablers' bandmate Zach Gilbert TikTok DM to Broadway Tonight, Dec 19, 2026 (Kid Rock's Main Stage: Wednesday/Thursday 11 AM, Friday/Saturday 10 AM). Approved by Jules Dec 19, 2026. End 2 PM matches the Kid Rock's main-floor daytime slot (10 AM-2 PM) used on earlier Kid Rock's main sets"
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "kidrock",
+   "band": "Pierce White and the Enablers",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": "Main Stage",
+   "source": "Pierce White and the Enablers' bandmate Zach Gilbert TikTok DM to Broadway Tonight, Dec 19, 2026 (Kid Rock's Main Stage: Wednesday/Thursday 11 AM, Friday/Saturday 10 AM). Approved by Jules Dec 19, 2026. End 2 PM matches the Kid Rock's main-floor daytime slot (10 AM-2 PM) used on earlier Kid Rock's main sets"
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "kidrock",
+   "band": "Pierce White and the Enablers",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": "Main Stage",
+   "source": "Pierce White and the Enablers' bandmate Zach Gilbert TikTok DM to Broadway Tonight, Dec 19, 2026 (Kid Rock's Main Stage: Wednesday/Thursday 11 AM, Friday/Saturday 10 AM). Approved by Jules Dec 19, 2026"
+  },
+  {
+   "date": "2026-12-20",
+   "bar": "ajs",
+   "band": "Rodney Griffin",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": "Main Stage (Livestream)",
+   "source": "Rodney Griffin's own Instagram weekend schedule post (@rodneygriffin_music, tagged @broadwaytonightnash), screenshot sent by Jules Dec 19, 2026: Sunday 12/20 Full Band at AJ's Good Time Bar 11 AM-2 PM, Livestream. Approved by Jules Dec 19, 2026"
   }
  ],
  "closures": [
