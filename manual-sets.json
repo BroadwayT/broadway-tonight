@@ -52724,6 +52724,24 @@
     "end": "01:00",
     "stage": null,
     "source": "Whiskey Bent Saloon own live-music schedule https://whiskeybentnash.com/live-music (site's own published schedule data), Sat Dec 26 22:00 Jake Bleau - Solo Artist, published alongside Will Clark Band 22:00 (already live). No end given, so start + 3h; seen Dec 20, 2026"
+  },
+  {
+    "date": "2026-12-20",
+    "bar": "kidrock",
+    "band": "Jackson Capps",
+    "start": "14:00",
+    "end": "18:00",
+    "stage": null,
+    "source": "Jackson Capps's own Facebook post (verified, Dec 20 2026): Kid Rock's main stage, Sun Dec 20 2-6 PM; sent by Jules Dec 20 2026"
+  },
+  {
+    "date": "2026-12-21",
+    "bar": "kidrock",
+    "band": "Jackson Capps",
+    "start": "14:00",
+    "end": "18:00",
+    "stage": null,
+    "source": "Jackson Capps's own Facebook post (verified, Dec 20 2026): Kid Rock's main stage, Mon Dec 21 2-6 PM; sent by Jules Dec 20 2026"
   }
  ],
  "closures": [
