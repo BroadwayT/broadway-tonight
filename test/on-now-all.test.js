@@ -9,7 +9,7 @@ const ENG = require('../engaged');
 
 test('On now pill shows for every named set that is playing, not only engaged artists', () => {
   assert.match(html, /opt\.now&&LiveBand\.isLiveBand\(s\)\?`<span class="set-live">\$\{onNowPill\(\)\}/);
-  assert.match(html, /m\.live&&LiveBand\.isLiveBand\(m\)\?`<div class="set-live">\$\{onNowPill\(\)\}/);
+  assert.match(html, /NowView\.setIsLive\(d\.date\|\|searchDate,lineupToday\|\|d\.today\|\|'',m\.live\)&&LiveBand\.isLiveBand\(m\)\?`<div class="set-live">\$\{onNowPill\(\)\}/);
   assert.match(html, /const pill=!tba&&LiveBand\.isLiveBand\(set\)\?onNowPill\(\):'';/);
   assert.doesNotMatch(html, /opt\.now&&s\.engaged/);
   assert.doesNotMatch(html, /m\.live&&m\.engaged/);
