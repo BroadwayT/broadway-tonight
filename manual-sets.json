@@ -52850,6 +52850,78 @@
    "end": "14:00",
    "stage": null,
    "source": "Jabe Burgess's own Instagram Story (@jabeburgess, Dec 21, 2026; screenshot sent by Jules Dec 21, 2026): Goodnight Nashville (Jelly Roll's Goodnight Nashville) Sun Dec 27 10:00 AM-2:00 PM"
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "bootleggers",
+   "band": "Jake Holder Duo",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Bootleggers Inn own Instagram Story (@bootleggersinn, LIVE WEEKLY MUSIC 12/21 TO 12/27), screenshot sent by Jules Dec 21, 2026; start times only, weekend ends follow Bootleggers Inn slot convention (10:00-14:00)"
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "bootleggers",
+   "band": "Rocky Bottom",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Bootleggers Inn own Instagram Story (@bootleggersinn, LIVE WEEKLY MUSIC 12/21 TO 12/27), screenshot sent by Jules Dec 21, 2026; start times only, weekend ends follow Bootleggers Inn slot convention (14:00-18:00)"
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "bootleggers",
+   "band": "Rexton Lee Band",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Bootleggers Inn own Instagram Story (@bootleggersinn, LIVE WEEKLY MUSIC 12/21 TO 12/27), screenshot sent by Jules Dec 21, 2026; start times only, weekend ends follow Bootleggers Inn slot convention (18:00-22:00)"
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "bootleggers",
+   "band": "Jesse Cain Band",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Bootleggers Inn own Instagram Story (@bootleggersinn, LIVE WEEKLY MUSIC 12/21 TO 12/27), screenshot sent by Jules Dec 21, 2026; start times only, weekend ends follow Bootleggers Inn slot convention (22:00-02:00)"
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "bootleggers",
+   "band": "Justin Lee Band",
+   "start": "18:30",
+   "end": "22:30",
+   "stage": "Upstairs",
+   "source": "Bootleggers Inn own Instagram Story (@bootleggersinn, LIVE WEEKLY MUSIC 12/21 TO 12/27), screenshot sent by Jules Dec 21, 2026 (SAT UPSTAIRS 6:30 PM Justin Lee Band); start times only, Upstairs 6:30 PM end follows Bootleggers Inn 18:30-22:30 convention"
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "bootleggers",
+   "band": "Rocky Bottom",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Bootleggers Inn own Instagram Story (@bootleggersinn, LIVE WEEKLY MUSIC 12/21 TO 12/27), screenshot sent by Jules Dec 21, 2026; start times only, weekend ends follow Bootleggers Inn slot convention (14:00-18:00)"
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "bootleggers",
+   "band": "Justin Lee Band",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Bootleggers Inn own Instagram Story (@bootleggersinn, LIVE WEEKLY MUSIC 12/21 TO 12/27), screenshot sent by Jules Dec 21, 2026; start times only, weekend ends follow Bootleggers Inn slot convention (18:00-22:00)"
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "bootleggers",
+   "band": "ChiliDawg & the Pound",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Bootleggers Inn own Instagram Story (@bootleggersinn, LIVE WEEKLY MUSIC 12/21 TO 12/27), screenshot sent by Jules Dec 21, 2026 (SUN 10:00 PM Chilli Dawg trio); site spelling ChiliDawg & the Pound; start times only, weekend ends follow Bootleggers Inn slot convention (22:00-02:00)"
   }
  ],
  "closures": [
@@ -52985,6 +53057,20 @@
    "closed_from": "22:00",
    "closed_to": "03:00",
    "source": "Not a closure: omits only the empty 10 PM 'Live bands all day' placeholder left at Luke's 32 Bridge after Joe Barron moved to Posty's Side Stage (Joe Barron's Instagram DM, Dec 19, 2026: \"they moved us over to postys side stage tonight\"; approved by Jules Dec 19, 2026). Luke's 32 Bridge stays open; its other Dec 19 sets are unchanged."
+  },
+  {
+   "bar": "bootleggers",
+   "date": "2026-12-24",
+   "closed_from": "10:00",
+   "closed_to": "03:00",
+   "source": "Bootleggers Inn own Instagram Story (@bootleggersinn, LIVE WEEKLY MUSIC 12/21 TO 12/27): Closed for Christmas Eve; screenshot sent by Jules Dec 21, 2026"
+  },
+  {
+   "bar": "bootleggers",
+   "date": "2026-12-25",
+   "closed_from": "10:00",
+   "closed_to": "03:00",
+   "source": "Bootleggers Inn own Instagram Story (@bootleggersinn, LIVE WEEKLY MUSIC 12/21 TO 12/27): Closed for Christmas; screenshot sent by Jules Dec 21, 2026"
   }
  ]
 }
