@@ -143,8 +143,7 @@ test('the lineup list still drops only non-band rows, and the filter URL stays o
 
 const PORT = 39220 + Math.floor(Math.random() * 700);
 const base = 'http://127.0.0.1:' + PORT;
-// The lineup grid is built for the real Broadway night, not BT_NOW. Pin the
-// request clock to now so "today" is a night the server actually loaded.
+// Pin the request clock to now so "today" is the current Broadway night.
 const BT_NOW = new Date().toISOString();
 let child;
 let dir;

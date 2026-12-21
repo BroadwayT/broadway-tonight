@@ -1,6 +1,6 @@
 // Seeds sample Lower Broadway lineup + fake ratings. Scraping is OUT OF SCOPE:
 // a scraper (e.g. scripts/scrape.js) plugs in later by writing the same bars/bands/sets rows.
-const db=require('../db'),S=require('../scoring'),H=S.H,now=Date.now();
+const db=require('../db'),S=require('../scoring'),H=S.H,now=(()=>{const raw=process.env.BT_NOW;if(raw){const t=Date.parse(raw);if(!Number.isNaN(t))return t;}return Date.now();})();
 db.exec('DELETE FROM ratings;DELETE FROM sets;DELETE FROM bands;DELETE FROM bars;DELETE FROM daily_top5;DELETE FROM sponsors;DELETE FROM review_queue;');
 const bars=[["tootsies","Tootsie's Orchid Lounge","422 Broadway"],["roberts","Robert's Western World","416 Broadway"],["legends","Legends Corner","428 Broadway"],["layla","Layla's Honky Tonk","418 Broadway"],["acme","Acme Feed & Seed","101 Broadway"],["wildhorse","Wildhorse Saloon","120 2nd Ave N"],["bootbarn","The Stage on Broadway","412 Broadway"],["honkytonkcentral","Honky Tonk Central","329 Broadway"],["luke32","Luke's 32 Bridge","301 Broadway"],["aldeans","Jason Aldean's Kitchen + Rooftop","307 Broadway"]];
 const bands=["Whiskey Hollow","The Cumberland Strays","Rachel Lynn & Copper Creek","Hank Rider Band","Delta Dawn Revival","Mason Tate","Bluebird Outlaws","The Steel Pedal Kings","Jenna Rae","Broadway Bound","Rusty Spur Trio","Lainey Cole","Tennessee Two-Step","Gravel Road Choir","Sadie Mae & the Tumbleweeds","Cody Ray Wells","The Lost Highway Boys","Kristen Hale","Riverbend","Neon Saints"];

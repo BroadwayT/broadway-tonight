@@ -9,6 +9,9 @@ try{db.exec('ALTER TABLE sets ADD COLUMN note TEXT')}catch(e){}
 db.prepare('INSERT OR IGNORE INTO bands(id,name) VALUES(?,?)').run(TBA_ID,TBA_NAME);
 db.prepare('UPDATE bands SET name=? WHERE id=? AND name<>?').run(TBA_NAME,TBA_ID,TBA_NAME);
 const H=3600e3;
+// Tests freeze the clock with BT_NOW; the grid has to use that same night.
+function clockNow(){const raw=process.env.BT_NOW;if(raw){const t=Date.parse(raw);if(!Number.isNaN(t))return t;}return Date.now();}
+const nightNow=()=>S.ctNight(clockNow());
 function nextNight(d){const t=Date.parse(d+'T12:00:00Z')+24*H;return new Date(t).toISOString().slice(0,10);}
 // Closures (manual-sets.json "closures": [{bar,date,closed_from,closed_to}], or a sets entry with closed_from/closed_to): no empty TBA slot rows in that range.
 // Times are night-relative 24h CT (before 6 AM = after midnight, so 22:00-03:00 works); a slot is closed if its start is in [closed_from, closed_to).
@@ -179,7 +182,7 @@ function dropSkippedDJs(d){const bars=Object.keys(SRC.SOURCES).filter(b=>SRC.SOU
 // Pull listings for one or more nights; owner-edited sets are never overwritten.
 let running=null,last=null;
 async function refresh(dates){if(running)return running;running=(async()=>{const res={at:new Date().toISOString(),dates,bars:{},errors:[]};
- try{purgeRetiredListings(S.ctNight())}catch(e){res.errors.push('purge: '+e.message)}
+ try{purgeRetiredListings(nightNow())}catch(e){res.errors.push('purge: '+e.message)}
  for(const d of dates){ensureDay(d);clearSampleBands(d);
   // placeholder listings like "TBD-Stage" are not real acts
   db.prepare("DELETE FROM sets WHERE date=? AND id GLOB '*-x*' AND band_id IN (SELECT id FROM bands WHERE name LIKE 'TBD%' OR name LIKE 'TBA%') AND band_id<>? AND id NOT IN (SELECT DISTINCT set_id FROM ratings WHERE set_id IS NOT NULL)").run(d,TBA_ID);
@@ -192,7 +195,7 @@ async function refresh(dates){if(running)return running;running=(async()=>{const
    diags=r.diags;if(r.source)src=r.source;const evs=r.events.slice().sort((x,y)=>(x.start<'03:00'?'24'+x.start:x.start).localeCompare(y.start<'03:00'?'24'+y.start:y.start));
    // Tonight: sources drop sets that already started or finished, so never downgrade tonight's
    // already-listed acts to TBA or delete them; only add/replace. Future nights get a full resync.
-   const keep=(d===S.ctNight());if(keep&&!evs.length){per[d]=0;continue;}
+   const keep=(d===nightNow());if(keep&&!evs.length){per[d]=0;continue;}
    db.transaction(()=>{
     if(!keep)db.prepare("DELETE FROM sets WHERE bar_id=? AND date=? AND source=? AND id GLOB '*-x*' AND id NOT IN (SELECT DISTINCT set_id FROM ratings WHERE set_id IS NOT NULL)").run(b.id,d,BAR_SOURCE);
     const used={};let n=0;
@@ -208,11 +211,11 @@ async function refresh(dates){if(running)return running;running=(async()=>{const
     if(!keep)for(let si=0;si<4;si++)if(!used[si])db.prepare("UPDATE sets SET band_id=?,set_start=?,set_end=?,source='grid',source_url=NULL WHERE id=? AND source=?").run(TBA_ID,SLOTS[si][0],SLOTS[si][1],`${d}-${b.id}-${si}`,BAR_SOURCE);
     per[d]=n;})();}
   res.bars[b.id]={listed:per,source:src&&src.url,sourceType:src&&src.type,tried:diags};}
- try{applyManual(S.ctNight())}catch(e){res.errors.push('manual: '+e.message)}
+ try{applyManual(nightNow())}catch(e){res.errors.push('manual: '+e.message)}
  last=res;console.log('[lineup] refresh',JSON.stringify({dates,errors:res.errors}));return res;})();
  try{return await running}finally{running=null}}
-function start(){const tick=()=>{try{const n=S.ctNight();purgeRetiredListings(n);ensureDay(n);ensureDay(nextNight(n));clearSampleBands(n);applyManual(n);}catch(e){console.error('[lineup] grid',e)}};
+function start(){const tick=()=>{try{const n=nightNow();purgeRetiredListings(n);ensureDay(n);ensureDay(nextNight(n));clearSampleBands(n);applyManual(n);}catch(e){console.error('[lineup] grid',e)}};
  tick();setInterval(tick,5*60e3); // night flip at 3 AM CT: grid for the new night appears within 5 min (and a day ahead)
- const run=()=>{const n=S.ctNight();refresh([n,nextNight(n)]).catch(e=>console.error('[lineup] refresh',e));};
+ const run=()=>{const n=nightNow();refresh([n,nextNight(n)]).catch(e=>console.error('[lineup] refresh',e));};
  setTimeout(run,15e3);setInterval(run,H);} // hourly while awake; also runs ~15s after every boot/wake
 module.exports={dropSkippedDJs,applyManual,applyClosures,collapseManualDupes,dropRemovedManual,dropCoveredTba,purgeRetiredListings,dedupeManual,preferManual,isBarOwnSource,isAggregatorSource,isClosed,ensureDay,refresh,start,clearSampleBands,nextNight,status:()=>last,BAR_SOURCE};
