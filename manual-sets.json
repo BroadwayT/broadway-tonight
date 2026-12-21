@@ -53651,6 +53651,42 @@
    "end": "22:00",
    "stage": null,
    "source": "David Graham & the Eskimo Brothers official shows page https://davidgrahammusic.com/shows/ ('December 27, 2026, Layla's Nashville 6-10pm'), the artist's own schedule; seen Dec 21, 2026"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "acme",
+   "band": "Space Cowboys",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": null,
+   "source": "Acme Feed & Seed's own Instagram post (@acmenashville) Midnight Rodeo New Year's Eve flyer (THU DEC 31: 12PM Space Cowboys Bluegrass Brunch); screenshot seen Dec 21, 2026. End 3:00 PM from Acme Feed & Seed official calendar https://www.acmefeedandseed.com/calendar (calendar JSON ?format=json&month=12-2026), Thu Dec 31 'Space Cowboys' 12:00-3:00 PM CT"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "acme",
+   "band": "Dylan Farrell",
+   "start": "17:00",
+   "end": "19:30",
+   "stage": null,
+   "source": "Acme Feed & Seed's own Instagram post (@acmenashville) Midnight Rodeo New Year's Eve flyer (THU DEC 31: 5PM Dylan Farrell); screenshot seen Dec 21, 2026. End 7:30 PM from Acme Feed & Seed official calendar https://www.acmefeedandseed.com/calendar (calendar JSON ?format=json&month=12-2026), Thu Dec 31 'Dylan Farrell' 5:00-7:30 PM CT"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "acme",
+   "band": "DeRobert & the Half-Truths",
+   "start": "20:30",
+   "end": "22:00",
+   "stage": null,
+   "source": "Acme Feed & Seed's own Instagram post (@acmenashville) Midnight Rodeo New Year's Eve flyer (THU DEC 31: 8:30PM DeRobert and the Half-Truths); screenshot seen Dec 21, 2026. End 10:00 PM from Acme Feed & Seed official calendar https://www.acmefeedandseed.com/calendar (calendar JSON ?format=json&month=12-2026), Thu Dec 31 'DeRobert & the Half-Truths' 8:30-10:00 PM CT"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "acme",
+   "band": "Midnight Rodeo",
+   "start": "22:30",
+   "end": "01:30",
+   "stage": null,
+   "source": "Acme Feed & Seed's own Instagram post (@acmenashville) Midnight Rodeo New Year's Eve flyer (THU DEC 31: 10:30PM Midnight Rodeo); screenshot seen Dec 21, 2026. End 1:30 AM from Acme Feed & Seed official calendar https://www.acmefeedandseed.com/calendar (calendar JSON ?format=json&month=12-2026), Thu Dec 31 'Midnight Rodeo' 10:30 PM-1:30 AM CT; overnight end stays on the Dec 31 start night as 01:30"
   }
  ],
  "closures": [
