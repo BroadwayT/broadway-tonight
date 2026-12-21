@@ -90,13 +90,20 @@ test('search, bar pages, and featured cards do not mark a non-today set as on no
 
 const PORT = 40110 + Math.floor(Math.random() * 700);
 const base = 'http://127.0.0.1:' + PORT;
-const BT_NOW = '2026-12-21T04:10:00.000Z'; // Sun Dec 20, 2026, 10:10 PM CT
+// The lineup grid is built for the real Broadway night, not BT_NOW. Pin the
+// request clock to now so "today" is a night the server actually loaded.
+const BT_NOW = new Date().toISOString();
 let child;
 let dir;
 
 function ctNight(iso) {
   const t = Date.parse(iso) - 3 * 3600e3;
   return new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Chicago' }).format(new Date(t));
+}
+
+function nextNight(d) {
+  const t = Date.parse(d + 'T12:00:00Z') + 24 * 3600e3;
+  return new Date(t).toISOString().slice(0, 10);
 }
 
 test.before(async () => {
@@ -120,12 +127,11 @@ test.after(() => { if (child) child.kill(); });
 
 test('search marks live sets only when the requested date is today', async () => {
   const today = ctNight(BT_NOW);
-  assert.equal(today, '2026-12-20');
-  const tomorrow = '2026-12-21';
+  const tomorrow = nextNight(today);
   const now = await (await fetch(base + '/api/now')).json();
   assert.equal(now.date, today);
   const liveNamed = (now.nowPlaying || []).find(s => s.band && !/tba|live music|live band/i.test(s.band));
-  assert.ok(liveNamed, 'expected at least one named live set at 10:10 PM CT');
+  assert.ok(liveNamed, 'expected at least one named live set at the current CT time');
   const q = liveNamed.band.split(/\s+/)[0];
   const todaySearch = await (await fetch(base + '/api/search?q=' + encodeURIComponent(q))).json();
   assert.equal(todaySearch.date, today);
