@@ -51063,14 +51063,6 @@
   },
   {
    "date": "2026-12-24",
-   "bar": "acme",
-   "band": "Toppers Lite",
-   "start": "19:00",
-   "end": "22:00",
-   "source": "Acme Feed & Seed own calendar https://www.acmefeedandseed.com/calendar?format=json&month=12-2026, Toppers Lite Thu Dec 24 7:00-10:00 PM; seen Dec 19, 2026 9:06 AM PT"
-  },
-  {
-   "date": "2026-12-24",
    "bar": "olered",
    "band": "Chelsey Stallings",
    "start": "11:00",
@@ -53144,10 +53136,10 @@
    "date": "2026-12-27",
    "bar": "acme",
    "band": "Taylor Shuck",
-   "start": "12:00",
-   "end": "15:00",
+   "start": "10:30",
+   "end": "13:30",
    "stage": null,
-   "source": "Acme Feed & Seed official calendar https://www.acmefeedandseed.com/calendar (calendar JSON ?format=json&month=12-2026), Sun Dec 27 'Bluegrass Brunch ft. Taylor Shuck' 12:00-3:00 PM; seen Dec 21, 2026"
+   "source": "Acme Feed & Seed own Instagram Story @acmenashville, week of Dec 21-27, Sunday 12.27 first floor: Bluegrass Brunch ft. Taylor Shuck 10:30 AM-1:30 PM. Seen signed in Dec 22, 2026 morning. Newer than the official calendar listing of 12:00-3:00 PM seen Dec 21, 2026."
   },
   {
    "date": "2026-12-27",
@@ -54174,6 +54166,1824 @@
    "end": "02:00",
    "stage": null,
    "source": "Doc Holliday's own Instagram Story @dochollidayssaloon https://www.instagram.com/dochollidayssaloon/ , MUSIC LINEUP frame, DEC 24 | THU: 10-2AM MIJO RODRIGUEZ. Seen Dec 22, 2026. End time is the story's own range."
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "aldeans",
+   "band": "Nalani Rothrock",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": null,
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "aldeans",
+   "band": "Rob Riser",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": "Rooftop Stage",
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "aldeans",
+   "band": "Sam Paul Hayes",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": null,
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "aldeans",
+   "band": "Erath Old",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Rooftop Stage",
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "aldeans",
+   "band": "Rob Carter",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "aldeans",
+   "band": "Tanner Olsen",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Rooftop Stage",
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "aldeans",
+   "band": "Brian Thomas",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "bellbottomsup",
+   "band": "Zach Westcott",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": null,
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "bellbottomsup",
+   "band": "Ariel McReynolds",
+   "start": "16:00",
+   "end": "19:00",
+   "stage": null,
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "bellbottomsup",
+   "band": "Noah Silver",
+   "start": "20:00",
+   "end": "23:00",
+   "stage": null,
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "casarosa",
+   "band": "Matt Poling",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Casa Rosa official music page https://casarosanashville.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "casarosa",
+   "band": "I Love You Goodbye",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": null,
+   "source": "Casa Rosa official music page https://casarosanashville.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "casarosa",
+   "band": "Jessie Rose & The Blue Collar Boys",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "Casa Rosa official music page https://casarosanashville.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "casarosa",
+   "band": "Joe Barron",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "Casa Rosa official music page https://casarosanashville.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "luke32",
+   "band": "Bryan Schaffer",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": null,
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "luke32",
+   "band": "Dominique Hutchinson",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": null,
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "luke32",
+   "band": "Brian Thomas",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "luke32",
+   "band": "Griffin Sinclair",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "postys",
+   "band": "Christopher Knagge",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": null,
+   "source": "Posty's official music page https://postysbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "postys",
+   "band": "Tyler Barron",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": null,
+   "source": "Posty's official music page https://postysbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "postys",
+   "band": "TJ Watson",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "Posty's official music page https://postysbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "postys",
+   "band": "Aly Cutter",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "Posty's official music page https://postysbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "thisbar",
+   "band": "Tyler Barron",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": null,
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "thisbar",
+   "band": "Charlie Montgomery",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "thisbar",
+   "band": "Lazer & Levi",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": null,
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "thisbar",
+   "band": "Rob Riser",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "thisbar",
+   "band": "Justin Bryan",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "thisbar",
+   "band": "Ivey Andrews",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "thisbar",
+   "band": "Henry Martin",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "thisbar",
+   "band": "Shane Rivers Band",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "kanebrown",
+   "band": "Michael Simeon",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Kane Brown's On Broadway Strumn feed. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-25",
+   "bar": "aldeans",
+   "band": "Ariel McReynolds",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": null,
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-25",
+   "bar": "aldeans",
+   "band": "Ashley Christensen",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": null,
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-25",
+   "bar": "aldeans",
+   "band": "Dominique Hutchinson",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Rooftop Stage",
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-25",
+   "bar": "aldeans",
+   "band": "Noah Silver",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-25",
+   "bar": "aldeans",
+   "band": "No Good Deed Band",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Rooftop Stage",
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-25",
+   "bar": "aldeans",
+   "band": "Rob Carter",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-25",
+   "bar": "postys",
+   "band": "Dominique Hutchinson",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": null,
+   "source": "Posty's official music page https://postysbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-25",
+   "bar": "postys",
+   "band": "Amber DeLaCruz",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": null,
+   "source": "Posty's official music page https://postysbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-25",
+   "bar": "postys",
+   "band": "Henry Martin",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "Posty's official music page https://postysbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-25",
+   "bar": "postys",
+   "band": "Christopher Knagge",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "Posty's official music page https://postysbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-25",
+   "bar": "thisbar",
+   "band": "Zach Westcott",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": null,
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-25",
+   "bar": "thisbar",
+   "band": "Aly Cutter",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": null,
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-25",
+   "bar": "thisbar",
+   "band": "Griffin Sinclair",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "aldeans",
+   "band": "Ashley Christensen",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": null,
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "aldeans",
+   "band": "Tyler Barron",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Rooftop Stage",
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "aldeans",
+   "band": "Ryan Jacobs",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": null,
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "aldeans",
+   "band": "Tyson Hanes Band",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Rooftop Stage",
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "aldeans",
+   "band": "Melissa Livingstone",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "aldeans",
+   "band": "Bobby McClendon",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Rooftop Stage",
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "aldeans",
+   "band": "Nicole Sumerlyn",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "bellbottomsup",
+   "band": "Matt Poling",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": null,
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "bellbottomsup",
+   "band": "Heath Bennett",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": "Rooftop Stage",
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "bellbottomsup",
+   "band": "Christopher Knagge",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": null,
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "bellbottomsup",
+   "band": "Lexie Laplante",
+   "start": "16:00",
+   "end": "19:00",
+   "stage": "Rooftop Stage",
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "bellbottomsup",
+   "band": "Zach Westcott",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "bellbottomsup",
+   "band": "Tomlinson and Taylor",
+   "start": "20:00",
+   "end": "23:00",
+   "stage": "Rooftop Stage",
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "bellbottomsup",
+   "band": "Rob Riser",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "casarosa",
+   "band": "Jessie Rose & The Blue Collar Boys",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": null,
+   "source": "Casa Rosa official music page https://casarosanashville.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "casarosa",
+   "band": "Ariel McReynolds",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Cantina Rooftop",
+   "source": "Casa Rosa official music page https://casarosanashville.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "casarosa",
+   "band": "Dominique Hutchinson",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": null,
+   "source": "Casa Rosa official music page https://casarosanashville.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "casarosa",
+   "band": "Amber DeLaCruz",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Cantina Rooftop",
+   "source": "Casa Rosa official music page https://casarosanashville.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "casarosa",
+   "band": "Adam Bruno",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "Casa Rosa official music page https://casarosanashville.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "casarosa",
+   "band": "Aly Cutter",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Cantina Rooftop",
+   "source": "Casa Rosa official music page https://casarosanashville.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "casarosa",
+   "band": "Tanner Olsen",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "Casa Rosa official music page https://casarosanashville.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "luke32",
+   "band": "Noah Silver",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": null,
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "luke32",
+   "band": "I Love You Goodbye",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Rooftop Stage",
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "luke32",
+   "band": "Rylan Fowler",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": null,
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "luke32",
+   "band": "Kaley & Co.",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Rooftop Stage",
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "luke32",
+   "band": "TJ Watson",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "luke32",
+   "band": "Joe Barron",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Rooftop Stage",
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "luke32",
+   "band": "Cameron Merrell",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "postys",
+   "band": "Kyle Elliott",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": null,
+   "source": "Posty's official music page https://postysbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "postys",
+   "band": "Justin Bryan",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": null,
+   "source": "Posty's official music page https://postysbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "postys",
+   "band": "Shane Rivers Band",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "Posty's official music page https://postysbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "postys",
+   "band": "Erath Old",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "Posty's official music page https://postysbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "postys",
+   "band": "Griffin Sinclair",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "Posty's official music page https://postysbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "postys",
+   "band": "No Good Deed Band",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "Posty's official music page https://postysbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "thisbar",
+   "band": "Phillips Family Electric",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": null,
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "thisbar",
+   "band": "Nick West",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "thisbar",
+   "band": "Sheyna Gee",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": null,
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "thisbar",
+   "band": "Haden Carpenter",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": null,
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "thisbar",
+   "band": "Henry Martin",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "thisbar",
+   "band": "Brian Thomas",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "thisbar",
+   "band": "Nathan Wilson",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "thisbar",
+   "band": "Tanner Olsen",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "thisbar",
+   "band": "Angie Rey",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "thisbar",
+   "band": "J. Hartley",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "ajs",
+   "band": "Blair Joseph",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "AJ's Good Time Bar own Instagram December BAND SCHEDULE slide @ajsgoodtimebar for Dec 21-27, saved capture from Dec 21 night. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "ajs",
+   "band": "Good Company",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "AJ's Good Time Bar own Instagram December BAND SCHEDULE slide @ajsgoodtimebar for Dec 21-27, saved capture from Dec 21 night. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "ajs",
+   "band": "Easton Hamlin",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "AJ's Good Time Bar own Instagram December BAND SCHEDULE slide @ajsgoodtimebar for Dec 21-27, saved capture from Dec 21 night. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "ajs",
+   "band": "Trey Calloway",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "AJ's Good Time Bar own Instagram December BAND SCHEDULE slide @ajsgoodtimebar for Dec 21-27, saved capture from Dec 21 night. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "jbjs",
+   "band": "Brandon Roberts",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "JBJ's own JamJuice feed. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "aldeans",
+   "band": "Ryan Jacobs",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": null,
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "aldeans",
+   "band": "Johnny Cochran",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Rooftop Stage",
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "aldeans",
+   "band": "Ariel McReynolds",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": null,
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "aldeans",
+   "band": "Angie Rey",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Rooftop Stage",
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "aldeans",
+   "band": "Cameron Merrell",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "aldeans",
+   "band": "Kaley & Co.",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Rooftop Stage",
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "aldeans",
+   "band": "Nick Walker",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "bellbottomsup",
+   "band": "Mitch Carter",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": null,
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "bellbottomsup",
+   "band": "I Love You Goodbye",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": "Rooftop Stage",
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "bellbottomsup",
+   "band": "Noah Silver",
+   "start": "16:00",
+   "end": "19:00",
+   "stage": null,
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "bellbottomsup",
+   "band": "Jessica Rose",
+   "start": "16:00",
+   "end": "19:00",
+   "stage": "Rooftop Stage",
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "bellbottomsup",
+   "band": "Dominique Hutchinson",
+   "start": "20:00",
+   "end": "23:00",
+   "stage": null,
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "bellbottomsup",
+   "band": "Amber DeLaCruz",
+   "start": "20:00",
+   "end": "23:00",
+   "stage": "Rooftop Stage",
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "casarosa",
+   "band": "Ashley Christensen",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": null,
+   "source": "Casa Rosa official music page https://casarosanashville.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "casarosa",
+   "band": "Shelton & HWY TENN",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": "Cantina Rooftop",
+   "source": "Casa Rosa official music page https://casarosanashville.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "casarosa",
+   "band": "Rachel Schumacher",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": null,
+   "source": "Casa Rosa official music page https://casarosanashville.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "casarosa",
+   "band": "Jessie Rose & The Blue Collar Boys",
+   "start": "16:00",
+   "end": "19:00",
+   "stage": "Cantina Rooftop",
+   "source": "Casa Rosa official music page https://casarosanashville.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "casarosa",
+   "band": "Rylan Fowler",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "Casa Rosa official music page https://casarosanashville.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "casarosa",
+   "band": "Lexie Laplante",
+   "start": "20:00",
+   "end": "23:00",
+   "stage": "Cantina Rooftop",
+   "source": "Casa Rosa official music page https://casarosanashville.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "casarosa",
+   "band": "Rob Riser",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "Casa Rosa official music page https://casarosanashville.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "luke32",
+   "band": "Tyler Barron",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": null,
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "luke32",
+   "band": "Nick West",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": "Rooftop Stage",
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "luke32",
+   "band": "Devon Beck",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": null,
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "luke32",
+   "band": "Aly Cutter",
+   "start": "16:00",
+   "end": "19:00",
+   "stage": "Rooftop Stage",
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "luke32",
+   "band": "Josh Paige",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "luke32",
+   "band": "TJ Watson",
+   "start": "20:00",
+   "end": "23:00",
+   "stage": "Rooftop Stage",
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "luke32",
+   "band": "J. Hartley",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "postys",
+   "band": "Matt Poling",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": null,
+   "source": "Posty's official music page https://postysbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "postys",
+   "band": "Phillips Family Electric",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": null,
+   "source": "Posty's official music page https://postysbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "postys",
+   "band": "Griffin Sinclair",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "Posty's official music page https://postysbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "postys",
+   "band": "No Good Deed Band",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "Posty's official music page https://postysbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "thisbar",
+   "band": "Sheyna Gee",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": null,
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "thisbar",
+   "band": "Sam Paul Hayes",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "thisbar",
+   "band": "Brian Thomas",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": null,
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "thisbar",
+   "band": "Joe Barron",
+   "start": "16:00",
+   "end": "19:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "thisbar",
+   "band": "Bobby McClendon",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "thisbar",
+   "band": "The Beasley Brothers",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "thisbar",
+   "band": "Shane Rivers Band",
+   "start": "20:00",
+   "end": "23:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "thisbar",
+   "band": "Nicole Sumerlyn",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "ajs",
+   "band": "Russell Brown",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "AJ's Good Time Bar own Instagram December BAND SCHEDULE slide @ajsgoodtimebar for Dec 21-27, saved capture from Dec 21 night. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "ajs",
+   "band": "The Bruisers",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "AJ's Good Time Bar own Instagram December BAND SCHEDULE slide @ajsgoodtimebar for Dec 21-27, saved capture from Dec 21 night. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "ajs",
+   "band": "Addison Simmons",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "AJ's Good Time Bar own Instagram December BAND SCHEDULE slide @ajsgoodtimebar for Dec 21-27, saved capture from Dec 21 night. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "ajs",
+   "band": "90's Proof",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "AJ's Good Time Bar own Instagram December BAND SCHEDULE slide @ajsgoodtimebar for Dec 21-27, saved capture from Dec 21 night. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "boogiebar",
+   "band": "4 Dudes 1 Fiddle",
+   "start": "16:00",
+   "end": "20:00",
+   "stage": null,
+   "source": "Hank Williams Jr.'s Boogie Bar JamJuice feed. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "jbjs",
+   "band": "Kelsey Hickman",
+   "start": "16:00",
+   "end": "20:00",
+   "stage": null,
+   "source": "JBJ's own JamJuice feed. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "olered",
+   "band": "Morgan Alexander",
+   "start": "11:00",
+   "end": "15:00",
+   "stage": null,
+   "source": "Ole Red Nashville calendar widget. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "olered",
+   "band": "Andrew Marshall",
+   "start": "15:30",
+   "end": "19:30",
+   "stage": null,
+   "source": "Ole Red Nashville calendar widget. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "olered",
+   "band": "Todd Cameron",
+   "start": "20:00",
+   "end": "00:00",
+   "stage": null,
+   "source": "Ole Red Nashville calendar widget. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "wildhorse",
+   "band": "Kelly & Sarah",
+   "start": "11:00",
+   "end": "15:00",
+   "stage": null,
+   "source": "Category 10 calendar widget. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "wildhorse",
+   "band": "Ivey Andrews",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Category 10 calendar widget. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "wildhorse",
+   "band": "Charity Bowden",
+   "start": "14:30",
+   "end": "17:30",
+   "stage": null,
+   "source": "Category 10 calendar widget. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "wildhorse",
+   "band": "Kenna Elpers",
+   "start": "15:30",
+   "end": "19:30",
+   "stage": null,
+   "source": "Category 10 calendar widget. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "wildhorse",
+   "band": "Lydia Simonds",
+   "start": "18:00",
+   "end": "20:30",
+   "stage": null,
+   "source": "Category 10 calendar widget. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "wildhorse",
+   "band": "Johnny Widner",
+   "start": "20:00",
+   "end": "00:00",
+   "stage": null,
+   "source": "Category 10 calendar widget. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "wildhorse",
+   "band": "Skyelor Anderson",
+   "start": "21:00",
+   "end": "00:00",
+   "stage": null,
+   "source": "Category 10 calendar widget. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "acme",
+   "band": "The Stolen Faces",
+   "start": "19:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Acme Feed & Seed calendar JSON. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "boogiebar",
+   "band": "Hailey Dawn",
+   "start": "12:00",
+   "end": "16:00",
+   "stage": null,
+   "source": "Hank Williams Jr.'s Boogie Bar JamJuice feed. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "boogiebar",
+   "band": "Justin Foster",
+   "start": "13:00",
+   "end": "17:00",
+   "stage": "3rd Floor",
+   "source": "Hank Williams Jr.'s Boogie Bar JamJuice feed. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "boogiebar",
+   "band": "4 Dudes 1 Fiddle",
+   "start": "16:00",
+   "end": "20:00",
+   "stage": null,
+   "source": "Hank Williams Jr.'s Boogie Bar JamJuice feed. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "jbjs",
+   "band": "The Future Legends",
+   "start": "16:00",
+   "end": "20:00",
+   "stage": null,
+   "source": "JBJ's own JamJuice feed. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "tinroof",
+   "band": "Sam Rife",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Tin Roof Strumn feed. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "tinroof",
+   "band": "Millie Martin",
+   "start": "14:30",
+   "end": "18:00",
+   "stage": null,
+   "source": "Tin Roof Strumn feed. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "tinroof",
+   "band": "Goose Gossett",
+   "start": "18:30",
+   "end": "22:00",
+   "stage": null,
+   "source": "Tin Roof Strumn feed. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "tinroof",
+   "band": "Jabe Burgess",
+   "start": "22:30",
+   "end": "02:30",
+   "stage": null,
+   "source": "Tin Roof Strumn feed. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "kanebrown",
+   "band": "Tyler Cannon Band",
+   "start": "12:00",
+   "end": "16:00",
+   "stage": null,
+   "source": "Kane Brown's On Broadway Strumn feed. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "kanebrown",
+   "band": "Jake Holder and The Misfits",
+   "start": "16:00",
+   "end": "20:00",
+   "stage": null,
+   "source": "Kane Brown's On Broadway Strumn feed. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "kanebrown",
+   "band": "Selena Brills",
+   "start": "20:00",
+   "end": "00:00",
+   "stage": null,
+   "source": "Kane Brown's On Broadway Strumn feed. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "goodnight",
+   "band": "Brian Allison",
+   "start": "12:00",
+   "end": "16:00",
+   "stage": null,
+   "source": "Goodnight Strumn feed. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "goodnight",
+   "band": "Layken Urie",
+   "start": "21:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "Goodnight Strumn feed. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "whiskeyrow",
+   "band": "Liam Slater",
+   "start": "11:00",
+   "end": "14:30",
+   "stage": null,
+   "source": "Whiskey Row Strumn feed. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "whiskeyrow",
+   "band": "Hunter Chastain",
+   "start": "15:00",
+   "end": "18:30",
+   "stage": null,
+   "source": "Whiskey Row Strumn feed. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "whiskeyrow",
+   "band": "CJ Fiandra",
+   "start": "19:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Whiskey Row Strumn feed. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "whiskeyrow",
+   "band": "Ryan Spencer",
+   "start": "22:30",
+   "end": "02:30",
+   "stage": null,
+   "source": "Whiskey Row Strumn feed. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "luckybastard",
+   "band": "Los Honky Tonkers",
+   "start": "12:00",
+   "end": "16:00",
+   "stage": null,
+   "source": "Lucky Bastard official live bands page. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "luckybastard",
+   "band": "Samantha Stroh",
+   "start": "16:00",
+   "end": "20:00",
+   "stage": null,
+   "source": "Lucky Bastard official live bands page. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "luckybastard",
+   "band": "Ricky Rooker",
+   "start": "20:00",
+   "end": "00:00",
+   "stage": null,
+   "source": "Lucky Bastard official live bands page. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "whiskeyriver",
+   "band": "Trent Ingram",
+   "start": "20:00",
+   "end": "00:00",
+   "stage": null,
+   "source": "Whiskey River official events page. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "flp",
+   "band": "Nathan Belt",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Friends in Low Places own schedule feed https://www.friendsbarnashville.com/api/schedule. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "flp",
+   "band": "Cash Crawford",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Friends in Low Places own schedule feed https://www.friendsbarnashville.com/api/schedule. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "flp",
+   "band": "Tera Fister",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Friends in Low Places own schedule feed https://www.friendsbarnashville.com/api/schedule. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "flp",
+   "band": "Liam Coleman",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Friends in Low Places own schedule feed https://www.friendsbarnashville.com/api/schedule. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "bootbarn",
+   "band": "Shane Chisholm",
+   "start": "10:00",
+   "end": "14:15",
+   "stage": null,
+   "source": "The Stage on Broadway calendar, Broadway Entertainment Booking feed. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "bootbarn",
+   "band": "Blaine Bunting",
+   "start": "14:45",
+   "end": "18:15",
+   "stage": null,
+   "source": "The Stage on Broadway calendar, Broadway Entertainment Booking feed. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "bootbarn",
+   "band": "Three Lane",
+   "start": "18:45",
+   "end": "22:15",
+   "stage": null,
+   "source": "The Stage on Broadway calendar, Broadway Entertainment Booking feed. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "bootbarn",
+   "band": "Rachael Blount",
+   "start": "22:45",
+   "end": "02:30",
+   "stage": null,
+   "source": "The Stage on Broadway calendar, Broadway Entertainment Booking feed. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "legends",
+   "band": "Noah Tellish",
+   "start": "10:00",
+   "end": "14:15",
+   "stage": null,
+   "source": "Legends Corner calendar, Broadway Entertainment Booking feed. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "legends",
+   "band": "Katie Marie",
+   "start": "14:45",
+   "end": "18:15",
+   "stage": null,
+   "source": "Legends Corner calendar, Broadway Entertainment Booking feed. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "legends",
+   "band": "Rachael Turner",
+   "start": "18:45",
+   "end": "22:15",
+   "stage": null,
+   "source": "Legends Corner calendar, Broadway Entertainment Booking feed. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "legends",
+   "band": "Aaron Patrick",
+   "start": "22:45",
+   "end": "02:30",
+   "stage": null,
+   "source": "Legends Corner calendar, Broadway Entertainment Booking feed. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "whiskeybent",
+   "band": "Mike Leatherman - Duo",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": null,
+   "source": "Whiskey Bent official live music schedule. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "whiskeybent",
+   "band": "Bill Roemer - Solo Artist",
+   "start": "15:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Whiskey Bent official live music schedule. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "whiskeybent",
+   "band": "Dave Baker Band",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "Whiskey Bent official live music schedule. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "whiskeybent",
+   "band": "The Snake Farmers",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "Whiskey Bent official live music schedule. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "redneckriviera",
+   "band": "Robert Leonard",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Redneck Riviera official events page. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "redneckriviera",
+   "band": "Mark Charming",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": null,
+   "source": "Redneck Riviera official events page. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "redneckriviera",
+   "band": "Jay Bragg",
+   "start": "15:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Redneck Riviera official events page. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "redneckriviera",
+   "band": "Shannon Willis",
+   "start": "19:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Redneck Riviera official events page. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-25",
+   "bar": "dochollidays",
+   "band": "Luke Landers",
+   "start": "11:00",
+   "end": "15:00",
+   "stage": null,
+   "source": "Doc Holliday's own Instagram Story @dochollidayssaloon MUSIC LINEUP frame, seen signed in Dec 22, 2026 morning. End time is the story's own range. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-25",
+   "bar": "dochollidays",
+   "band": "Peyton Winstead",
+   "start": "15:00",
+   "end": "19:00",
+   "stage": null,
+   "source": "Doc Holliday's own Instagram Story @dochollidayssaloon MUSIC LINEUP frame, seen signed in Dec 22, 2026 morning. End time is the story's own range. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-25",
+   "bar": "dochollidays",
+   "band": "Brian Reah",
+   "start": "19:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Doc Holliday's own Instagram Story @dochollidayssaloon MUSIC LINEUP frame, seen signed in Dec 22, 2026 morning. End time is the story's own range. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-25",
+   "bar": "dochollidays",
+   "band": "Johnny Gray",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Doc Holliday's own Instagram Story @dochollidayssaloon MUSIC LINEUP frame, seen signed in Dec 22, 2026 morning. End time is the story's own range. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "dochollidays",
+   "band": "Luke Landers",
+   "start": "11:00",
+   "end": "15:00",
+   "stage": null,
+   "source": "Doc Holliday's own Instagram Story @dochollidayssaloon MUSIC LINEUP frame, seen signed in Dec 22, 2026 morning. End time is the story's own range. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "dochollidays",
+   "band": "George Shingleton",
+   "start": "15:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Doc Holliday's own Instagram Story @dochollidayssaloon MUSIC LINEUP frame, seen signed in Dec 22, 2026 morning. End time is the story's own range. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "dochollidays",
+   "band": "Jake Holder",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Doc Holliday's own Instagram Story @dochollidayssaloon MUSIC LINEUP frame, seen signed in Dec 22, 2026 morning. End time is the story's own range. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "dochollidays",
+   "band": "Peyton Winstead",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Doc Holliday's own Instagram Story @dochollidayssaloon MUSIC LINEUP frame, seen signed in Dec 22, 2026 morning. End time is the story's own range. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "dochollidays",
+   "band": "Jared Hovis",
+   "start": "11:00",
+   "end": "15:00",
+   "stage": null,
+   "source": "Doc Holliday's own Instagram Story @dochollidayssaloon MUSIC LINEUP frame, seen signed in Dec 22, 2026 morning. End time is the story's own range. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "dochollidays",
+   "band": "George Shingleton",
+   "start": "15:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Doc Holliday's own Instagram Story @dochollidayssaloon MUSIC LINEUP frame, seen signed in Dec 22, 2026 morning. End time is the story's own range. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "dochollidays",
+   "band": "Mijo Rodriguez",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Doc Holliday's own Instagram Story @dochollidayssaloon MUSIC LINEUP frame, seen signed in Dec 22, 2026 morning. End time is the story's own range. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "dochollidays",
+   "band": "Johnny Gray",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Doc Holliday's own Instagram Story @dochollidayssaloon MUSIC LINEUP frame, seen signed in Dec 22, 2026 morning. End time is the story's own range. Morning lineup check, seen Dec 22, 2026."
   }
  ],
  "closures": [
@@ -54379,6 +56189,48 @@
    "closed_from": "22:00",
    "closed_to": "03:00",
    "source": "Hank Williams Jr.'s Boogie Bar own Instagram Story (@hanks_nash) Holiday Hours, seen Dec 22, 2026: Christmas Day open 2 PM to 10 PM. Omits empty 'Live bands all day' placeholders from 10 PM close."
+  },
+  {
+   "bar": "acme",
+   "date": "2026-12-24",
+   "closed_from": "10:00",
+   "closed_to": "03:00",
+   "source": "Acme Feed & Seed own Instagram Story @acmenashville, Thursday 12.24: CLOSED TO CELEBRATE THE HOLIDAYS WITH OUR FAMILIES. Seen signed in Dec 22, 2026 morning."
+  },
+  {
+   "bar": "acme",
+   "date": "2026-12-25",
+   "closed_from": "10:00",
+   "closed_to": "03:00",
+   "source": "Acme Feed & Seed own Instagram Story @acmenashville, Friday 12.25: CLOSED. Seen signed in Dec 22, 2026 morning."
+  },
+  {
+   "bar": "flp",
+   "date": "2026-12-24",
+   "closed_from": "10:00",
+   "closed_to": "03:00",
+   "source": "Friends in Low Places own schedule feed and Instagram weekly post, Dec 24 CLOSED. Seen Dec 22, 2026."
+  },
+  {
+   "bar": "flp",
+   "date": "2026-12-25",
+   "closed_from": "10:00",
+   "closed_to": "03:00",
+   "source": "Friends in Low Places own Instagram weekly live music post @friendsbarnash, Dec 25 CLOSED. Seen Dec 22, 2026."
+  },
+  {
+   "bar": "dochollidays",
+   "date": "2026-12-24",
+   "closed_from": "10:00",
+   "closed_to": "12:00",
+   "source": "Doc Holliday's own Instagram Story Christmas Hours, Christmas Eve Thu 12 PM - close. Seen Dec 22, 2026."
+  },
+  {
+   "bar": "dochollidays",
+   "date": "2026-12-25",
+   "closed_from": "10:00",
+   "closed_to": "11:00",
+   "source": "Doc Holliday's own Instagram Story Christmas Hours, Christmas Day Fri 11 AM - close. Seen Dec 22, 2026."
   }
  ]
 }
