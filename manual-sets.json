@@ -54388,7 +54388,7 @@
    "bar": "thisbar",
    "band": "Lazer & Levi",
    "start": "14:00",
-   "end": "17:00",
+   "end": "18:00",
    "stage": null,
    "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/. Morning lineup check, seen Dec 22, 2026."
   },
@@ -55984,6 +55984,33 @@
    "end": "02:00",
    "stage": null,
    "source": "Doc Holliday's own Instagram Story @dochollidayssaloon MUSIC LINEUP frame, seen signed in Dec 22, 2026 morning. End time is the story's own range. Morning lineup check, seen Dec 22, 2026."
+  },
+  {
+   "date": "2026-12-22",
+   "bar": "thisbar",
+   "band": "Lazer & Levi",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Lazer & Levi's own Instagram December schedule post (@lazerandlevi, 'Final shows of 2026', posted Dec 10, 2026), sent by CJ Dec 22, 2026. Artist lists 6-10p at Morgan Wallen's. Bar page https://mwthisbar.com/music/ lists 6:00 pm start only; the 9 PM end was start+3h."
+  },
+  {
+   "date": "2026-12-29",
+   "bar": "thisbar",
+   "band": "Lazer & Levi",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Lazer & Levi's own Instagram December schedule post (@lazerandlevi, 'Final shows of 2026', posted Dec 10, 2026), sent by CJ Dec 22, 2026. Artist lists 6-10p at Morgan Wallen's."
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "postys",
+   "band": "Lazer & Levi",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Lazer & Levi's own Instagram December schedule post (@lazerandlevi, 'Final shows of 2026', posted Dec 10, 2026), sent by CJ Dec 22, 2026. Artist lists 6-10p at Post Malone's."
   }
  ],
  "closures": [
