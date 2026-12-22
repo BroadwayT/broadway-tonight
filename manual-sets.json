@@ -38409,14 +38409,6 @@
    "source": "donnyleemusic.com/shows (Donny Lee's own shows page), seen Dec 8 2026; approved by Jules Dec 8, 2026"
   },
   {
-   "date": "2026-12-24",
-   "bar": "boogiebar",
-   "band": "Donny Lee",
-   "start": "18:30",
-   "end": "22:00",
-   "source": "donnyleemusic.com/shows (Donny Lee's own shows page), seen Dec 8 2026; approved by Jules Dec 8, 2026"
-  },
-  {
    "date": "2026-12-25",
    "bar": "boogiebar",
    "band": "Donny Lee",
@@ -51283,8 +51275,8 @@
    "bar": "jbjs",
    "band": "Hand Over Face",
    "start": "21:00",
-   "end": "00:00",
-   "source": "JBJ's Nashville official events page embedded JamJuice feed, Fri Dec 25 Main Stage Hand Over Face 9:00 PM-12:00 AM; seen Dec 19, 2026 9:08 AM PT"
+   "end": "23:00",
+   "source": "JBJ's Nashville official events page embedded JamJuice feed, Fri Dec 25 Main Stage Hand Over Face 9:00 PM-12:00 AM; seen Dec 19, 2026 9:08 AM PT. End set to 23:00 because JBJ's Instagram Story (@jbjsnash) Holiday Hours, seen Dec 22, 2026, lists Christmas Day open 3 PM to 11 PM."
   },
   {
    "date": "2026-12-25",
@@ -54146,6 +54138,42 @@
    "end": "20:00",
    "stage": null,
    "source": "Whiskey River Saloon Instagram Story live music lineup (Dec 23, 2026): Macartney Reinhardt 4:00 PM-8:00 PM. Canonical spelling from prior Whiskey River listings."
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "dochollidays",
+   "band": "Tanner Burch",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": null,
+   "source": "Doc Holliday's own Instagram Story @dochollidayssaloon https://www.instagram.com/dochollidayssaloon/ , MUSIC LINEUP frame, DEC 24 | THU: 12-3PM TANNER BURCH. Seen Dec 22, 2026. End time is the story's own range."
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "dochollidays",
+   "band": "Luke Landers",
+   "start": "15:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Doc Holliday's own Instagram Story @dochollidayssaloon https://www.instagram.com/dochollidayssaloon/ , MUSIC LINEUP frame, DEC 24 | THU: 3-6PM LUKE LANDERS. Seen Dec 22, 2026. End time is the story's own range."
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "dochollidays",
+   "band": "Addison Simmons",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Doc Holliday's own Instagram Story @dochollidayssaloon https://www.instagram.com/dochollidayssaloon/ , MUSIC LINEUP frame, DEC 24 | THU: 6-10PM ADDISON SIMMONS. Seen Dec 22, 2026. End time is the story's own range."
+  },
+  {
+   "date": "2026-12-24",
+   "bar": "dochollidays",
+   "band": "Mijo Rodriguez",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Doc Holliday's own Instagram Story @dochollidayssaloon https://www.instagram.com/dochollidayssaloon/ , MUSIC LINEUP frame, DEC 24 | THU: 10-2AM MIJO RODRIGUEZ. Seen Dec 22, 2026. End time is the story's own range."
   }
  ],
  "closures": [
@@ -54295,6 +54323,62 @@
    "closed_from": "10:00",
    "closed_to": "03:00",
    "source": "Bootleggers Inn own Instagram Story (@bootleggersinn, LIVE WEEKLY MUSIC 12/21 TO 12/27): Closed for Christmas; screenshot sent by Jules Dec 21, 2026"
+  },
+  {
+   "bar": "jbjs",
+   "date": "2026-12-24",
+   "closed_from": "10:00",
+   "closed_to": "12:00",
+   "source": "JBJ's Nashville own Instagram Story (@jbjsnash) Holiday Hours, seen Dec 22, 2026: Christmas Eve open Noon to 6 PM. Omits empty 'Live bands all day' placeholders before noon."
+  },
+  {
+   "bar": "jbjs",
+   "date": "2026-12-24",
+   "closed_from": "18:00",
+   "closed_to": "03:00",
+   "source": "JBJ's Nashville own Instagram Story (@jbjsnash) Holiday Hours, seen Dec 22, 2026: Christmas Eve open Noon to 6 PM. Omits empty 'Live bands all day' placeholders from 6 PM close."
+  },
+  {
+   "bar": "jbjs",
+   "date": "2026-12-25",
+   "closed_from": "10:00",
+   "closed_to": "15:00",
+   "source": "JBJ's Nashville own Instagram Story (@jbjsnash) Holiday Hours, seen Dec 22, 2026: Christmas Day open 3 PM to 11 PM. Omits empty 'Live bands all day' placeholders before 3 PM."
+  },
+  {
+   "bar": "jbjs",
+   "date": "2026-12-25",
+   "closed_from": "22:00",
+   "closed_to": "03:00",
+   "source": "JBJ's Nashville own Instagram Story (@jbjsnash) Holiday Hours, seen Dec 22, 2026: Christmas Day open 3 PM to 11 PM. Omits the empty 10 PM 'Live bands all day' placeholder, which would otherwise run past the 11 PM close."
+  },
+  {
+   "bar": "boogiebar",
+   "date": "2026-12-24",
+   "closed_from": "10:00",
+   "closed_to": "12:00",
+   "source": "Hank Williams Jr.'s Boogie Bar own Instagram Story (@hanks_nash) Holiday Hours, seen Dec 22, 2026: Christmas Eve open Noon to 6 PM. Omits empty 'Live bands all day' placeholders before noon."
+  },
+  {
+   "bar": "boogiebar",
+   "date": "2026-12-24",
+   "closed_from": "18:00",
+   "closed_to": "03:00",
+   "source": "Hank Williams Jr.'s Boogie Bar own Instagram Story (@hanks_nash) Holiday Hours, seen Dec 22, 2026: Christmas Eve open Noon to 6 PM. Omits empty 'Live bands all day' placeholders from 6 PM close."
+  },
+  {
+   "bar": "boogiebar",
+   "date": "2026-12-25",
+   "closed_from": "10:00",
+   "closed_to": "14:00",
+   "source": "Hank Williams Jr.'s Boogie Bar own Instagram Story (@hanks_nash) Holiday Hours, seen Dec 22, 2026: Christmas Day open 2 PM to 10 PM. Omits empty 'Live bands all day' placeholders before 2 PM."
+  },
+  {
+   "bar": "boogiebar",
+   "date": "2026-12-25",
+   "closed_from": "22:00",
+   "closed_to": "03:00",
+   "source": "Hank Williams Jr.'s Boogie Bar own Instagram Story (@hanks_nash) Holiday Hours, seen Dec 22, 2026: Christmas Day open 2 PM to 10 PM. Omits empty 'Live bands all day' placeholders from 10 PM close."
   }
  ]
 }
