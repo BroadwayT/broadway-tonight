@@ -62,8 +62,8 @@ test('hot right now opens the artist page and does not change the stored pick', 
   assert.doesNotMatch(hot, /openBar\(/);
   assert.match(server, /slug:band\?bandLinkFor\(band\):''/);
   const featured = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'featured.json'), 'utf8'));
-  assert.equal(featured.hotRightNow.band, 'Rodney Griffin');
-  assert.equal(featured.hotRightNow.barId, 'ajs');
+  assert.equal(featured.hotRightNow.band, 'Kaitlin Walker');
+  assert.equal(featured.hotRightNow.barId, 'tinroof');
 });
 
 test('the main page background is the street photo, not Ole Red or Second Fiddle footage', () => {
