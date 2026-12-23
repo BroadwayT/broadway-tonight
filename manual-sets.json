@@ -56047,6 +56047,33 @@
    "end": "21:00",
    "stage": "Rooftop Stage",
    "source": "@bearredell verified Instagram post 'NYE Down at Aldean's' (Aldean's Rooftop | 6PM; 3-hour default end time since flyer lists start only), sent by CJ Dec 22, 2026"
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "jbjs",
+   "band": "Chris Rains",
+   "start": "18:00",
+   "end": "20:00",
+   "stage": null,
+   "source": "JBJ's Nashville own JamJuice bookings feed https://jamjuice.com/api/embed/organizations/69d54190c06349ba162ae753/bookings (Wed Dec 23 Solo Main Stage Chris Rains 6:00 PM-8:00 PM), seen Dec 22, 2026 night TBA fill."
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "teddys",
+   "band": "Bodacious",
+   "start": "15:00",
+   "end": "19:00",
+   "stage": null,
+   "source": "Teddy's Tavern own live music page https://teddystaverntn.com/calendar, \"Teddy's Live Music Schedule December 21 - December 27, 2026\", Wednesday December 23 Main Floor Bodacious 3:00-7:00 PM, seen Dec 22, 2026 night TBA fill."
+  },
+  {
+   "date": "2026-12-23",
+   "bar": "teddys",
+   "band": "Jason McPhail",
+   "start": "20:00",
+   "end": "23:00",
+   "stage": null,
+   "source": "Teddy's Tavern own live music page https://teddystaverntn.com/calendar, \"Teddy's Live Music Schedule December 21 - December 27, 2026\", Wednesday December 23 Main Floor Jason McPhail 8:00 PM-Close; end 23:00 from Teddy's posted Wednesday hours 11 AM-11 PM. Seen Dec 22, 2026 night TBA fill."
   }
  ],
  "closures": [
