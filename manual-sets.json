@@ -25213,9 +25213,9 @@
    "date": "2026-12-30",
    "bar": "jbjs",
    "band": "Nick Smith",
-   "start": "15:00",
+   "start": "14:00",
    "end": "18:00",
-   "source": "Nick Smith's own Instagram post (@nicksmithnashville, December Nashville schedule, posted about Nov 29 2026; sent by Jules Nov 30 2026) https://www.instagram.com/nicksmithnashville/"
+   "source": "JBJ's Nashville own JamJuice booking feed https://jamjuice.com/api/embed/organizations/69d54190c06349ba162ae753/bookings, Wed Dec 30 Main Stage Nick Smith 2:00 PM-6:00 PM; seen Dec 24, 2026 morning. Bar time kept over Nick Smith's own Instagram schedule (posted about Nov 29, 2026), which had 3:00 PM."
   },
   {
    "date": "2026-12-31",
@@ -47058,11 +47058,11 @@
   {
    "date": "2026-12-30",
    "bar": "tinroof",
-   "band": "kaitlin walker",
+   "band": "A Common Wealth Band",
    "start": "18:30",
    "end": "22:00",
    "stage": null,
-   "source": "Kaitlin Walker's own Instagram post (@intoxikaitlin, posted Nov 30, 2026) listing her upcoming Nashville dates: Tin Roof Broadway; sent by Jules, seen Dec 15, 2026"
+   "source": "Tin Roof Broadway official Strumn public feed (venueId 185), Wed Dec 30 Evening Set A Common Wealth Band 18:30-22:00; seen Dec 24, 2026 morning. Replaces kaitlin walker from Kaitlin Walker's own Instagram post (Nov 30, 2026). The same bar feed now lists kaitlin walker on Thu Dec 31 11:00."
   },
   {
    "date": "2026-12-31",
@@ -51202,16 +51202,8 @@
    "bar": "roberts",
    "band": "Sarah Gayle Meech",
    "start": "14:30",
-   "end": "18:30",
-   "source": "Robert's Western World own December schedule image https://www.robertswesternworld.com/band-schedule, Thu 24 2:30PM Sarah Gayle Meech; seen Dec 19, 2026 9:10 AM PT"
-  },
-  {
-   "date": "2026-12-24",
-   "bar": "roberts",
-   "band": "John England & The Western Swingers",
-   "start": "18:30",
-   "end": "22:00",
-   "source": "Robert's Western World own December schedule image https://www.robertswesternworld.com/band-schedule, Thu 24 6:30PM John England & The Western Swingers, closes at 10 PM; seen Dec 19, 2026 9:10 AM PT"
+   "end": "18:00",
+   "source": "Robert's Western World own Instagram post (@robertswesternworld, Holiday Hours & Live Music, posted about 20 hours before Dec 24, 2026 morning): Christmas Eve Thu Dec 24 open 10 AM-6 PM, 2:30 PM Sarah Gayle Meech. End set to the 6 PM close. Newer than the December Band Schedule image, which had close at 10 PM."
   },
   {
    "date": "2026-12-24",
@@ -51314,25 +51306,25 @@
    "date": "2026-12-25",
    "bar": "roberts",
    "band": "Brazilbilly & Friends",
-   "start": "14:30",
+   "start": "14:00",
    "end": "18:30",
-   "source": "Robert's Western World own December schedule image https://www.robertswesternworld.com/band-schedule, Fri 25 Christmas opening at 2PM, 2:30PM Brazilbilly & Friends; seen Dec 19, 2026 9:10 AM PT"
+   "source": "Robert's Western World own Instagram post (@robertswesternworld, Holiday Hours & Live Music, seen Dec 24, 2026 morning): Christmas Day Fri Dec 25 open 2 PM-close, 2 PM Brazilbilly and Friends. Newer than the December Band Schedule image, which listed 2:30 PM."
   },
   {
    "date": "2026-12-25",
    "bar": "roberts",
-   "band": "John England & The Western Swingers",
+   "band": "The Royal Hounds",
    "start": "18:30",
    "end": "22:30",
-   "source": "Robert's Western World own December schedule image https://www.robertswesternworld.com/band-schedule, Fri 25 6:30PM John England & The Western Swingers; seen Dec 19, 2026 9:10 AM PT"
+   "source": "Robert's Western World own Instagram post (@robertswesternworld, Holiday Hours & Live Music, seen Dec 24, 2026 morning): Christmas Day Fri Dec 25, 6:30 PM The Royal Hounds. Newer than the December Band Schedule image, which listed John England & The Western Swingers at 6:30 PM."
   },
   {
    "date": "2026-12-25",
    "bar": "roberts",
    "band": "Joshua Hedley & The Hedliners",
-   "start": "22:30",
+   "start": "22:00",
    "end": "01:30",
-   "source": "Robert's Western World own December schedule image https://www.robertswesternworld.com/band-schedule, Fri 25 10:30PM Joshua Hedley & The Hedliners; seen Dec 19, 2026 9:10 AM PT"
+   "source": "Robert's Western World own Instagram post (@robertswesternworld, Holiday Hours & Live Music, seen Dec 24, 2026 morning): Christmas Day Fri Dec 25, 10 PM Joshua Hedley and the Hedliners. Newer than the December Band Schedule image, which listed 10:30 PM."
   },
   {
    "date": "2026-12-25",
@@ -51954,12 +51946,11 @@
   {
     "date": "2026-12-26",
     "bar": "chiefs",
-    "band": "Timothy James",
+    "band": "Cian Pedersen",
     "start": "22:30",
     "end": "02:30",
     "stage": "Chief’s Tavern – 1st Floor",
-    "source": "Chief's on Broadway official House Artists page https://www.chiefsonbroadway.com/house-artists (weekly template; page says the House Artist lineup is subject to change), Saturdays Timothy James, Chief’s Tavern – 1st Floor; seen Dec 20, 2026",
-    "note": "Subject to change"
+    "source": "Cian Pedersen's own Instagram post (@cpedersenmusic, Christmas Weekend Where To Find Me, posted about 12 hours before Dec 24, 2026 morning): Saturday Chief's Main Stage Full Band 10:30 PM-close. Newer than Chief's House Artists weekly template seen Dec 20, 2026, which listed Timothy James Saturdays 10:30 PM."
   },
   {
     "date": "2026-12-26",
@@ -52334,11 +52325,11 @@
   {
     "date": "2026-12-26",
     "bar": "whiskeyrow",
-    "band": "Amanda Gene Rowland",
+    "band": "matt bennett",
     "start": "22:30",
     "end": "02:30",
     "stage": null,
-    "source": "Dierks Bentley's Whiskey Row official live-music page https://dierkswhiskeyrow.com/nashville-tn/live-music/ (embedded Strumn public feed https://api.strumn.com/api/v1/public/events, venueId 75,105,78), Sat Dec 26 Whiskey Row 1st Floor Closer Full Band Set 22:30-02:30 CT; seen Dec 20, 2026"
+    "source": "Dierks Bentley's Whiskey Row official live-music Strumn public feed (venueIds 75,105,78), Sat Dec 26 1st Floor Closer Full Band Set, matt bennett 22:30-02:30; seen Dec 24, 2026 morning. Replaces Amanda Gene Rowland from the same feed seen earlier."
   },
   {
     "date": "2026-12-26",
@@ -52361,11 +52352,11 @@
   {
     "date": "2026-12-26",
     "bar": "kanebrown",
-    "band": "Noah Ferrell and The Northern Lights Band",
+    "band": "Carli Loo",
     "start": "22:00",
     "end": "02:30",
     "stage": null,
-    "source": "Kane Brown's On Broadway official live-music page https://kanebrownsonbroadway.com/live-music/ (embedded Strumn public feed, venueId 198), Sat Dec 26 Band 22:00-02:30 CT; seen Dec 20, 2026"
+    "source": "Kane Brown's On Broadway official live-music page embedded Strumn public feed (venueId 198), Sat Dec 26 Band 22:00-02:30 Carli Loo; seen Dec 24, 2026 morning. Replaces Noah Ferrell and The Northern Lights Band, which the same feed listed when seen Dec 20, 2026."
   },
   {
     "date": "2026-12-26",
@@ -53225,11 +53216,11 @@
   {
    "date": "2026-12-27",
    "bar": "bootbarn",
-   "band": "Partners In Crime",
+   "band": "Tennessee Trouble",
    "start": "14:30",
    "end": "18:15",
    "stage": "Rooftop",
-   "source": "The Stage on Broadway official calendar https://thestageonbroadway.com/calendar/ (Broadway Entertainment Booking widget JSON https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get embedded on the official calendars; Rooftop, The Stage 14:30-18:15 CT), Sun Dec 27; seen Dec 21, 2026"
+   "source": "The Stage on Broadway official calendar, Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get, Sun Dec 27 Rooftop 14:30-18:15 Tennessee Trouble; seen Dec 24, 2026 morning. Replaces Partners In Crime from the same feed seen Dec 23 morning."
   },
   {
    "date": "2026-12-27",
@@ -55403,15 +55394,6 @@
   {
    "date": "2026-12-28",
    "bar": "olered",
-   "band": "Morgan Alexander",
-   "start": "11:00",
-   "end": "15:00",
-   "stage": null,
-   "source": "Ole Red Nashville calendar widget. Morning lineup check, seen Dec 22, 2026."
-  },
-  {
-   "date": "2026-12-28",
-   "bar": "olered",
    "band": "Andrew Marshall",
    "start": "15:30",
    "end": "19:30",
@@ -57163,6 +57145,635 @@
    "end": "18:00",
    "stage": null,
    "source": "Zack Neal's own Instagram Story (@zack_neal_music) Upcoming Gigs graphic; screenshot sent by CJ Dec 24, 2026"
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "jbjs",
+   "band": "Sara Spicer",
+   "start": "12:00",
+   "end": "16:00",
+   "stage": "Main Stage",
+   "source": "JBJ's Nashville own JamJuice booking feed https://jamjuice.com/api/embed/organizations/69d54190c06349ba162ae753/bookings, seen Dec 24, 2026 morning: Sun Dec 27 Main Stage Sara Spicer 12:00-16:00"
+  },
+  {
+   "date": "2026-12-27",
+   "bar": "whiskeyrow",
+   "band": "Paxton Peay",
+   "start": "19:00",
+   "end": "22:00",
+   "source": "Dierks Bentley's Whiskey Row official Strumn public feed (venueIds 75,105,78), seen Dec 24, 2026 morning: Sun Dec 27 Whiskey Row 1st Floor Prime Time Full Band Set, Paxton Peay 19:00-22:00"
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "jbjs",
+   "band": "Hand Over Face",
+   "start": "20:00",
+   "end": "00:00",
+   "stage": "Main Stage",
+   "source": "JBJ's Nashville own JamJuice booking feed https://jamjuice.com/api/embed/organizations/69d54190c06349ba162ae753/bookings, seen Dec 24, 2026 morning: Mon Dec 28 Main Stage Hand Over Face 20:00-00:00"
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "bootbarn",
+   "band": "Kaylan Loyd",
+   "start": "10:00",
+   "end": "14:15",
+   "stage": "Main Floor",
+   "source": "Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get, seen Dec 24, 2026 morning: Sat Dec 26 The Stage Main Floor Kaylan Loyd 10:00-14:15"
+  },
+  {
+   "date": "2026-12-25",
+   "bar": "chiefs",
+   "band": "Cian Pedersen",
+   "start": "20:00",
+   "end": "00:00",
+   "stage": "Chief's Tavern – 1st Floor",
+   "source": "Cian Pedersen's own Instagram post (@cpedersenmusic, Christmas Weekend Where To Find Me, posted about 12 hours before Dec 24, 2026 morning): Friday Chief's Main Stage 8 PM-12 AM full band"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "olered",
+   "band": "Emily Brooke",
+   "start": "11:00",
+   "end": "15:00",
+   "source": "Ole Red Nashville calendar widget https://olered.com/nashville/live-music/, Ole Red Nashville rows only, seen Dec 24, 2026 morning: Wed Dec 30 Emily Brooke 11:00-15:00"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "olered",
+   "band": "Lake & Lyndale",
+   "start": "12:00",
+   "end": "16:00",
+   "source": "Ole Red Nashville calendar widget https://olered.com/nashville/live-music/, Ole Red Nashville rows only, seen Dec 24, 2026 morning: Wed Dec 30 Lake & Lyndale 12:00-16:00"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "olered",
+   "band": "Makenzie Schriner",
+   "start": "15:30",
+   "end": "19:30",
+   "source": "Ole Red Nashville calendar widget https://olered.com/nashville/live-music/, Ole Red Nashville rows only, seen Dec 24, 2026 morning: Wed Dec 30 Makenzie Schriner 15:30-19:30"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "olered",
+   "band": "Kelly & Sarah",
+   "start": "16:30",
+   "end": "20:30",
+   "source": "Ole Red Nashville calendar widget https://olered.com/nashville/live-music/, Ole Red Nashville rows only, seen Dec 24, 2026 morning: Wed Dec 30 Kelly & Sarah 16:30-20:30"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "olered",
+   "band": "Mathew Barringer",
+   "start": "20:00",
+   "end": "00:00",
+   "source": "Ole Red Nashville calendar widget https://olered.com/nashville/live-music/, Ole Red Nashville rows only, seen Dec 24, 2026 morning: Wed Dec 30 Mathew Barringer 20:00-00:00"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "wildhorse",
+   "band": "J.P. Burr",
+   "start": "11:00",
+   "end": "15:00",
+   "source": "Category 10 Nashville calendar widget https://www.category10.com/nashville/calendar/, seen Dec 24, 2026 morning: Wed Dec 30 J.P. Burr 11:00-15:00"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "wildhorse",
+   "band": "Matt Burke",
+   "start": "11:00",
+   "end": "14:00",
+   "source": "Category 10 Nashville calendar widget https://www.category10.com/nashville/calendar/, seen Dec 24, 2026 morning: Wed Dec 30 Matt Burke 11:00-14:00"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "wildhorse",
+   "band": "Charity Bowden",
+   "start": "14:30",
+   "end": "17:30",
+   "source": "Category 10 Nashville calendar widget https://www.category10.com/nashville/calendar/, seen Dec 24, 2026 morning: Wed Dec 30 Charity Bowden 14:30-17:30"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "wildhorse",
+   "band": "Matt Ferranti",
+   "start": "15:30",
+   "end": "19:30",
+   "source": "Category 10 Nashville calendar widget https://www.category10.com/nashville/calendar/, seen Dec 24, 2026 morning: Wed Dec 30 Matt Ferranti 15:30-19:30"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "wildhorse",
+   "band": "Tanglewood",
+   "start": "18:00",
+   "end": "20:30",
+   "source": "Category 10 Nashville calendar widget https://www.category10.com/nashville/calendar/, seen Dec 24, 2026 morning: Wed Dec 30 Tanglewood 18:00-20:30"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "wildhorse",
+   "band": "Johnny Widner",
+   "start": "20:00",
+   "end": "00:00",
+   "source": "Category 10 Nashville calendar widget https://www.category10.com/nashville/calendar/, seen Dec 24, 2026 morning: Wed Dec 30 Johnny Widner 20:00-00:00"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "wildhorse",
+   "band": "Brandon Whitley",
+   "start": "21:00",
+   "end": "00:00",
+   "source": "Category 10 Nashville calendar widget https://www.category10.com/nashville/calendar/, seen Dec 24, 2026 morning: Wed Dec 30 Brandon Whitley 21:00-00:00"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "bootbarn",
+   "band": "Easton Hamlin",
+   "start": "10:00",
+   "end": "14:15",
+   "stage": "Main Floor",
+   "source": "Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get, seen Dec 24, 2026 morning: Wed Dec 30 The Stage Main Floor Easton Hamlin 10:00-14:15"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "bootbarn",
+   "band": "Andrew Mack",
+   "start": "14:30",
+   "end": "18:15",
+   "stage": "Rooftop",
+   "source": "Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get, seen Dec 24, 2026 morning: Wed Dec 30 The Stage Rooftop Andrew Mack 14:30-18:15"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "bootbarn",
+   "band": "Luke Maurer",
+   "start": "18:45",
+   "end": "22:45",
+   "stage": "Main Floor",
+   "source": "Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get, seen Dec 24, 2026 morning: Wed Dec 30 The Stage Main Floor Luke Maurer 18:45-22:45"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "bootbarn",
+   "band": "Reckless Sidemen",
+   "start": "18:45",
+   "end": "22:15",
+   "stage": "Rooftop",
+   "source": "Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get, seen Dec 24, 2026 morning: Wed Dec 30 The Stage Rooftop Reckless Sidemen 18:45-22:15"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "bootbarn",
+   "band": "Cory Farley",
+   "start": "22:45",
+   "end": "02:30",
+   "stage": "Main Floor",
+   "source": "Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get, seen Dec 24, 2026 morning: Wed Dec 30 The Stage Main Floor Cory Farley 22:45-02:30"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "bootbarn",
+   "band": "Jason McPhail",
+   "start": "22:45",
+   "end": "02:30",
+   "stage": "Rooftop",
+   "source": "Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get, seen Dec 24, 2026 morning: Wed Dec 30 The Stage Rooftop Jason McPhail 22:45-02:30"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "legends",
+   "band": "Noah Tellish",
+   "start": "10:00",
+   "end": "14:15",
+   "source": "Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get, seen Dec 24, 2026 morning: Wed Dec 30 Legends Corner Noah Tellish 10:00-14:15"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "legends",
+   "band": "Kenny P",
+   "start": "14:45",
+   "end": "18:15",
+   "source": "Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get, seen Dec 24, 2026 morning: Wed Dec 30 Legends Corner Kenny P 14:45-18:15"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "legends",
+   "band": "Kristine Kabbes and the Skallywags",
+   "start": "18:45",
+   "end": "22:15",
+   "source": "Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get, seen Dec 24, 2026 morning: Wed Dec 30 Legends Corner Kristine Kabbes and the Skallywags 18:45-22:15"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "legends",
+   "band": "Charlie McNeal",
+   "start": "22:45",
+   "end": "02:30",
+   "source": "Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get, seen Dec 24, 2026 morning: Wed Dec 30 Legends Corner Charlie McNeal 22:45-02:30"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "bootleggers",
+   "band": "Cactus Creek",
+   "start": "10:00",
+   "end": "14:00",
+   "source": "Bootleggers Inn own event page https://www.bootleggersnashville.com/event-details/cactus-creek-2026-12-30-10-00, seen Dec 24, 2026 morning"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "bootleggers",
+   "band": "ChiliDawg & the Pound",
+   "start": "14:00",
+   "end": "18:00",
+   "source": "Bootleggers Inn own event page https://www.bootleggersnashville.com/event-details/chilidawg-the-pound-2026-12-30-14-00, seen Dec 24, 2026 morning"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "bootleggers",
+   "band": "Levi Orr Band",
+   "start": "18:00",
+   "end": "22:00",
+   "source": "Bootleggers Inn own event page https://www.bootleggersnashville.com/event-details/levi-orr-band-2026-12-30-18-00, seen Dec 24, 2026 morning"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "bootleggers",
+   "band": "Justin Lee Band",
+   "start": "22:00",
+   "end": "02:00",
+   "source": "Bootleggers Inn own event page https://www.bootleggersnashville.com/event-details/justin-lee-band-2026-12-30-22-00, seen Dec 24, 2026 morning"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "whiskeybent",
+   "band": "Bill Roemer - Solo Artist",
+   "start": "12:00",
+   "end": "15:00",
+   "source": "Whiskey Bent Saloon own site schedule (whiskeybentnash.com/live-music), Wed Dec 30 Bill Roemer - Solo Artist 12:00; end not given, start+3h; seen Dec 24, 2026 morning"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "whiskeybent",
+   "band": "Isaac Mathews - Solo Artist",
+   "start": "15:00",
+   "end": "18:00",
+   "source": "Whiskey Bent Saloon own site schedule (whiskeybentnash.com/live-music), Wed Dec 30 Isaac Mathews - Solo Artist 15:00; end not given, start+3h; seen Dec 24, 2026 morning"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "whiskeybent",
+   "band": "The Garrett Browning band",
+   "start": "18:00",
+   "end": "21:00",
+   "source": "Whiskey Bent Saloon own site schedule (whiskeybentnash.com/live-music), Wed Dec 30 The Garrett Browning band 18:00; end not given, start+3h; seen Dec 24, 2026 morning"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "whiskeybent",
+   "band": "Redneck Rodeo Band",
+   "start": "22:00",
+   "end": "01:00",
+   "source": "Whiskey Bent Saloon own site schedule (whiskeybentnash.com/live-music), Wed Dec 30 Redneck Rodeo Band 22:00; end not given, start+3h; seen Dec 24, 2026 morning"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "flp",
+   "band": "Chris Monhollen",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": "Honky Tonk",
+   "source": "Friends in Low Places own schedule https://friendsbarnashville.com/api/schedule, Wed Dec 30 Honky Tonk Chris Monhollen 11:00-14:00; seen Dec 24, 2026 morning"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "flp",
+   "band": "Lydia Simonds",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "Honky Tonk",
+   "source": "Friends in Low Places own schedule https://friendsbarnashville.com/api/schedule, Wed Dec 30 Honky Tonk Lydia Simonds 14:00-18:00; seen Dec 24, 2026 morning"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "flp",
+   "band": "Cullen Greer",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "Honky Tonk",
+   "source": "Friends in Low Places own schedule https://friendsbarnashville.com/api/schedule, Wed Dec 30 Honky Tonk Cullen Greer 22:00-02:00; seen Dec 24, 2026 morning"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "flp",
+   "band": "Ben Law",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "Honky Tonk",
+   "source": "Friends in Low Places own schedule https://friendsbarnashville.com/api/schedule, Wed Dec 30 Honky Tonk Ben Law 22:00-02:00; seen Dec 24, 2026 morning"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "boogiebar",
+   "band": "Sara Avalos",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": "main stage",
+   "source": "Hank Williams Jr.'s Boogie Bar own JamJuice feed https://jamjuice.com/api/embed/organizations/69c2cfb8c12fc93411dfbda9/bookings, Wed Dec 30 main stage Sara Avalos 10:00-14:00; seen Dec 24, 2026 morning"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "boogiebar",
+   "band": "Andy Mead",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": "Rooftop",
+   "source": "Hank Williams Jr.'s Boogie Bar own JamJuice feed https://jamjuice.com/api/embed/organizations/69c2cfb8c12fc93411dfbda9/bookings, Wed Dec 30 Rooftop Andy Mead 11:00-14:00; seen Dec 24, 2026 morning"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "boogiebar",
+   "band": "Lexie Rut",
+   "start": "13:00",
+   "end": "17:00",
+   "stage": "3rd Floor",
+   "source": "Hank Williams Jr.'s Boogie Bar own JamJuice feed https://jamjuice.com/api/embed/organizations/69c2cfb8c12fc93411dfbda9/bookings, Wed Dec 30 3rd Floor Lexie Rut 13:00-17:00; seen Dec 24, 2026 morning"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "boogiebar",
+   "band": "4 Dudes 1 Fiddle",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "main stage",
+   "source": "Hank Williams Jr.'s Boogie Bar own JamJuice feed https://jamjuice.com/api/embed/organizations/69c2cfb8c12fc93411dfbda9/bookings, Wed Dec 30 main stage 4 Dudes 1 Fiddle 14:00-18:00; seen Dec 24, 2026 morning"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "boogiebar",
+   "band": "Dalton Black",
+   "start": "17:00",
+   "end": "21:00",
+   "stage": "3rd Floor",
+   "source": "Hank Williams Jr.'s Boogie Bar own JamJuice feed https://jamjuice.com/api/embed/organizations/69c2cfb8c12fc93411dfbda9/bookings, Wed Dec 30 3rd Floor Dalton Black 17:00-21:00; seen Dec 24, 2026 morning"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "boogiebar",
+   "band": "Riley's Naked",
+   "start": "22:00",
+   "end": "02:30",
+   "stage": "main stage",
+   "source": "Hank Williams Jr.'s Boogie Bar own JamJuice feed https://jamjuice.com/api/embed/organizations/69c2cfb8c12fc93411dfbda9/bookings, Wed Dec 30 main stage Riley's Naked 22:00-02:30; seen Dec 24, 2026 morning"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "jbjs",
+   "band": "Patrick Sharrow",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": "Main Stage",
+   "source": "JBJ's Nashville own JamJuice booking feed https://jamjuice.com/api/embed/organizations/69d54190c06349ba162ae753/bookings, seen Dec 24, 2026 morning: Wed Dec 30 Main Stage Patrick Sharrow 10:00-14:00"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "jbjs",
+   "band": "Dalton Black",
+   "start": "12:00",
+   "end": "16:00",
+   "stage": "Rooftop",
+   "source": "JBJ's Nashville own JamJuice booking feed https://jamjuice.com/api/embed/organizations/69d54190c06349ba162ae753/bookings, seen Dec 24, 2026 morning: Wed Dec 30 Rooftop Dalton Black 12:00-16:00"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "jbjs",
+   "band": "Pete's Diary",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "Main Stage",
+   "source": "JBJ's Nashville own JamJuice booking feed https://jamjuice.com/api/embed/organizations/69d54190c06349ba162ae753/bookings, seen Dec 24, 2026 morning: Wed Dec 30 Main Stage Pete's Diary 18:00-22:00"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "tinroof",
+   "band": "Troy White",
+   "start": "11:00",
+   "end": "14:00",
+   "source": "Tin Roof Broadway official Strumn public feed (venueId 185), Wed Dec 30 Troy White 11:00-14:00; seen Dec 24, 2026 morning"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "tinroof",
+   "band": "Sarah Jade",
+   "start": "14:30",
+   "end": "18:00",
+   "source": "Tin Roof Broadway official Strumn public feed (venueId 185), Wed Dec 30 Sarah Jade 14:30-18:00; seen Dec 24, 2026 morning"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "tinroof",
+   "band": "Wrestle with Jimmy",
+   "start": "22:30",
+   "end": "02:30",
+   "source": "Tin Roof Broadway official Strumn public feed (venueId 185), Wed Dec 30 Wrestle with Jimmy 22:30-02:30; seen Dec 24, 2026 morning"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "goodnight",
+   "band": "Brooks Herring",
+   "start": "10:00",
+   "end": "14:00",
+   "source": "Goodnight Nashville official Strumn public feed (venueId 125), Wed Dec 30 Brooks Herring 10:00-14:00; seen Dec 24, 2026 morning"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "goodnight",
+   "band": "Timothy James",
+   "start": "14:30",
+   "end": "18:00",
+   "source": "Goodnight Nashville official Strumn public feed (venueId 125), Wed Dec 30 Timothy James 14:30-18:00; seen Dec 24, 2026 morning"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "goodnight",
+   "band": "Natalie Brady",
+   "start": "18:30",
+   "end": "22:00",
+   "source": "Goodnight Nashville official Strumn public feed (venueId 125), Wed Dec 30 Natalie Brady 18:30-22:00; seen Dec 24, 2026 morning"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "goodnight",
+   "band": "Logan Layman",
+   "start": "22:30",
+   "end": "03:00",
+   "source": "Goodnight Nashville official Strumn public feed (venueId 125), Wed Dec 30 Logan Layman 22:30-03:00; seen Dec 24, 2026 morning"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "kanebrown",
+   "band": "Bryce Reeg",
+   "start": "12:00",
+   "end": "16:00",
+   "source": "Kane Brown's On Broadway official Strumn public feed (venueId 198), Wed Dec 30 Bryce Reeg 12:00-16:00; seen Dec 24, 2026 morning"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "kanebrown",
+   "band": "Cami Nyx",
+   "start": "16:00",
+   "end": "20:00",
+   "source": "Kane Brown's On Broadway official Strumn public feed (venueId 198), Wed Dec 30 Cami Nyx 16:00-20:00; seen Dec 24, 2026 morning"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "whiskeyrow",
+   "band": "Thomas Larson",
+   "start": "11:00",
+   "end": "14:30",
+   "source": "Dierks Bentley's Whiskey Row official Strumn public feed (venueIds 75,105,78), seen Dec 24, 2026 morning: Wed Dec 30 1st Floor Thomas Larson 11:00-14:30"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "whiskeyrow",
+   "band": "Trey Miller",
+   "start": "15:00",
+   "end": "18:30",
+   "source": "Dierks Bentley's Whiskey Row official Strumn public feed (venueIds 75,105,78), seen Dec 24, 2026 morning: Wed Dec 30 1st Floor Trey Miller 15:00-18:30"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "whiskeyrow",
+   "band": "CJ Fiandra",
+   "start": "19:00",
+   "end": "22:00",
+   "source": "Dierks Bentley's Whiskey Row official Strumn public feed (venueIds 75,105,78), seen Dec 24, 2026 morning: Wed Dec 30 1st Floor CJ Fiandra 19:00-22:00"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "whiskeyrow",
+   "band": "Haley Bundy",
+   "start": "22:30",
+   "end": "02:30",
+   "source": "Dierks Bentley's Whiskey Row official Strumn public feed (venueIds 75,105,78), seen Dec 24, 2026 morning: Wed Dec 30 1st Floor Haley Bundy 22:30-02:30"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "acme",
+   "band": "Noelle Goodin",
+   "start": "10:30",
+   "end": "13:30",
+   "source": "Acme Feed & Seed own calendar JSON https://www.acmefeedandseed.com/calendar?format=json&month=12-2026, Wed Dec 30 Noelle Goodin 10:30 AM-1:30 PM; seen Dec 24, 2026 morning"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "acme",
+   "band": "Nathan Kalish",
+   "start": "19:00",
+   "end": "22:00",
+   "source": "Acme Feed & Seed own calendar JSON https://www.acmefeedandseed.com/calendar?format=json&month=12-2026, Wed Dec 30 Local Love ft. Nathan Kalish 7-10 PM; seen Dec 24, 2026 morning"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "luckybastard",
+   "band": "Chandler Dozier",
+   "start": "10:00",
+   "end": "14:00",
+   "source": "Lucky Bastard Saloon own events page https://www.luckybastardsaloon.com/events, Wed Dec 30 Chandler Dozier 10:00-14:00; seen Dec 24, 2026 morning"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "luckybastard",
+   "band": "Andy Gibbons",
+   "start": "18:00",
+   "end": "22:00",
+   "source": "Lucky Bastard Saloon own events page https://www.luckybastardsaloon.com/events, Wed Dec 30 Andy Gibbons 18:00-22:00; seen Dec 24, 2026 morning"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "luckybastard",
+   "band": "Josh Gallagher",
+   "start": "18:00",
+   "end": "22:00",
+   "source": "Lucky Bastard Saloon own events page https://www.luckybastardsaloon.com/events, Wed Dec 30 Josh Gallagher 18:00-22:00; seen Dec 24, 2026 morning"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "luckybastard",
+   "band": "Trent Ingram",
+   "start": "22:00",
+   "end": "02:45",
+   "source": "Lucky Bastard Saloon own events page https://www.luckybastardsaloon.com/events, Wed Dec 30 Trent Ingram 22:00-02:45; seen Dec 24, 2026 morning"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "whiskeyriver",
+   "band": "Will Clark",
+   "start": "14:00",
+   "end": "18:00",
+   "source": "Whiskey River Saloon own special-events page https://www.whiskeyriversaloon.com/special-events, Wed Dec 30 Will Clark 2:00 PM-6:00 PM; seen Dec 24, 2026 morning"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "whiskeyriver",
+   "band": "Ricky Rooker",
+   "start": "22:00",
+   "end": "02:45",
+   "source": "Whiskey River Saloon own special-events page https://www.whiskeyriversaloon.com/special-events, Wed Dec 30 Ricky Rooker 10:00 PM-2:45 AM; seen Dec 24, 2026 morning"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "roberts",
+   "band": "Dave Cox",
+   "start": "10:00",
+   "end": "13:00",
+   "source": "Robert's Western World own December Band Schedule image https://www.robertswesternworld.com/band-schedule, Wed Dec 30 Dave Cox 10:00; seen Dec 24, 2026 morning"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "roberts",
+   "band": "Paul Kramer",
+   "start": "14:30",
+   "end": "17:30",
+   "source": "Robert's Western World own December Band Schedule image https://www.robertswesternworld.com/band-schedule, Wed Dec 30 Paul Kramer 14:30; seen Dec 24, 2026 morning"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "roberts",
+   "band": "Kelley's Heroes",
+   "start": "18:30",
+   "end": "21:30",
+   "source": "Robert's Western World own December Band Schedule image https://www.robertswesternworld.com/band-schedule, Wed Dec 30 Kelley's Heroes 18:30; seen Dec 24, 2026 morning"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "roberts",
+   "band": "The Cowpokes",
+   "start": "22:30",
+   "end": "01:30",
+   "source": "Robert's Western World own December Band Schedule image https://www.robertswesternworld.com/band-schedule, Wed Dec 30 The Cowpokes 22:30; seen Dec 24, 2026 morning"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "layla",
+   "band": "David Graham",
+   "start": "18:00",
+   "end": "21:00",
+   "source": "David Graham's own shows page https://davidgrahammusic.com/shows/, December 30, 2026 - Layla's Nashville 6pm; end not given, start+3h; seen Dec 24, 2026 morning"
+  },
+  {
+   "bar": "redneckriviera",
+   "date": "2026-12-24",
+   "closed_from": "16:00",
+   "closed_to": "03:00",
+   "source": "Redneck Riviera own events page https://www.redneckrivieranashville.com/events, Thursday Dec 24 4pm Closed for Christmas Eve; seen Dec 24, 2026 morning. Omits empty Live bands all day placeholders from 4 PM."
+  },
+  {
+   "bar": "redneckriviera",
+   "date": "2026-12-25",
+   "closed_from": "22:00",
+   "closed_to": "03:00",
+   "source": "Redneck Riviera own events page https://www.redneckrivieranashville.com/events, Friday Dec 25 10pm Closed for Christmas Day; seen Dec 24, 2026 morning. Omits the empty 10 PM Live bands all day placeholder."
   }
  ],
  "closures": [
@@ -57532,9 +58143,9 @@
   {
    "bar": "roberts",
    "date": "2026-12-24",
-   "closed_from": "22:00",
+   "closed_from": "18:00",
    "closed_to": "03:00",
-   "source": "Robert's Western World own December Band Schedule image, Thu 24 Christmas Eve 10:30PM CLOSE AT 10PM; seen Dec 23, 2026"
+   "source": "Robert's Western World own Instagram post (@robertswesternworld, Holiday Hours & Live Music, seen Dec 24, 2026 morning): Christmas Eve Thu Dec 24 open 10 AM-6 PM. Newer than the December Band Schedule image close at 10 PM."
   },
   {
    "bar": "ajs",
@@ -57549,6 +58160,48 @@
    "closed_from": "10:00",
    "closed_to": "03:00",
    "source": "AJ's Good Time Bar own post (@ajsgoodtimebar): closed Christmas Eve and Christmas Day. Noted Dec 23, 2026"
+  },
+  {
+   "bar": "wildhorse",
+   "date": "2026-12-24",
+   "closed_from": "14:00",
+   "closed_to": "16:00",
+   "source": "Category 10 Nashville calendar widget, Thu Dec 24 Closed for Christmas Eve 4:00 PM-12:00 AM; seen Dec 24, 2026 morning. Omits the empty 2 PM Live bands all day placeholder, which starts before the existing 4 PM closure. HWY 80 12-3 PM stays."
+  },
+  {
+   "bar": "roberts",
+   "date": "2026-12-25",
+   "closed_from": "10:00",
+   "closed_to": "14:00",
+   "source": "Robert's Western World own Instagram post (@robertswesternworld, Holiday Hours & Live Music, seen Dec 24, 2026 morning): Christmas Day Fri Dec 25 open 2 PM-close. Omits the empty morning Live bands all day placeholder."
+  },
+  {
+   "bar": "goodnight",
+   "date": "2026-12-24",
+   "closed_from": "10:00",
+   "closed_to": "03:00",
+   "source": "Goodnight Nashville own Instagram story (@goodnightnash, Happy Holidays), seen Dec 23, 2026 night: Closed Christmas Eve. Omits empty Live bands all day placeholders."
+  },
+  {
+   "bar": "goodnight",
+   "date": "2026-12-25",
+   "closed_from": "10:00",
+   "closed_to": "18:00",
+   "source": "Goodnight Nashville own Instagram story (@goodnightnash, Happy Holidays), seen Dec 23, 2026 night: Open 6 PM on Christmas Day. Omits empty daytime Live bands all day placeholders. Evening named sets stay."
+  },
+  {
+   "bar": "luke32",
+   "date": "2026-12-25",
+   "closed_from": "10:00",
+   "closed_to": "03:00",
+   "source": "Luke's 32 Bridge own Instagram story (@lukes32bridge, Happy Holidays), seen Dec 23, 2026 night: Christmas Day closed. Omits empty Live bands all day placeholders."
+  },
+  {
+   "bar": "bellbottomsup",
+   "date": "2026-12-25",
+   "closed_from": "10:00",
+   "closed_to": "03:00",
+   "source": "Lainey Wilson's Bell Bottoms Up own Instagram story (@bellbottomsupbar, Christmas Opening Hours), seen Dec 24, 2026 morning: Christmas Day Friday December 25 CLOSED. Omits empty Live bands all day placeholders."
   }
  ]
 }
