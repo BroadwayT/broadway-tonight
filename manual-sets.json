@@ -56157,69 +56157,6 @@
    "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Daily schedule tab), Monday-Sunday columns read as the current week of Dec 21-27 per the morning Rippy's rule; seen Dec 23, 2026. 3rd/Side Room section."
   },
   {
-   "date": "2026-12-25",
-   "bar": "rippys",
-   "band": "Derek Allen",
-   "start": "22:00",
-   "end": "02:00",
-   "stage": null,
-   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Daily schedule tab), Monday-Sunday columns read as the current week of Dec 21-27 per the morning Rippy's rule; seen Dec 23, 2026. Main section."
-  },
-  {
-   "date": "2026-12-25",
-   "bar": "rippys",
-   "band": "Melanie Murray",
-   "start": "14:00",
-   "end": "18:00",
-   "stage": "Rooftop",
-   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Daily schedule tab), Monday-Sunday columns read as the current week of Dec 21-27 per the morning Rippy's rule; seen Dec 23, 2026. 2nd/Rooftop section."
-  },
-  {
-   "date": "2026-12-25",
-   "bar": "rippys",
-   "band": "Justin Corley",
-   "start": "18:00",
-   "end": "22:00",
-   "stage": "Rooftop",
-   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Daily schedule tab), Monday-Sunday columns read as the current week of Dec 21-27 per the morning Rippy's rule; seen Dec 23, 2026. 2nd/Rooftop section."
-  },
-  {
-   "date": "2026-12-25",
-   "bar": "rippys",
-   "band": "Patrick Kenny",
-   "start": "22:00",
-   "end": "02:00",
-   "stage": "Rooftop",
-   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Daily schedule tab), Monday-Sunday columns read as the current week of Dec 21-27 per the morning Rippy's rule; seen Dec 23, 2026. 2nd/Rooftop section."
-  },
-  {
-   "date": "2026-12-25",
-   "bar": "rippys",
-   "band": "Gwynn Sisters",
-   "start": "11:00",
-   "end": "14:00",
-   "stage": "Side Room",
-   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Daily schedule tab), Monday-Sunday columns read as the current week of Dec 21-27 per the morning Rippy's rule; seen Dec 23, 2026. 3rd/Side Room section."
-  },
-  {
-   "date": "2026-12-25",
-   "bar": "rippys",
-   "band": "Tim Andrews",
-   "start": "18:00",
-   "end": "22:00",
-   "stage": "Side Room",
-   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Daily schedule tab), Monday-Sunday columns read as the current week of Dec 21-27 per the morning Rippy's rule; seen Dec 23, 2026. 3rd/Side Room section."
-  },
-  {
-   "date": "2026-12-25",
-   "bar": "rippys",
-   "band": "Ricky Rouix",
-   "start": "22:00",
-   "end": "02:00",
-   "stage": "Side Room",
-   "source": "Honky Tonk School public schedule sheet for Rippy's (https://docs.google.com/spreadsheets/d/1hLEsiicZSi3fwjvRPxb5FEN0X1P2yNcojRgT-_eh-60, linked from honkytonkschool.org/schedules, Daily schedule tab), Monday-Sunday columns read as the current week of Dec 21-27 per the morning Rippy's rule; seen Dec 23, 2026. 3rd/Side Room section."
-  },
-  {
    "date": "2026-12-26",
    "bar": "rippys",
    "band": "Micheal Pope",
@@ -58476,6 +58413,94 @@
    "start": "14:00",
    "end": "17:00",
    "source": "Nashville Music Calendar https://nashvillemusiccalendar.com/venue/whiskey-bent-saloon/, Thu Dec 31 Tyler Stokes – Duo 14:00-17:00; seen Dec 24, 2026 night. Whiskey Bent's own site schedule was not readable; existing Will Clark 6 PM kept."
+  },
+  {
+   "date": "2026-12-28",
+   "bar": "olered",
+   "band": "Johnny Cochran",
+   "start": "11:00",
+   "end": "15:00",
+   "source": "Ole Red Nashville calendar widget https://olered.com/nashville/live-music/, Ole Red Nashville rows only, seen Dec 25, 2026 morning: Mon Dec 28 Johnny Cochran 11:00 AM-3:00 PM"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "redneckriviera",
+   "band": "Megan Golden",
+   "start": "11:00",
+   "end": "14:00",
+   "source": "John Rich's Redneck Riviera official events page https://www.redneckrivieranashville.com/events, Wednesday 12/30, Wednesday - 11am Megan Golden; seen Dec 25, 2026 morning. End not printed; start plus 3 hours."
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "redneckriviera",
+   "band": "Robert Leonard",
+   "start": "15:00",
+   "end": "18:00",
+   "source": "John Rich's Redneck Riviera official events page https://www.redneckrivieranashville.com/events, Wednesday 12/30, Wednesday - 3pm Robert Leonard; seen Dec 25, 2026 morning. End not printed; start plus 3 hours."
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "wildhorse",
+   "band": "J.P. Burr",
+   "start": "11:00",
+   "end": "13:45",
+   "source": "Category 10 Nashville calendar widget https://www.category10.com/nashville/calendar/, seen Dec 25, 2026 morning: Thu Dec 31 J.P. Burr 11:00 AM - 1:45 PM"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "wildhorse",
+   "band": "Morgan Alexander",
+   "start": "11:00",
+   "end": "14:15",
+   "source": "Category 10 Nashville calendar widget https://www.category10.com/nashville/calendar/, seen Dec 25, 2026 morning: Thu Dec 31 Morgan Alexander 11:00 AM - 2:15 PM"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "wildhorse",
+   "band": "Kelly & Sarah",
+   "start": "14:15",
+   "end": "17:45",
+   "source": "Category 10 Nashville calendar widget https://www.category10.com/nashville/calendar/, seen Dec 25, 2026 morning: Thu Dec 31 Kelly & Sarah 2:15 PM - 5:45 PM"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "wildhorse",
+   "band": "Tawna Goforth",
+   "start": "14:45",
+   "end": "18:30",
+   "source": "Category 10 Nashville calendar widget https://www.category10.com/nashville/calendar/, seen Dec 25, 2026 morning: Thu Dec 31 Tawna Goforth 2:45 PM - 6:30 PM"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "wildhorse",
+   "band": "Mike Riley",
+   "start": "18:15",
+   "end": "21:45",
+   "source": "Category 10 Nashville calendar widget https://www.category10.com/nashville/calendar/, seen Dec 25, 2026 morning: Thu Dec 31 Mike Riley 6:15 PM - 9:45 PM"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "wildhorse",
+   "band": "Ben Chase",
+   "start": "19:00",
+   "end": "22:00",
+   "source": "Category 10 Nashville calendar widget https://www.category10.com/nashville/calendar/, seen Dec 25, 2026 morning: Thu Dec 31 Ben Chase 7:00 PM - 10:00 PM"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "wildhorse",
+   "band": "Johnny Widner",
+   "start": "22:00",
+   "end": "01:00",
+   "source": "Category 10 Nashville calendar widget https://www.category10.com/nashville/calendar/, seen Dec 25, 2026 morning: Thu Dec 31 Johnny Widner 10:00 PM - 1:00 AM"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "wildhorse",
+   "band": "Matt Ferranti",
+   "start": "22:30",
+   "end": "01:00",
+   "source": "Category 10 Nashville calendar widget https://www.category10.com/nashville/calendar/, seen Dec 25, 2026 morning: Thu Dec 31 Matt Ferranti 10:30 PM - 1:00 AM"
   }
  ],
  "closures": [
@@ -58904,6 +58929,41 @@
    "closed_from": "10:00",
    "closed_to": "03:00",
    "source": "Lainey Wilson's Bell Bottoms Up own Instagram story (@bellbottomsupbar, Christmas Opening Hours), seen Dec 24, 2026 morning: Christmas Day Friday December 25 CLOSED. Omits empty Live bands all day placeholders."
+  },
+  {
+   "bar": "rippys",
+   "date": "2026-12-25",
+   "closed_from": "10:00",
+   "closed_to": "03:00",
+   "source": "Rippy's own Instagram post (@rippyshonkytonk, posted Dec 25, 2026): Merry Christmas from the Rippy's crew! We're closed today, but we'll see y'all tomorrow. Image says MERRY CHRISTMAS WE'RE CLOSED. Seen Dec 25, 2026 morning. Named Christmas Day sets from the Honky Tonk School sheet removed."
+  },
+  {
+   "bar": "honkytonkcentral",
+   "date": "2026-12-25",
+   "closed_from": "10:00",
+   "closed_to": "03:00",
+   "source": "Honky Tonk Central own Instagram post (@htcnashville, posted Dec 25, 2026): Merry Christmas, y'all! We're closed today. See you tomorrow! Seen Dec 25, 2026 morning. Omits empty Live bands all day placeholders."
+  },
+  {
+   "bar": "kidrock",
+   "date": "2026-12-25",
+   "closed_from": "10:00",
+   "closed_to": "03:00",
+   "source": "Kid Rock's own Instagram post (@kidrocksbigasshonkytonk, posted Dec 25, 2026): Silent night. For once. Merry Christmas from Kid Rock's! We're closed today. Seen Dec 25, 2026 morning. Omits empty Live bands all day placeholders."
+  },
+  {
+   "bar": "tootsies",
+   "date": "2026-12-25",
+   "closed_from": "10:00",
+   "closed_to": "03:00",
+   "source": "Tootsie's Orchid Lounge own Instagram post (@tootsies_orchid_lounge, posted Dec 25, 2026): We're closed today to spend Christmas with our loved ones. Seen Dec 25, 2026 morning. Omits empty Live bands all day placeholders."
+  },
+  {
+   "bar": "nudies",
+   "date": "2026-12-25",
+   "closed_from": "10:00",
+   "closed_to": "03:00",
+   "source": "Nudie's Honky Tonk own Instagram Reel (@nudieshonky_tonk, posted Dec 25, 2026): We might be closed today, but we're raising one to you. Merry Christmas from all of us at Nudie's. See y'all back on Broadway tomorrow. Seen Dec 25, 2026 morning. Omits empty Live bands all day placeholders."
   }
  ]
 }
