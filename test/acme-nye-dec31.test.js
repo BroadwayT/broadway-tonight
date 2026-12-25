@@ -47,9 +47,12 @@ test('Dylan Farrell links to @dylanfarrellmusic without a duplicate handles.json
 });
 
 test('manual-sets.json lists the four Acme Feed & Seed Dec 31 Midnight Rodeo flyer sets once', () => {
-  const listed = acmeNye();
+  // The rooftop DJ set (MGR Mike, official calendar) was added later from the NYE research; the four flyer sets stay unchanged.
+  const listed = acmeNye().filter(m => m.stage == null);
   assert.equal(listed.length, 4, JSON.stringify(listed));
   assert.deepEqual(listed.map(m => [m.band, m.start, m.end]), EXPECTED);
+  const rooftop = acmeNye().filter(m => m.stage != null);
+  assert.deepEqual(rooftop.map(m => [m.band, m.start, m.end, m.stage]), [['MGR Mike', '21:00', '01:30', 'Rooftop']]);
   for (const m of listed) {
     assert.equal(m.stage, null);
     assert.match(m.source, /@acmenashville/);
@@ -58,7 +61,7 @@ test('manual-sets.json lists the four Acme Feed & Seed Dec 31 Midnight Rodeo fly
   }
   assert.equal(listed[3].end, '01:30');
   assert.equal(listed.some(m => m.date === '2027-01-01'), false);
-  const skipped = MANUAL.filter(m => m.bar === 'acme' && m.date === DATE && SKIPPED.test(m.band + ' ' + (m.source || '')));
+  const skipped = MANUAL.filter(m => m.bar === 'acme' && m.date === DATE && m.stage == null && SKIPPED.test(m.band + ' ' + (m.source || '')));
   assert.equal(skipped.length, 0, JSON.stringify(skipped));
   const keys = listed.map(m => m.band + '|' + m.start);
   assert.equal(new Set(keys).size, keys.length);
@@ -72,10 +75,12 @@ test('applyManual fills Acme Dec 31 TBA slots with the four flyer sets and keeps
   L.applyManual(DATE);
   L.applyManual(DATE);
 
-  const named = rows().filter(r => r.band_id !== 'tba');
+  const named = rows().filter(r => r.band_id !== 'tba' && r.stage == null);
   assert.equal(named.length, 4, JSON.stringify(rows()));
   assert.deepEqual(named.map(r => [r.band, r.set_start, r.set_end, r.stage, r.source]), EXPECTED.map(([band, start, end]) => [band, start, end, null, 'manual']));
   assert.equal(named.some(r => SKIPPED.test(r.band)), false);
+  const rooftop = rows().filter(r => r.band_id !== 'tba' && r.stage != null);
+  assert.deepEqual(rooftop.map(r => [r.band, r.set_start, r.set_end, r.stage]), [['MGR Mike', '21:00', '01:30', 'Rooftop']]);
   const overnight = named.find(r => r.band === 'Midnight Rodeo');
   assert.deepEqual([overnight.set_start, overnight.set_end], ['22:30', '01:30']);
   const jan1 = db.prepare("SELECT s.id FROM sets s JOIN bands b ON b.id=s.band_id WHERE s.bar_id='acme' AND s.date='2027-01-01' AND b.name='Midnight Rodeo'").all();
