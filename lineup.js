@@ -18,6 +18,7 @@ function nextNight(d){const t=Date.parse(d+'T12:00:00Z')+24*H;return new Date(t)
 let CLOSED=[];try{const J=require('./manual-sets.json');CLOSED=[...(J.closures||[]),...(J.sets||[])].filter(c=>c&&c.bar&&/^\d{4}-\d{2}-\d{2}$/.test(c.date)&&/^\d\d:\d\d$/.test(c.closed_from)&&/^\d\d:\d\d$/.test(c.closed_to));}catch(e){console.error('[lineup] closures',e.message)}
 const nRel=t=>{const [h,m]=String(t).split(':').map(Number);return (h<6?h+24:h)*60+(m||0);};
 function isClosed(bar,date,start){const x=nRel(start);return CLOSED.some(c=>c.bar===bar&&c.date===date&&x>=nRel(c.closed_from)&&x<nRel(c.closed_to));}
+function closedTonight(bar,date){return SLOTS.every(s=>isClosed(bar,date,s[0]));}
 // Remove empty TBA grid rows inside a closure (never owner-edited or rated rows). Idempotent.
 function applyClosures(fromDate){let n=0;for(const c of CLOSED){if(c.date<fromDate)continue;
  for(const r of db.prepare("SELECT id,set_start FROM sets WHERE bar_id=? AND date=? AND band_id=? AND COALESCE(source,'grid')='grid' AND id NOT IN (SELECT DISTINCT set_id FROM ratings WHERE set_id IS NOT NULL AND COALESCE(device_id,'') NOT LIKE 'seed-dev-%')").all(c.bar,c.date,TBA_ID))
@@ -218,4 +219,4 @@ function start(){const tick=()=>{try{const n=nightNow();purgeRetiredListings(n);
  tick();setInterval(tick,5*60e3); // night flip at 3 AM CT: grid for the new night appears within 5 min (and a day ahead)
  const run=()=>{const n=nightNow();refresh([n,nextNight(n)]).catch(e=>console.error('[lineup] refresh',e));};
  setTimeout(run,15e3);setInterval(run,H);} // hourly while awake; also runs ~15s after every boot/wake
-module.exports={dropSkippedDJs,applyManual,applyClosures,collapseManualDupes,dropRemovedManual,dropCoveredTba,purgeRetiredListings,dedupeManual,preferManual,isBarOwnSource,isAggregatorSource,isClosed,ensureDay,refresh,start,clearSampleBands,nextNight,status:()=>last,BAR_SOURCE};
+module.exports={dropSkippedDJs,applyManual,applyClosures,collapseManualDupes,dropRemovedManual,dropCoveredTba,purgeRetiredListings,dedupeManual,preferManual,isBarOwnSource,isAggregatorSource,isClosed,closedTonight,ensureDay,refresh,start,clearSampleBands,nextNight,status:()=>last,BAR_SOURCE};

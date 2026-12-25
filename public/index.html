@@ -143,7 +143,7 @@ details.earlier[open] summary:before{content:"▾ "}
 .card.set .night-pick{margin-top:8px}
 .set-line{align-items:center;gap:10px}
 .set-main{min-width:0;flex:1}
-.set-live{margin-bottom:4px}
+.set-live{display:block;margin:0 0 4px}
 .set-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px}
 .set-social{
   display:inline-flex;align-items:center;gap:6px;min-height:44px;max-width:100%;
@@ -248,7 +248,14 @@ details.earlier[open] summary:before{content:"▾ "}
 .sched .when b{display:block;font-family:"Bebas Neue",Impact,sans-serif;font-size:26px;line-height:.9;color:#f0d27a;font-weight:400;letter-spacing:.02em;white-space:nowrap}
 .sched .when span{display:block;color:#cfc6b8;font-size:11px;margin-top:3px;font-weight:500}
 .sched .who{font-size:16px;font-weight:700;line-height:1.15}
-.sched .where{color:#d8d0c6;font-size:12px;margin-top:2px}
+.sched .where{color:#d8d0c6;font-size:12px;margin-top:2px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.floor-tag,.walk-tag{display:inline-flex;align-items:center;font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:3px 8px;border-radius:999px;background:rgba(228,197,106,.16);color:#f0d27a;border:1px solid rgba(228,197,106,.5);max-width:100%;overflow-wrap:anywhere;line-height:1.3}
+.set-left,.walk-left{font-size:12px;font-weight:800;color:#e4c56a;white-space:nowrap}
+.up-next,.walk-next{font-size:12px;color:var(--muted);margin-top:6px;line-height:1.35;overflow-wrap:anywhere}
+.up-next b,.walk-next b{color:var(--text);font-weight:700}
+.up-time{white-space:nowrap}
+.sched .set-left{margin-top:4px}
+.sched .up-next{margin-top:4px}
 .sched .set-actions{margin-top:6px}
 .sched .set-note{margin-top:2px}
 .engaged-ig{display:inline-block;margin-top:3px;font-size:12px;font-weight:600;line-height:1.2;color:#f0d27a;text-decoration:none;letter-spacing:.01em}
@@ -354,16 +361,14 @@ a.card{display:block;color:inherit;text-decoration:none}
 .walk-band{font-size:13px;font-weight:700;line-height:1.25;color:var(--text);overflow-wrap:anywhere}
 .walk-card.live .walk-band{color:#fff}
 .walk-meta{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px;align-items:center;min-width:0}
-.walk-tag{font-size:9.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:2px 6px;border-radius:999px;background:rgba(255,214,10,.12);color:var(--neon2);border:1px solid rgba(255,214,10,.3);max-width:100%;overflow-wrap:anywhere;line-height:1.35}
-.walk-left{font-size:10.5px;font-weight:700;color:var(--lime);white-space:nowrap}
+.walk-left{font-size:11px;font-weight:800;color:var(--lime);white-space:nowrap}
 .walk-star{color:var(--neon);font-size:10px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
 .walk-state{font-size:12px;font-weight:700;margin-top:7px;color:var(--neon2);display:flex;align-items:center;gap:6px}
 .walk-state.dim{color:var(--muted);font-weight:500}
-.walk-next{font-size:11px;color:var(--muted);margin-top:6px;line-height:1.3;overflow-wrap:anywhere}
-.walk-next b{color:var(--text);font-weight:600}
+.walk-card .up-next,.walk-card .walk-next{font-size:11px;margin-top:6px}
 .walk-near{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 12px}
 .walk-near .walk-addr{color:var(--neon2);opacity:.85}
-.walk-empty{color:var(--muted);font-size:11px;text-align:center;padding:10px 0;font-style:italic}
+.walk-empty{color:var(--muted);font-size:11px;text-align:center;padding:10px 0}
 .walk-pills{display:flex;gap:6px;margin:0 0 8px;overflow-x:auto;scrollbar-width:none}
 .walk-pills::-webkit-scrollbar{display:none}
 .walk-pill{flex:1 0 auto;min-height:34px;padding:6px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);color:var(--text);font:700 12px/1 "DM Sans",system-ui,sans-serif;letter-spacing:.04em;cursor:pointer;touch-action:manipulation;white-space:nowrap}
@@ -588,7 +593,7 @@ a.card{display:block;color:inherit;text-decoration:none}
     <div id="board"></div>
   </div>
   <h2>BROADWAY WALK</h2>
-  <div class="section-sub">River → 5th · who's on stage right now, block by block</div>
+  <div class="section-sub" id="walkSub">River to 5th, who is on stage right now, block by block</div>
   <div id="street"></div>
   </div>
   <div id="blockScreen" hidden>
@@ -1014,7 +1019,7 @@ function renderSelectedDaySchedule(selected){
     sets.push(s);
   }
   sets.sort(byStart);
-  list.innerHTML=sets.length?sets.map(s=>setCard({...s,bar_id:s.bar_id||s.barId,date:selected},{openBar:true,showBar:true,now:false,hideSocial:true,pick:true,pickDate:selected})).join(''):'<div class="card muted">'+esc(LineupFilter.COPY.empty)+'</div>';
+  list.innerHTML=sets.length?sets.map(s=>setCard(withFloor({...s,bar_id:s.bar_id||s.barId,date:selected},sets),{openBar:true,showBar:true,now:false,hideSocial:true,pick:true,pickDate:selected})).join(''):'<div class="card muted">'+esc(LineupFilter.COPY.empty)+'</div>';
 }
 async function nowPlaying(){
   const seq=++nowReq;
@@ -1048,35 +1053,95 @@ async function nowPlaying(){
     return;
   }
   const pickNow=NowView.isLiveNight(viewedNightDate(),d.date);
-  list.innerHTML=rows.map(x=>setCard({...x,id:x.setId||x.id,bar_id:x.bar_id||x.barId,date:d.date},{openBar:true,showBar:true,now:true,hideSocial:true,pick:pickNow,pickDate:d.date})).join('');
+  const daySets=(lineupPayload&&lineupPayload.date===d.date)?(lineupPayload.sets||[]):walkSets;
+  const seenUp=new Set();
+  list.innerHTML=rows.map(x=>{
+    const barId=x.bar_id||x.barId;
+    const up=seenUp.has(barId)?null:nextAtBar(barId,d.ctTime,daySets,true);
+    if(up)seenUp.add(barId);
+    const row=withFloor({...x,id:x.setId||x.id,bar_id:barId,date:d.date},daySets);
+    return setCard(row,{openBar:true,showBar:true,now:true,hideSocial:true,pick:pickNow,pickDate:d.date,hm:d.ctTime,upNext:up});
+  }).join('');
 }
 
-let walkData=null,walkSets=[],walkSlot='now',walkFilter='all';
+let walkData=null,walkSets=[],walkClosed=new Set(),walkDate='',walkSlot='now',walkFilter='all';
+function walkIsLive(){return NowView.isLiveNight(walkDate||viewedNightDate(),lineupToday||(walkData&&walkData.date)||'');}
 const WALK_NAMES={kidrock:"Kid Rock's Big Ass Honky Tonk",thisbar:"Morgan Wallen's This Bar",aldeans:"Jason Aldean's Kitchen + Rooftop",bellbottomsup:"Lainey Wilson's Bell Bottoms Up",goodnight:"Jelly Roll's Goodnight Nashville",redneckriviera:"John Rich's Redneck Riviera",flp:"Garth Brooks' Friends in Low Places",boogiebar:"Hank Jr.'s Boogie Bar",margaritaville:"Margaritaville",olered:"Ole Red",wildhorse:"Luke Combs' Category 10"};
 // Chief's Tavern - 1st Floor -> 1st Floor so the tag stays short on a phone; the full stage name stays in the title.
 function walkStage(st){const t=String(st||'').trim();const parts=t.split(/\s[\u2013\u2014-]\s/);return parts.length>1?parts[parts.length-1]:t;}
 function walkSetsFor(id){return walkSets.filter(s=>s.bar_id===id);}
 const confirmedBadge='<span class="walk-confirmed" title="Confirmed by the artist">✓ Artist Confirmed</span>';
+function floorTag(stage){
+  const raw=String(stage||'').trim();
+  if(!raw)return '';
+  return `<span class="floor-tag walk-tag" title="${esc(raw)}">${esc(walkStage(raw))}</span>`;
+}
+function barHasFloors(sets){return (sets||[]).some(s=>stageOf(s));}
+function stageForCard(stage,sets){
+  const st=String(stage||'').trim();
+  if(st)return st;
+  return barHasFloors(sets)?'Main Floor':'';
+}
+function withFloor(set,sets){
+  const barId=set&& (set.bar_id||set.barId);
+  const barSets=(sets||[]).filter(s=>!barId||!(s.bar_id||s.barId)||(s.bar_id||s.barId)===barId);
+  const stage=stageForCard(stageOf(set),barSets);
+  return stage?{...set,stage}:set;
+}
+function upNextLine(next){
+  if(!next)return '';
+  const stage=next.stage?` · ${esc(walkStage(next.stage))}`:'';
+  return `<div class="up-next walk-next"><div>Up next: <b>${esc(next.band)}</b>${next.confirmed?' <span class="walk-ok" title="Artist Confirmed">✓</span>':''}</div><div class="up-time">${esc(next.time||showTime(next.set_start))}${stage}</div></div>`;
+}
+function nextAtBar(barId,hm,sets,live){
+  const list=sets||[];
+  const rows=barId?list.filter(s=>!(s.bar_id||s.barId)||(s.bar_id||s.barId)===barId):list;
+  return BroadwayWalk.barStatus(rows,hm,{live:live!==false}).next;
+}
 function walkCard(x,hm,near){
-  const st=BroadwayWalk.barStatus(walkSetsFor(x.barId),hm);
-  const isNow=walkSlot==='now';
-  const cls=st.state==='live'?'live':st.state==='music'?'music':(st.state==='done'||st.state==='none')?'quiet':'';
+  const sets=walkSetsFor(x.barId);
+  const liveNight=walkIsLive();
+  const closed=walkClosed.has(x.barId)||!!x.closed&&liveNight;
+  const st=BroadwayWalk.barStatus(sets,hm,{closed,live:liveNight});
+  const isNow=liveNight&&walkSlot==='now';
+  const cls=st.state==='live'?'live':st.state==='music'?'music':(st.state==='done'||st.state==='none'||st.state==='closed')?'quiet':'';
   const name=WALK_NAMES[x.barId]||x.name;
   const where=near?x.address:(x.place&&x.place.number?x.place.number+' Broadway':x.address);
   const planned=inPlan(x.barId);
   let body='';
+  if(!liveNight){
+    const named=sets.filter(s=>LiveBand.isLiveBand(s)).sort(byStart);
+    if(closed&&!named.length)body='<div class="walk-state dim">Closed this day</div>';
+    else if(named.length){
+      body=named.slice(0,2).map(s=>{
+        const stage=stageForCard(stageOf(s),sets);
+        return `<div class="walk-act"><div class="walk-band">${esc(s.band)}</div><div class="walk-meta">${floorTag(stage)}<span class="walk-left">${esc(showRange(s.set_start,s.set_end))}</span></div></div>`;
+      }).join('');
+    }else if(sets.some(s=>LiveBand.isTba(s)))body='<div class="walk-state dim">Live music</div>';
+    else body='<div class="walk-state dim">Set times not posted yet</div>';
+    const later=named[2];
+    const next=later?upNextLine({band:later.band,time:showTime(later.set_start),stage:stageForCard(stageOf(later),sets),set_start:later.set_start,confirmed:later.artistConfirmed||later.engaged}):'';
+    return `<div class="walk-card ${named.length?'':'quiet'}" data-bar="${x.barId}" role="link" tabindex="0" onclick="openBar('${x.barId}')" onkeydown="if(event.key==='Enter'&&event.target===this)openBar('${x.barId}')">
+    <div class="walk-bar"><b title="${esc(x.name)}">${esc(name)}</b></div>
+    <div class="walk-addr-row"><span class="walk-addr">${esc(where)}</span><button type="button" class="walk-plan${planned?' on':''}" aria-pressed="${planned}" onclick="event.stopPropagation();walkPlan('${x.barId}')">${planned?'✓ Planned':'+ Plan'}</button></div>${body}${next}</div>`;
+  }
   if(st.live.length){
-    body=st.live.map(a=>`<div class="walk-act${walkFilter==='rooftops'&&a.roof?' hl':''}${walkFilter==='picks'&&a.confirmed?' hl':''}"><div class="walk-band">${esc(a.band)}</div>${a.confirmed?confirmedBadge:''}<div class="walk-meta">${a.stage?`<span class="walk-tag" title="${esc(a.stage)}">${esc(walkStage(a.stage))}</span>`:''}<span class="walk-left">${isNow?esc(a.left):esc(TimeFmt.formatRange(a.set_start,a.set_end))}</span></div>${isNow&&a.pct!=null?`<div class="walk-prog" role="progressbar" aria-label="Set progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${a.pct}"><i style="width:${a.pct}%"></i></div>`:''}</div>`).join('');
+    body=st.live.map(a=>{
+      const stage=stageForCard(a.stage,sets);
+      return `<div class="walk-act${walkFilter==='rooftops'&&a.roof?' hl':''}${walkFilter==='picks'&&a.confirmed?' hl':''}"><div class="walk-band">${esc(a.band)}</div>${a.confirmed?confirmedBadge:''}<div class="walk-meta">${floorTag(stage)}${isNow?`<span class="walk-left" data-left-start="${esc(a.set_start)}" data-left-end="${esc(a.set_end||'')}">${esc(a.left)}</span>`:`<span class="walk-left">${esc(showRange(a.set_start,a.set_end))}</span>`}</div>${isNow&&a.pct!=null?`<div class="walk-prog" role="progressbar" aria-label="Set progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${a.pct}"><i style="width:${a.pct}%"></i></div>`:''}</div>`;
+    }).join('');
   }else if(st.state==='music'){
     body='<div class="walk-state"><span class="walk-live-dot" style="background:var(--neon2);box-shadow:0 0 8px var(--neon2)"></span>'+(isNow?'Live music now':'Live music')+'</div>';
   }else if(st.state==='later'){
     body=st.next?'':'<div class="walk-state dim">Live music later</div>';
+  }else if(st.state==='closed'){
+    body='<div class="walk-state dim">Closed tonight</div>';
   }else if(st.state==='done'){
     body='<div class="walk-state dim">'+(isNow?'Done for tonight':'Done by then')+'</div>';
   }else{
     body='<div class="walk-state dim">Set times not posted yet</div>';
   }
-  const next=st.next?`<div class="walk-next">Next ${esc(st.next.time)}: <b>${esc(st.next.band)}</b>${st.next.confirmed?' <span class="walk-ok" title="Artist Confirmed">✓</span>':''}${st.next.stage?` · ${esc(walkStage(st.next.stage))}`:''}</div>`:'';
+  const next=st.state==='closed'?'':upNextLine(st.next);
   return `<div class="walk-card ${cls}" data-bar="${x.barId}" role="link" tabindex="0" onclick="openBar('${x.barId}')" onkeydown="if(event.key==='Enter'&&event.target===this)openBar('${x.barId}')">
     <div class="walk-bar">${st.state==='live'?'<span class="walk-live-dot" style="margin-top:4px" title="On stage"></span>':''}<b title="${esc(x.name)}">${esc(name)}</b></div>
     <div class="walk-addr-row"><span class="walk-addr">${esc(where)}</span><button type="button" class="walk-plan${planned?' on':''}" aria-pressed="${planned}" onclick="event.stopPropagation();walkPlan('${x.barId}')">${planned?'✓ Planned':'+ Plan'}</button></div>${body}${next}</div>`;
@@ -1092,15 +1157,18 @@ function walkHm(){return BroadwayWalk.slotTime(walkSlot,BroadwayWalk.ctClock(new
 function renderWalk(){
   if(!walkData)return;
   const nowHm=BroadwayWalk.ctClock(new Date());
-  const hm=BroadwayWalk.slotTime(walkSlot,nowHm);
+  const liveNight=walkIsLive();
+  const hm=liveNight?BroadwayWalk.slotTime(walkSlot,nowHm):'10:00';
   const bars=walkData.bars||[];
   const byBar={};for(const s of walkSets)(byBar[s.bar_id]=byBar[s.bar_id]||[]).push(s);
   const F=BroadwayWalk.filterBars(bars,byBar,hm,walkFilter);
   const L=BroadwayWalk.layout(bars.filter(b=>F.ids.has(b.barId)));
   let liveBands=0,liveBars=0;
-  for(const b of bars){const st=BroadwayWalk.barStatus(byBar[b.barId]||[],hm);if(st.live.length){liveBars++;liveBands+=st.live.length;}}
+  for(const b of bars){const st=BroadwayWalk.barStatus(byBar[b.barId]||[],hm,{live:liveNight});if(st.live.length){liveBars++;liveBands+=st.live.length;}}
   const at=walkSlot==='now'?'right now':'at '+TimeFmt.formatTime(hm);
-  const col=(list)=>list.length?list.map(x=>walkCard(x,hm,false)).join(''):'<div class="walk-empty">—</div>';
+  const sub=$('#walkSub');
+  if(sub)sub.textContent=liveNight?'River to 5th, who is on stage right now, block by block':'River to 5th, block by block for this day';
+  const col=(list)=>list.length?list.map(x=>walkCard(x,hm,false)).join(''):'<div class="walk-empty">No bars</div>';
   const blocks=L.blocks.map(b=>`<div class="walk-block"><div class="walk-ave"><span>${esc(b.label)}</span>${b.sub?`<em>${esc(b.sub)}</em>`:''}</div>
     <div class="walk-grid"><div class="walk-col">${col(b.north)}</div><div class="walk-col">${col(b.south)}</div></div></div>`).join('');
   const near=L.nearby.bars.length?`<div class="walk-block"><div class="walk-ave"><span>${esc(L.nearby.label)}</span><em>${esc(L.nearby.sub)}</em></div>
@@ -1116,20 +1184,31 @@ function renderWalk(){
   }
   const empty=walkFilter!=='all'&&F.mode==='none'?`<div class="walk-none"><b>No ${what} sets posted tonight yet.</b><br>Check back soon, or <button type="button" onclick="setWalkFilter('all')">see every bar</button>.</div>`:'';
   $('#street').innerHTML=`<div class="walk">
-    <div class="walk-top"><span class="walk-clock${walkSlot==='now'?'':' ahead'}" id="walkClock"><span class="pulse"></span>${esc(BroadwayWalk.slotBadge(walkSlot,nowHm))}</span>
-    <span class="walk-count"><b>${liveBands} band${liveBands===1?'':'s'}</b> on stage at ${liveBars} bar${liveBars===1?'':'s'} ${walkSlot==='now'?'':esc(at)}</span></div>
-    <div class="walk-pills" role="group" aria-label="Time of night">${slotPills}</div>
+    <div class="walk-top"><span class="walk-clock${liveNight&&walkSlot==='now'?'':' ahead'}" id="walkClock">${liveNight?'<span class="pulse"></span>':''}${esc(liveNight?BroadwayWalk.slotBadge(walkSlot,nowHm):(nightStamp(walkDate)||'LINEUP'))}</span>
+    <span class="walk-count">${liveNight?`<b>${liveBands} band${liveBands===1?'':'s'}</b> on stage at ${liveBars} bar${liveBars===1?'':'s'} ${walkSlot==='now'?'':esc(at)}`:'No sets are live right now on this day'}</span></div>
+    ${liveNight?`<div class="walk-pills" role="group" aria-label="Time of night">${slotPills}</div>`:''}
     <div class="walk-pills" role="group" aria-label="Filter">${filterPills}</div>
     ${note?`<div class="walk-filter-note" id="walkFilterNote">${note}</div>`:''}
     <div class="walk-sides"><div>North Side<small>Ryman side · even #s</small></div><div>South Side<small>Arena side · odd #s</small></div></div>
     ${empty}${blocks}${near}</div>`;
 }
 async function street(){
-  const [d,lu]=await Promise.all([j('/api/street'),j('/api/lineup?date=today').catch(()=>({sets:[]}))]);
+  const date=viewedNightDate()||lineupToday||'today';
+  const [d,lu]=await Promise.all([j('/api/street'),j('/api/lineup?date='+encodeURIComponent(date||'today')).catch(()=>({sets:[]}))]);
   streetCache=d;walkData=d;walkSets=(lu&&lu.sets)||[];
+  walkClosed=new Set((lu&&lu.closedBars)||[]);
+  walkDate=(lu&&lu.date)||d.date||'';
   renderWalk();
 }
-setInterval(()=>{if(walkSlot==='now')renderWalk();},30000);
+function tickCountdowns(){
+  const hm=BroadwayWalk.ctClock(new Date());
+  document.querySelectorAll('[data-left-end]').forEach(el=>{
+    const left=BroadwayWalk.timeLeft({set_start:el.getAttribute('data-left-start'),set_end:el.getAttribute('data-left-end')},hm);
+    if(left)el.textContent=left;
+  });
+  if(walkSlot==='now'&&walkIsLive())renderWalk();
+}
+setInterval(tickCountdowns,30000);
 
 // ---- My Broadway Night share card (client-side canvas PNG) ----
 function nightStops(){
@@ -1480,7 +1559,9 @@ function renderBlockScreen(){
   $('#blockTitle').textContent=spec.label;
   $('#blockCount').textContent=sets.length+' '+(sets.length===1?'act':'acts');
   $('#blockRange').textContent=spec.detail;
-  $('#blockList').innerHTML=sets.length?sets.map(s=>setCard(s,{showBar:true,hideSocial:true,pick:true,pickDate:(lineupPayload&&lineupPayload.date)||s.date})).join(''):'<div class="card muted">'+esc(LineupFilter.COPY.empty)+'</div>';
+  const liveNight=NowView.isLiveNight((lineupPayload&&lineupPayload.date)||'',lineupToday||'');
+  const hm=BroadwayWalk.ctClock();
+  $('#blockList').innerHTML=sets.length?sets.map(s=>setCard(withFloor(s,lastLineupActs),{showBar:true,hideSocial:true,pick:true,pickDate:(lineupPayload&&lineupPayload.date)||s.date,now:liveNight&&setPhase(s,hm)==='now',hm})).join(''):'<div class="card muted">'+esc(LineupFilter.COPY.empty)+'</div>';
 }
 function showTimeBlock(key){
   openBlockKey=key;
@@ -1507,6 +1588,7 @@ function applyLineupFilter(next){
   renderLineupControls();
   writeLineupUrl();
   nowPlaying();
+  street();
   const date=lineupFilter.date||lineupToday;
   if(!lineupPayload||lineupPayload.date!==date)lineup(date);
   else {renderLineupSets();renderNightPlanBar();nowPlaying();}
@@ -1616,18 +1698,24 @@ function engagedIgLink(s,opt){
 function setNote(s){const n=String(s&&s.note||'').trim();return n?`<div class="set-note">${esc(n)}</div>`:'';}
 function setCard(s,opt){
   opt=opt||{};
-  const floor=opt.hideStage?'':walkStage(stageOf(s)||s.stage);
+  const floor=opt.hideStage?'':(stageOf(s)||s.stage||'');
   const barName=opt.showBar?(s.bar||''):'';
-  const where=[barName,floor].filter(Boolean).join(' · ');
   const id=s.bar_id||s.barId||'';
   const open=opt.openBar&&id?` role="link" tabindex="0" onclick="openBar('${jsStr(id)}')"`:'';
   const who=opt.who||bandName(s);
   const pick=opt.pick?nightPickBtn(s,opt.pickDate):'';
+  const hm=opt.hm||(window.BroadwayWalk?BroadwayWalk.ctClock():'');
+  const left=opt.now&&LiveBand.isLiveBand(s)&&hm?BroadwayWalk.timeLeft(s,hm):null;
+  const whereBits=[];
+  if(barName)whereBits.push(`<span>${esc(barName)}</span>`);
+  if(floor)whereBits.push(floorTag(floor));
   return `<div class="sched${opt.ended?' ended':''}${open?' tap':''}${pick?' pickable':''}"${open}>
     <div class="when"><b>${esc(showTime(s.set_start))}</b>${s.set_end?`<span>to ${esc(showTime(s.set_end))}</span>`:''}</div>
     <div class="sched-main">
       <div class="who">${opt.now&&LiveBand.isLiveBand(s)?`<span class="set-live">${onNowPill()}</span> `:''}${who}${engagedIgLink(s,opt)?`<div>${engagedIgLink(s,opt)}</div>`:''}${setNote(s)}</div>
-      ${where?`<div class="where">${esc(where)}</div>`:''}
+      ${whereBits.length?`<div class="where">${whereBits.join('')}</div>`:''}
+      ${left?`<div class="set-left" data-left-start="${esc(s.set_start)}" data-left-end="${esc(s.set_end||'')}">${esc(left)}</div>`:''}
+      ${opt.upNext?upNextLine(opt.upNext):''}
       ${opt.hideSocial?'':setActions(s)}
     </div>
     ${pick}
@@ -1677,8 +1765,9 @@ async function renderBar(id){
   }
   const nextNamed=onTba&&isTba(onTba)?sets.filter(s=>LiveBand.isLiveBand(s)&&(nightMin(s.set_start)||0)>(nightMin(onTba.set_start)||0)).sort(byStart)[0]:null;
   const setsHtml=barSetsHtml(sets,hm,id);
+  const closedEmpty=b.closedTonight&&!sets.length;
   $('#barDetail').innerHTML=`
-    ${onNowBlock(onNamed.length?onNamed:(onTba?[onTba]:[]),nextNamed)}
+    ${closedEmpty?'<div class="card muted">Closed tonight</div>':onNowBlock(onNamed.length?onNamed:(onTba?[onTba]:[]),nextNamed,sets,hm)}
     <div class="card ${b.sponsored?'spon':''}">
       ${(b.barOfTheWeek||b.sponsored)?`<div class="badge-row">${b.barOfTheWeek?'<span class="badge">Featured Bar</span>':''}${b.sponsored?'<span class="badge">Sponsored</span>':''}</div>`:''}
       ${b.barOfTheWeek&&b.barOfTheWeek.blurb?`<div class="week-blurb">${esc(b.barOfTheWeek.blurb)}</div>`:''}
@@ -1697,7 +1786,7 @@ async function renderBar(id){
       ${b.barOfTheWeek&&b.barOfTheWeek.website?`<a class="visit-btn" data-out="website" data-bar="${esc(id)}" href="${esc(b.barOfTheWeek.website)}" target="_blank" rel="noopener">Visit their website</a>`:''}
     </div>
     <h2>TONIGHT’S SETS</h2>
-    ${setsHtml}
+    ${closedEmpty?'':setsHtml}
     ${upcomingDaysHtml(b.upcomingDays,id)}
     ${signupFormHtml('signupCardBar')}`;
 }
@@ -1708,13 +1797,15 @@ function splitSets(sets,hm){
   groups.now.sort(byStart);groups.upcoming.sort(byStart);groups.ended.sort(byStart);
   return groups;
 }
-function onNowBlock(list,nextNamed){
+function onNowBlock(list,nextNamed,barSets,hm){
   const sets=list||[];
   if(!sets.length)return '';
   const named=sets.filter(s=>LiveBand.isLiveBand(s));
+  const barId=(named[0]||sets[0]||{}).bar_id||(named[0]||sets[0]||{}).barId||'';
+  const upNext=nextAtBar(barId,hm,barSets,true);
   if(named.length){
-    const anyStage=named.some(s=>stageOf(s));
-    const rows=named.map(s=>setCard({...s,stage:stageOf(s)||(anyStage?'Main Floor':'')},{now:true,hideSocial:true})).join('');
+    const anyStage=named.some(s=>stageOf(s))||barHasFloors(barSets);
+    const rows=named.map((s,i)=>setCard({...s,stage:stageOf(s)||(anyStage?'Main Floor':'')},{now:true,hideSocial:true,hm,upNext:i===0?upNext:null})).join('');
     return `<div class="on-now-block"><div class="sec" style="margin-top:0"><h2>PLAYING RIGHT NOW</h2></div>${rows}</div>`;
   }
   const set=sets[0];
@@ -1722,10 +1813,11 @@ function onNowBlock(list,nextNamed){
   const pill=!tba&&LiveBand.isLiveBand(set)?onNowPill():'';
   const kicker=pill?'':`<div class="on-now-kicker">Playing right now</div>`;
   const who=tba?'Live bands all day':bandName(set);
-  const next=tba&&nextNamed?`<div class="next">Next listed: <b>${esc(nextNamed.band)}</b> · ${withStage(esc(showRange(nextNamed.set_start,nextNamed.set_end)),nextNamed.stage)}</div>`:'';
+  const next=tba&&nextNamed?upNextLine({band:nextNamed.band,time:showTime(nextNamed.set_start),stage:nextNamed.stage,set_start:nextNamed.set_start}):upNextLine(upNext);
   const sched=!tba&&set.engaged?'<div class="next">On the schedule right now</div>':'';
-  const stageNote=stageOf(set)?`<span class="on-now-stage"> · ${esc(walkStage(stageOf(set)))}</span>`:'';
-  return `<div class="on-now"><div class="on-now-top">${kicker}${pill}</div><div class="who${tba?'':' namey'}">${who}</div><div class="when">${esc(showRange(set.set_start,set.set_end))}${stageNote}</div>${engagedIgLink(set,{hideSocial:true})}${sched}${next}</div>`;
+  const stageNote=stageOf(set)?floorTag(stageOf(set)):'';
+  const left=hm&&!tba?BroadwayWalk.timeLeft(set,hm):null;
+  return `<div class="on-now"><div class="on-now-top">${kicker}${pill}${stageNote}</div><div class="who${tba?'':' namey'}">${who}</div><div class="when">${esc(showRange(set.set_start,set.set_end))}</div>${left?`<div class="set-left" data-left-start="${esc(set.set_start)}" data-left-end="${esc(set.set_end||'')}">${esc(left)}</div>`:''}${engagedIgLink(set,{hideSocial:true})}${sched}${next}</div>`;
 }
 function barSetsHtml(sets,hm,id){
   if(!sets.length)return '<div class="card muted">No sets listed tonight.</div>';
@@ -1733,7 +1825,7 @@ function barSetsHtml(sets,hm,id){
   const heads=stageHeadsOn(groups);
   return groups.map(g=>{
     const split=splitSets(g.sets,hm);
-    const cards=list=>list.map(s=>setCard(s,{now:split.now.includes(s),ended:split.ended.includes(s),hideStage:heads})).join('');
+    const cards=list=>list.map(s=>setCard(s,{now:!!hm&&split.now.includes(s),ended:split.ended.includes(s),hideStage:heads,hm})).join('');
     const coming=cards(split.now.concat(split.upcoming));
     const earlier=split.ended.length?`<details class="earlier"${coming?'':' open'}><summary>Earlier tonight</summary>${cards(split.ended)}</details>`:'';
     return stageHead(g.name,heads)+(coming||'<div class="card muted">No sets still to come.</div>')+earlier;
@@ -1821,7 +1913,8 @@ async function runSearch(){
         <div class="set-main">
           <div class="set-band">${NowView.setIsLive(d.date||searchDate,lineupToday||d.today||'',m.live)&&LiveBand.isLiveBand(m)?`<div class="set-live">${onNowPill()}</div>`:''}${esc(m.band)}${engagedIgLink(m)?`<div>${engagedIgLink(m)}</div>`:''}</div>
           ${setNote(m)}
-          <div class="muted">${esc(m.bar)}${m.stage?` · ${esc(m.stage)}`:''} · ${esc(m.address)}</div>
+          <div class="muted where">${esc(m.bar)}${m.stage?floorTag(m.stage):''}<span>${esc(m.address)}</span></div>
+          ${NowView.setIsLive(d.date||searchDate,lineupToday||d.today||'',m.live)&&LiveBand.isLiveBand(m)&&BroadwayWalk.timeLeft(m,BroadwayWalk.ctClock())?`<div class="set-left" data-left-start="${esc(m.set_start)}" data-left-end="${esc(m.set_end||'')}">${esc(BroadwayWalk.timeLeft(m,BroadwayWalk.ctClock()))}</div>`:''}
         </div>
         <span class="time-pill">${esc(showRange(m.set_start,m.set_end))}</span>
       </div>
