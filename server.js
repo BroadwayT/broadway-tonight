@@ -234,7 +234,7 @@ app.get('/api/lineup',(req,res)=>{const date=(!req.query.date||req.query.date===
  const rows=orderLineup(db.prepare(`SELECT s.*,b.name bar,bd.name band FROM sets s JOIN bars b ON b.id=s.bar_id JOIN bands bd ON bd.id=s.band_id WHERE s.date=? ORDER BY b.name,s.set_start`).all(date));
  const mine=new Set(db.prepare('SELECT set_id FROM ratings WHERE device_id=?').all(req.deviceId).map(r=>r.set_id));
  const span=lineupSpan();
- res.json({date,today:span.today,through:span.through,bars:span.bars,sets:tagEngaged(TIPS.decorate(hideNonBands(rows.map(r=>({...r,ratedByMe:mine.has(r.id)})))))});});
+ res.json({date,today:span.today,through:span.through,bars:span.bars,closedBars:span.bars.filter(b=>L.closedTonight(b.id,date)).map(b=>b.id),sets:tagEngaged(TIPS.decorate(hideNonBands(rows.map(r=>({...r,ratedByMe:mine.has(r.id)})))))});});
 const VIBES=new Set(['loud','chill','packed','dancing','tipsy']);
 function vibesForBars(barIds,windowH){
  const now=Date.now();const ids=barIds.length?barIds:[''];
@@ -280,7 +280,7 @@ app.get('/api/bars/:id',(req,res)=>{const id=req.params.id;const bar=db.prepare(
  const sponsored=!!db.prepare('SELECT 1 FROM sponsors WHERE bar_id=? AND day=?').get(id,date);
  const weekPick=publicPicks().barOfTheWeek;
  const weekBadge=weekPick&&weekPick.barId===id?{blurb:weekPick.blurb,history:weekPick.history,handle:weekPick.handle,website:weekPick.website}:null;
- res.json({...bar,date,ctTime:ctHM(),sponsored,barOfTheWeek:weekBadge,tonight,week:S.week().find(x=>x.barId===id)||null,vibes:(vibesForBars([id],6)[id]||[]),sets:tagEngaged(TIPS.decorate(hideNonBands(sets))),upcomingDays:upcomingDaysForBar(id,date)});});
+ res.json({...bar,date,ctTime:ctHM(),closedTonight:L.closedTonight(id,date),sponsored,barOfTheWeek:weekBadge,tonight,week:S.week().find(x=>x.barId===id)||null,vibes:(vibesForBars([id],6)[id]||[]),sets:tagEngaged(TIPS.decorate(hideNonBands(sets))),upcomingDays:upcomingDaysForBar(id,date)});});
 
 
 // ---- competitive: now / street / pulse / search ----
@@ -345,7 +345,8 @@ app.get('/api/street',(req,res)=>{
       score:t&&t.visible?t.score:null,n:t?t.n:0,visible:!!(t&&t.visible),
       vibes:vs.map(v=>v.vibe),pulse,ratingsLast6h:counts[b.id]||0,
       nowPlaying:now?(()=>{const d=TIPS.decorate([now])[0];return {band:d.band,set_start:d.set_start,set_end:d.set_end,stage:stageOf(d)||null,engaged:ENG.isEngaged(d)};})():null,
-      lastCall:lc
+      lastCall:lc,
+      closed:L.closedTonight(b.id,date)
     };
   });
   res.json({date,ctTime:hm,bars:list});

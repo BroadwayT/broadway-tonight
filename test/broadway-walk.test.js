@@ -43,7 +43,7 @@ test('bar status shows every stage on now, time left, and the next named set', (
   assert.equal(st.state, 'live');
   assert.deepEqual(st.live.map(a => [a.band, a.stage, a.left]), [['Main Band', null, '2h 40m left'], ['Roof Band', 'Rooftop', '45m left']]);
   assert.equal(st.live[1].engaged, true);
-  assert.equal(st.next.label, 'Next 10 PM: Diego Latorre');
+  assert.equal(st.next.label, 'Up next: Diego Latorre · 10 PM');
   const late = BW.barStatus(sets, '01:00');
   assert.deepEqual(late.live.map(a => a.left), ['1h left']);
   assert.equal(late.next, null);
@@ -55,7 +55,7 @@ test('placeholder-only bars read as live music, not an empty wall', () => {
     { band: 'Late Act', set_start: '22:00', set_end: '02:00', stage: 'Upstairs' }
   ], '19:20');
   assert.equal(st.state, 'music');
-  assert.equal(st.next.label, 'Next 10 PM: Late Act');
+  assert.equal(st.next.label, 'Up next: Late Act · 10 PM · Upstairs');
   assert.equal(BW.barStatus([{ band: 'A', set_start: '11:00', set_end: '14:00' }], '19:20').state, 'done');
   assert.equal(BW.barStatus([], '19:20').state, 'none');
   assert.equal(BW.barStatus([{ band: 'A', set_start: '21:00', set_end: '23:00' }], '19:20').state, 'later');
@@ -126,6 +126,50 @@ test('Artist Confirmed badge: engaged or artist-sourced manual sets, never TBA o
   assert.deepEqual(rows.map(r => r.artistConfirmed), [true, false, false, true]);
 });
 
+test('time left, midnight crossing, Up next, TBA, closed, and future dates', () => {
+  assert.equal(BW.timeLeft({ set_start: '18:00', set_end: '22:00' }, '21:15'), '45m left');
+  assert.equal(BW.timeLeft({ set_start: '18:00', set_end: '22:00' }, '20:40'), '1h 20m left');
+  assert.equal(BW.timeLeft({ set_start: '22:00', set_end: '02:00' }, '00:40'), '1h 20m left');
+  assert.equal(BW.timeLeft({ set_start: '22:00', set_end: '02:00' }, '21:00'), null);
+  assert.equal(BW.leftText(45), '45m left');
+  assert.equal(BW.leftText(80), '1h 20m left');
+
+  const overnight = BW.barStatus([
+    { band: 'Late Show', set_start: '22:00', set_end: '02:00', stage: 'Rooftop' },
+    { band: 'After Hours', set_start: '02:00', set_end: '03:00' }
+  ], '01:00');
+  assert.equal(overnight.live[0].left, '1h left');
+  assert.equal(overnight.next.label, 'Up next: After Hours · 2 AM');
+  assert.equal(overnight.next.band, 'After Hours');
+  assert.equal(overnight.next.time, '2 AM');
+
+  const rooftopNext = BW.barStatus([
+    { band: 'Main Band', set_start: '18:00', set_end: '22:00' },
+    { band: 'Roof Band', set_start: '22:00', set_end: '02:00', stage: 'Rooftop Stage' }
+  ], '19:20');
+  assert.equal(rooftopNext.next.label, 'Up next: Roof Band · 10 PM · Rooftop Stage');
+  assert.equal(BW.upNextLabel(rooftopNext.next), rooftopNext.next.label);
+
+  const tba = BW.barStatus([
+    { band: 'Live bands all day', band_id: 'tba', set_start: '10:00', set_end: '02:00' },
+    { band: 'Late Act', set_start: '22:00', set_end: '02:00', stage: '3rd Floor' }
+  ], '19:20');
+  assert.equal(tba.state, 'music');
+  assert.equal(tba.live.length, 0);
+  assert.equal(tba.next.label, 'Up next: Late Act · 10 PM · 3rd Floor');
+
+  assert.equal(BW.barStatus([], '19:20', { closed: true }).state, 'closed');
+  assert.equal(BW.barStatus([], '19:20').state, 'none');
+
+  const future = BW.barStatus([
+    { band: 'Main Band', set_start: '18:00', set_end: '22:00' },
+    { band: 'Late Show', set_start: '22:00', set_end: '02:00' }
+  ], '19:20', { live: false });
+  assert.equal(future.live.length, 0);
+  assert.equal(future.state, 'later');
+  assert.equal(future.next.band, 'Main Band');
+});
+
 test('night card stop: set on at the slot, else next, else last named set', () => {
   const sets = [{ band: 'Day Act', set_start: '14:00', set_end: '18:00' }, { band: 'Night Act', set_start: '22:00', set_end: '02:00', stage: 'Rooftop' }];
   assert.equal(BW.planStop(sets, '15:00').band, 'Day Act');
@@ -133,4 +177,31 @@ test('night card stop: set on at the slot, else next, else last named set', () =
   assert.equal(BW.planStop(sets, '23:00').stage, 'Rooftop');
   assert.equal(BW.planStop([{ band: 'Day Act', set_start: '14:00', set_end: '18:00' }], '20:00').band, 'Day Act');
   assert.equal(BW.planStop([], '20:00'), null);
+});
+
+test('cards render floor pills, live time left, and Up next without bangs or em dashes', () => {
+  const fs = require('fs');
+  const path = require('path');
+  const html = fs.readFileSync(path.join(__dirname, '..', 'public', 'index.html'), 'utf8');
+  const walk = html.slice(html.indexOf('function walkCard'), html.indexOf('function walkPlan'));
+  assert.match(walk, /floorTag/);
+  assert.match(walk, /walk-left/);
+  assert.match(walk, /upNextLine\(st\.next\)/);
+  assert.match(walk, /Closed tonight/);
+  assert.match(walk, /walkIsLive/);
+  assert.match(html, /No sets are live right now on this day/);
+  assert.match(html, /Up next:/);
+  assert.match(html, /function floorTag/);
+  assert.match(html, /class="floor-tag walk-tag"/);
+  const card = html.slice(html.indexOf('function setCard'), html.indexOf('const TIPMAP'));
+  assert.match(card, /floorTag\(floor\)/);
+  assert.match(card, /set-left/);
+  assert.match(card, /upNextLine\(opt\.upNext\)/);
+  assert.match(html, /data-left-end/);
+  assert.match(html, /tickCountdowns/);
+  for (const phrase of ['Up next:', 'Closed tonight', 'Main Floor', 'No bars']) {
+    assert.equal(phrase.includes('!'), false, phrase);
+    assert.equal(phrase.includes('\u2014'), false, phrase);
+    assert.equal(html.includes(phrase), true, phrase);
+  }
 });

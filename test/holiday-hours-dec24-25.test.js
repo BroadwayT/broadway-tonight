@@ -206,6 +206,14 @@ test('GET /api/lineup returns the Dec 24-25 holiday updates', async () => {
   }
 });
 
+test('all-day Christmas closures are marked closed tonight, partial closures are not', () => {
+  assert.equal(L.closedTonight('tootsies', '2026-12-25'), true);
+  assert.equal(L.closedTonight('rippys', '2026-12-25'), true);
+  assert.equal(L.closedTonight('roberts', '2026-12-25'), false);
+  assert.equal(L.closedTonight('goodnight', '2026-12-25'), false);
+  assert.equal(L.closedTonight('boogiebar', '2026-12-25'), false);
+});
+
 test.after(() => {
   try { fs.unlinkSync(process.env.DB_PATH); } catch (e) {}
   try { fs.unlinkSync(process.env.DB_PATH + '-wal'); } catch (e) {}
