@@ -52018,15 +52018,6 @@
   {
     "date": "2026-12-26",
     "bar": "boogiebar",
-    "band": "Hailey Dawn",
-    "start": "17:00",
-    "end": "21:00",
-    "stage": "3rd Floor",
-    "source": "Hank Williams Jr.'s Boogie Bar official JamJuice feed embedded on https://www.hanksnash.com/live-music (https://jamjuice.com/api/embed/organizations/69c2cfb8c12fc93411dfbda9/bookings), Sat Dec 26 3rd Floor Solo 5:00-9:00 PM CT; seen Dec 20, 2026"
-  },
-  {
-    "date": "2026-12-26",
-    "bar": "boogiebar",
     "band": "Dan Burnell Band",
     "start": "18:00",
     "end": "22:00",
@@ -53356,15 +53347,6 @@
    "end": "02:00",
    "stage": null,
    "source": "Garth Brooks' Friends in Low Places official schedule https://friendsbarnashville.com/events (site's own schedule data https://friendsbarnashville.com/api/schedule), 12/27/26 Honky Tonk 10 pm - 2 am CT Frankie Moody; seen Dec 21, 2026"
-  },
-  {
-   "date": "2026-12-27",
-   "bar": "goodnight",
-   "band": "Maggie Baker",
-   "start": "14:30",
-   "end": "18:00",
-   "stage": null,
-   "source": "Jelly Roll's Goodnight Nashville official calendar (embedded Strumn public feed, https://api.strumn.com/api/v1/public/events?venueId=125), Sun Dec 27 14:30-18:00 Afternoon Full Band Set Maggie Baker; seen Dec 21, 2026"
   },
   {
    "date": "2026-12-27",
@@ -55916,11 +55898,11 @@
   {
    "date": "2026-12-26",
    "bar": "dochollidays",
-   "band": "Peyton Winstead",
+   "band": "Peyton King",
    "start": "22:00",
    "end": "02:00",
    "stage": null,
-   "source": "Doc Holliday's own Instagram Story @dochollidayssaloon MUSIC LINEUP frame, seen signed in Dec 22, 2026 morning. End time is the story's own range. Morning lineup check, seen Dec 22, 2026."
+   "source": "Doc Holliday's own Instagram Story @dochollidayssaloon MUSIC LINEUP frame, seen signed in Dec 26, 2026 morning. DEC 26 SAT 10-2AM: PEYTON KING. Replaces Peyton Winstead from the same account's Dec 22 story. End time is the story's own range."
   },
   {
    "date": "2026-12-27",
@@ -58501,6 +58483,504 @@
    "start": "22:30",
    "end": "01:00",
    "source": "Category 10 Nashville calendar widget https://www.category10.com/nashville/calendar/, seen Dec 25, 2026 morning: Thu Dec 31 Matt Ferranti 10:30 PM - 1:00 AM"
+  },
+  {
+   "date": "2026-12-26",
+   "bar": "boogiebar",
+   "band": "Dean Batten",
+   "start": "17:00",
+   "end": "21:00",
+   "stage": "3rd Floor",
+   "source": "Hank Williams Jr.'s Boogie Bar official JamJuice feed embedded on https://www.hanksnash.com/live-music (https://jamjuice.com/api/embed/organizations/69c2cfb8c12fc93411dfbda9/bookings), Sat Dec 26 3rd Floor Solo Dean Batten 5:00-9:00 PM CT; seen Dec 26, 2026 morning. Replaces Hailey Dawn in that 3rd Floor slot."
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "luckybastard",
+   "band": "Joyful Noise",
+   "start": "10:00",
+   "end": "14:00",
+   "source": "Lucky Bastard Saloon own live-bands page https://www.luckybastardsaloon.com/live-bands, 'Joyful Noise, Thu, Dec 31, 10:00 am - 2:00 pm'; seen Dec 26, 2026 morning."
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "olered",
+   "band": "Aliyah Good",
+   "start": "11:00",
+   "end": "14:30",
+   "source": "Ole Red Nashville calendar widget (https://olered.com/nashville/live-music/, admin-ajax olered_get_calendar) for 1/1/2027, seen Dec 26, 2026 morning: Ole Red Nashville - Aliyah Good 11:00 AM - 2:30 PM"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "olered",
+   "band": "Andrew Marshall",
+   "start": "11:00",
+   "end": "14:00",
+   "source": "Ole Red Nashville calendar widget (https://olered.com/nashville/live-music/, admin-ajax olered_get_calendar) for 1/1/2027, seen Dec 26, 2026 morning: Ole Red Nashville - Andrew Marshall 11:00 AM - 2:00 PM"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "olered",
+   "band": "The Huffer Brothers",
+   "start": "14:00",
+   "end": "18:00",
+   "source": "Ole Red Nashville calendar widget (https://olered.com/nashville/live-music/, admin-ajax olered_get_calendar) for 1/1/2027, seen Dec 26, 2026 morning: Ole Red Nashville - The Huffer Brothers 2:00 PM - 6:00 PM"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "olered",
+   "band": "Mitch Clark",
+   "start": "14:30",
+   "end": "17:30",
+   "source": "Ole Red Nashville calendar widget (https://olered.com/nashville/live-music/, admin-ajax olered_get_calendar) for 1/1/2027, seen Dec 26, 2026 morning: Ole Red Nashville - Mitch Clark 2:30 PM - 5:30 PM"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "olered",
+   "band": "Trevor Panarello",
+   "start": "17:30",
+   "end": "20:30",
+   "source": "Ole Red Nashville calendar widget (https://olered.com/nashville/live-music/, admin-ajax olered_get_calendar) for 1/1/2027, seen Dec 26, 2026 morning: Ole Red Nashville - Trevor Panarello 5:30 PM - 8:30 PM"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "olered",
+   "band": "Hudson Valley",
+   "start": "18:00",
+   "end": "22:00",
+   "source": "Ole Red Nashville calendar widget (https://olered.com/nashville/live-music/, admin-ajax olered_get_calendar) for 1/1/2027, seen Dec 26, 2026 morning: Ole Red Nashville - Hudson Valley 6:00 PM - 10:00 PM"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "olered",
+   "band": "The Overall Protocol",
+   "start": "22:00",
+   "end": "02:00",
+   "source": "Ole Red Nashville calendar widget (https://olered.com/nashville/live-music/, admin-ajax olered_get_calendar) for 1/1/2027, seen Dec 26, 2026 morning: Ole Red Nashville - The Overall Protocol 10:00 PM - 2:00 AM"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "wildhorse",
+   "band": "J.P. Burr",
+   "start": "11:00",
+   "end": "14:15",
+   "source": "Category 10 Nashville calendar widget https://www.category10.com/nashville/calendar/ for 1/1/2027, seen Dec 26, 2026 morning: J.P. Burr 11:00 AM - 2:15 PM"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "wildhorse",
+   "band": "Brandon Whitley",
+   "start": "11:00",
+   "end": "13:45",
+   "source": "Category 10 Nashville calendar widget https://www.category10.com/nashville/calendar/ for 1/1/2027, seen Dec 26, 2026 morning: Brandon Whitley 11:00 AM - 1:45 PM"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "wildhorse",
+   "band": "Charity Bowden",
+   "start": "14:15",
+   "end": "17:45",
+   "source": "Category 10 Nashville calendar widget https://www.category10.com/nashville/calendar/ for 1/1/2027, seen Dec 26, 2026 morning: Charity Bowden 2:15 PM - 5:45 PM"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "wildhorse",
+   "band": "Johnny Widner",
+   "start": "14:45",
+   "end": "18:30",
+   "source": "Category 10 Nashville calendar widget https://www.category10.com/nashville/calendar/ for 1/1/2027, seen Dec 26, 2026 morning: Johnny Widner 2:45 PM - 6:30 PM"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "wildhorse",
+   "band": "Three Lane",
+   "start": "18:15",
+   "end": "21:45",
+   "source": "Category 10 Nashville calendar widget https://www.category10.com/nashville/calendar/ for 1/1/2027, seen Dec 26, 2026 morning: Three Lane 6:15 PM - 9:45 PM"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "wildhorse",
+   "band": "Ben Chase",
+   "start": "19:00",
+   "end": "22:00",
+   "source": "Category 10 Nashville calendar widget https://www.category10.com/nashville/calendar/ for 1/1/2027, seen Dec 26, 2026 morning: Ben Chase 7:00 PM - 10:00 PM"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "wildhorse",
+   "band": "Mike Riley",
+   "start": "22:00",
+   "end": "01:00",
+   "source": "Category 10 Nashville calendar widget https://www.category10.com/nashville/calendar/ for 1/1/2027, seen Dec 26, 2026 morning: Mike Riley 10:00 PM - 1:00 AM"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "wildhorse",
+   "band": "MANIAC",
+   "start": "22:30",
+   "end": "01:00",
+   "source": "Category 10 Nashville calendar widget https://www.category10.com/nashville/calendar/ for 1/1/2027, seen Dec 26, 2026 morning: MANIAC 10:30 PM - 1:00 AM"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "acme",
+   "band": "The Cowpokes",
+   "start": "12:00",
+   "end": "16:00",
+   "source": "Acme Feed & Seed own calendar https://www.acmefeedandseed.com/calendar?format=json&month=01-2027, 'Country Club Day ft. The Cowpokes' 12:00-16:00; seen Dec 26, 2026 morning."
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "boogiebar",
+   "band": "Hailey Dawn",
+   "start": "10:00",
+   "end": "14:00",
+   "source": "Hank Williams Jr.'s Boogie Bar official JamJuice feed embedded on https://www.hanksnash.com/live-music (https://jamjuice.com/api/embed/organizations/69c2cfb8c12fc93411dfbda9/bookings), seen Dec 26, 2026 morning: Fri Jan 1 main stage Band Hailey Dawn 10:00-14:00"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "boogiebar",
+   "band": "Dalton Black",
+   "start": "12:00",
+   "end": "16:00",
+   "stage": "Rooftop",
+   "source": "Hank Williams Jr.'s Boogie Bar official JamJuice feed embedded on https://www.hanksnash.com/live-music (https://jamjuice.com/api/embed/organizations/69c2cfb8c12fc93411dfbda9/bookings), seen Dec 26, 2026 morning: Fri Jan 1 Rooftop Stage Solo Dalton Black 12:00-16:00"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "boogiebar",
+   "band": "Lexie Rut",
+   "start": "13:00",
+   "end": "17:00",
+   "stage": "3rd Floor",
+   "source": "Hank Williams Jr.'s Boogie Bar official JamJuice feed embedded on https://www.hanksnash.com/live-music (https://jamjuice.com/api/embed/organizations/69c2cfb8c12fc93411dfbda9/bookings), seen Dec 26, 2026 morning: Fri Jan 1 3rd Floor Solo Lexie Rut 13:00-17:00"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "boogiebar",
+   "band": "Donny Lee",
+   "start": "18:00",
+   "end": "22:00",
+   "source": "Hank Williams Jr.'s Boogie Bar official JamJuice feed embedded on https://www.hanksnash.com/live-music (https://jamjuice.com/api/embed/organizations/69c2cfb8c12fc93411dfbda9/bookings), seen Dec 26, 2026 morning: Fri Jan 1 main stage Band Donny Lee 18:00-22:00. Donny Lee's own shows page says 6:30 PM; bar time kept."
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "jbjs",
+   "band": "Brandon Roberts",
+   "start": "10:00",
+   "end": "14:00",
+   "source": "JBJ's Nashville official JamJuice feed (https://jamjuice.com/api/embed/organizations/69d54190c06349ba162ae753/bookings), seen Dec 26, 2026 morning: Fri Jan 1 Main Stage Brandon Roberts 10:00-14:00"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "jbjs",
+   "band": "Paul Juneau",
+   "start": "12:00",
+   "end": "16:00",
+   "stage": "Rooftop",
+   "source": "JBJ's Nashville official JamJuice feed (https://jamjuice.com/api/embed/organizations/69d54190c06349ba162ae753/bookings), seen Dec 26, 2026 morning: Fri Jan 1 Roof Top stage Solo Paul Juneau 12:00-16:00"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "jbjs",
+   "band": "The Other'd (Colby Deitz)",
+   "start": "14:00",
+   "end": "18:00",
+   "source": "JBJ's Nashville official JamJuice feed (https://jamjuice.com/api/embed/organizations/69d54190c06349ba162ae753/bookings), seen Dec 26, 2026 morning: Fri Jan 1 Main Stage Band The Other'd (Colby Deitz) 14:00-18:00"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "jbjs",
+   "band": "Hailey Dawn",
+   "start": "16:00",
+   "end": "20:00",
+   "stage": "Rooftop",
+   "source": "JBJ's Nashville official JamJuice feed (https://jamjuice.com/api/embed/organizations/69d54190c06349ba162ae753/bookings), seen Dec 26, 2026 morning: Fri Jan 1 Roof Top stage Band Hailey Dawn 16:00-20:00"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "jbjs",
+   "band": "The Future Legends",
+   "start": "18:00",
+   "end": "22:00",
+   "source": "JBJ's Nashville official JamJuice feed (https://jamjuice.com/api/embed/organizations/69d54190c06349ba162ae753/bookings), seen Dec 26, 2026 morning: Fri Jan 1 Main Stage Band The Future Legends 18:00-22:00"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "jbjs",
+   "band": "Hand Over Face",
+   "start": "22:00",
+   "end": "02:30",
+   "source": "JBJ's Nashville official JamJuice feed (https://jamjuice.com/api/embed/organizations/69d54190c06349ba162ae753/bookings), seen Dec 26, 2026 morning: Fri Jan 1 Main Stage Band Hand Over Face 22:00-02:30"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "legends",
+   "band": "The Taylors",
+   "start": "10:00",
+   "end": "14:15",
+   "source": "Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get, Legends Corner, seen Dec 26, 2026 morning: 10:00-14:15 The Taylors"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "legends",
+   "band": "Blaine Bunting",
+   "start": "14:45",
+   "end": "18:15",
+   "source": "Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get, Legends Corner, seen Dec 26, 2026 morning: 14:45-18:15 Blaine Bunting"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "legends",
+   "band": "Jered Ames",
+   "start": "18:45",
+   "end": "22:15",
+   "source": "Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get, Legends Corner, seen Dec 26, 2026 morning: 18:45-22:15 Jered Ames"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "legends",
+   "band": "Mike Coll",
+   "start": "22:45",
+   "end": "02:30",
+   "source": "Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get, Legends Corner, seen Dec 26, 2026 morning: 22:45-02:30 Mike Coll"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "goodnight",
+   "band": "Andrew Mack",
+   "start": "10:00",
+   "end": "14:00",
+   "source": "Jelly Roll's Goodnight Nashville official calendar (embedded Strumn public feed https://api.strumn.com/api/v1/public/events?venueId=125), seen Dec 26, 2026 morning: Fri Jan 1 10:00-14:00 Morning Full Band Set Andrew Mack"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "goodnight",
+   "band": "FOXHOLE FRIENDS",
+   "start": "14:30",
+   "end": "18:00",
+   "source": "Jelly Roll's Goodnight Nashville official calendar (embedded Strumn public feed https://api.strumn.com/api/v1/public/events?venueId=125), seen Dec 26, 2026 morning: Fri Jan 1 14:30-18:00 Afternoon Full Band Set FOXHOLE FRIENDS"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "goodnight",
+   "band": "The Huffer Brothers",
+   "start": "18:30",
+   "end": "22:00",
+   "source": "Jelly Roll's Goodnight Nashville official calendar (embedded Strumn public feed https://api.strumn.com/api/v1/public/events?venueId=125), seen Dec 26, 2026 morning: Fri Jan 1 18:30-22:00 Prime Time Full Band Set The Huffer Brothers"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "tinroof",
+   "band": "Alan Gamble",
+   "start": "10:00",
+   "end": "14:00",
+   "source": "Tin Roof Broadway official calendar (embedded Strumn public feed, venueId=185), seen Dec 26, 2026 morning: Fri Jan 1 10:00-14:00 Daytime Set Alan Gamble"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "tinroof",
+   "band": "Jordan Barry",
+   "start": "14:30",
+   "end": "18:00",
+   "source": "Tin Roof Broadway official calendar (embedded Strumn public feed, venueId=185), seen Dec 26, 2026 morning: Fri Jan 1 14:30-18:00 Afternoon Set Jordan Barry"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "tinroof",
+   "band": "John Pate",
+   "start": "18:30",
+   "end": "22:00",
+   "source": "Tin Roof Broadway official calendar (embedded Strumn public feed, venueId=185), seen Dec 26, 2026 morning: Fri Jan 1 18:30-22:00 Evening Set John Pate"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "tinroof",
+   "band": "Vikki Nova",
+   "start": "22:30",
+   "end": "02:30",
+   "source": "Tin Roof Broadway official calendar (embedded Strumn public feed, venueId=185), seen Dec 26, 2026 morning: Fri Jan 1 22:30-02:30 Late Night Set Vikki Nova"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "whiskeyrow",
+   "band": "Noah Garner",
+   "start": "11:00",
+   "end": "14:00",
+   "source": "Dierks Bentley's Whiskey Row official calendar (embedded Strumn public feed), seen Dec 26, 2026 morning: 1st Floor Fri Jan 1 11:00-14:00 Noah Garner"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "whiskeyrow",
+   "band": "Jason Craig",
+   "start": "13:30",
+   "end": "17:30",
+   "stage": "Club Level",
+   "source": "Dierks Bentley's Whiskey Row official calendar (embedded Strumn public feed), seen Dec 26, 2026 morning: Club Level Fri Jan 1 13:30-17:30 Afternoon Acoustic Set Jason Craig"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "whiskeyrow",
+   "band": "Eva Maxine",
+   "start": "14:30",
+   "end": "18:30",
+   "source": "Dierks Bentley's Whiskey Row official calendar (embedded Strumn public feed), seen Dec 26, 2026 morning: 1st Floor Fri Jan 1 14:30-18:30 Eva Maxine"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "whiskeyrow",
+   "band": "RATILLA",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Club Level",
+   "source": "Dierks Bentley's Whiskey Row official calendar (embedded Strumn public feed), seen Dec 26, 2026 morning: Club Level Fri Jan 1 18:00-21:00 RATILLA"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "whiskeyrow",
+   "band": "Todd Cameron",
+   "start": "19:00",
+   "end": "22:00",
+   "source": "Dierks Bentley's Whiskey Row official calendar (embedded Strumn public feed), seen Dec 26, 2026 morning: 1st Floor Fri Jan 1 19:00-22:00 Todd Cameron"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "whiskeyrow",
+   "band": "Logan Layman",
+   "start": "22:30",
+   "end": "02:30",
+   "source": "Dierks Bentley's Whiskey Row official calendar (embedded Strumn public feed), seen Dec 26, 2026 morning: 1st Floor Fri Jan 1 22:30-02:30 Logan Layman"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "whiskeybent",
+   "band": "Bill Roemer - Solo Artist",
+   "start": "10:00",
+   "end": "13:00",
+   "source": "Whiskey Bent Saloon own site schedule backend (https://whiskeybentnash.com/live-music), seen Dec 26, 2026 morning. No end time given, so end is start plus 3 hours. Fri 2027-01-01 10:00 Bill Roemer - Solo Artist"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "whiskeybent",
+   "band": "Tyler Stokes - trio",
+   "start": "14:00",
+   "end": "17:00",
+   "source": "Whiskey Bent Saloon own site schedule backend (https://whiskeybentnash.com/live-music), seen Dec 26, 2026 morning. No end time given, so end is start plus 3 hours. Fri 2027-01-01 14:00 Tyler Stokes - trio"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "whiskeybent",
+   "band": "The Garrett Browning band",
+   "start": "18:00",
+   "end": "21:00",
+   "source": "Whiskey Bent Saloon own site schedule backend (https://whiskeybentnash.com/live-music), seen Dec 26, 2026 morning. No end time given, so end is start plus 3 hours. Fri 2027-01-01 18:00 The Garrett Browning band"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "whiskeybent",
+   "band": "Jessie Cain Band",
+   "start": "22:00",
+   "end": "01:00",
+   "source": "Whiskey Bent Saloon own site schedule backend (https://whiskeybentnash.com/live-music), seen Dec 26, 2026 morning. No end time given, so end is start plus 3 hours. Fri 2027-01-01 22:00 Jessie Cain Band"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "whiskeyriver",
+   "band": "Ricky Rooker",
+   "start": "22:00",
+   "end": "02:45",
+   "source": "Whiskey River Saloon own special-events page https://www.whiskeyriversaloon.com/special-events, 'Ricky Rooker, Fri, Jan 01, 10:00 pm - Sat, Jan 02, 2:45 am'; seen Dec 26, 2026 morning."
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "redneckriviera",
+   "band": "Buck McCoy",
+   "start": "10:00",
+   "end": "13:00",
+   "source": "John Rich's Redneck Riviera own events page https://www.redneckrivieranashville.com/events, Friday 01/01, seen Dec 26, 2026 morning. No end given, so end is start plus 3 hours. 'Friday - 10am, Buck McCoy'"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "redneckriviera",
+   "band": "Megan Golden",
+   "start": "12:00",
+   "end": "15:00",
+   "source": "John Rich's Redneck Riviera own events page https://www.redneckrivieranashville.com/events, Friday 01/01, seen Dec 26, 2026 morning. No end given, so end is start plus 3 hours. 'Friday - 12pm, Megan Golden'"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "redneckriviera",
+   "band": "Jenna Jane",
+   "start": "14:00",
+   "end": "17:00",
+   "source": "John Rich's Redneck Riviera own events page https://www.redneckrivieranashville.com/events, Friday 01/01, seen Dec 26, 2026 morning. No end given, so end is start plus 3 hours. 'Friday - 2pm, Jenna Jane'"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "redneckriviera",
+   "band": "Andy Gibbons",
+   "start": "14:00",
+   "end": "17:00",
+   "source": "John Rich's Redneck Riviera own events page https://www.redneckrivieranashville.com/events, Friday 01/01, seen Dec 26, 2026 morning. No end given, so end is start plus 3 hours. 'Friday - 2pm, Andy Gibbons'"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "redneckriviera",
+   "band": "Loraine Moxham",
+   "start": "16:00",
+   "end": "19:00",
+   "source": "John Rich's Redneck Riviera own events page https://www.redneckrivieranashville.com/events, Friday 01/01, seen Dec 26, 2026 morning. No end given, so end is start plus 3 hours. 'Friday - 4pm, Loraine Moxham'"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "redneckriviera",
+   "band": "The Handsome Hangovers",
+   "start": "18:00",
+   "end": "21:00",
+   "source": "John Rich's Redneck Riviera own events page https://www.redneckrivieranashville.com/events, Friday 01/01, seen Dec 26, 2026 morning. No end given, so end is start plus 3 hours. 'Friday - 6pm, The Handsome Hangovers'"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "redneckriviera",
+   "band": "Shannon Willis",
+   "start": "18:00",
+   "end": "21:00",
+   "source": "John Rich's Redneck Riviera own events page https://www.redneckrivieranashville.com/events, Friday 01/01, seen Dec 26, 2026 morning. No end given, so end is start plus 3 hours. 'Friday - 6pm, Shannon Willis'"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "redneckriviera",
+   "band": "Megan Ruger",
+   "start": "22:00",
+   "end": "01:00",
+   "source": "John Rich's Redneck Riviera own events page https://www.redneckrivieranashville.com/events, Friday 01/01, seen Dec 26, 2026 morning. No end given, so end is start plus 3 hours. 'Friday - 10pm, Megan Ruger'"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "flp",
+   "band": "Garret Browning",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "Oasis Rooftop",
+   "source": "Garth Brooks' Friends in Low Places own schedule https://friendsbarnashville.com/api/schedule, seen Dec 26, 2026 morning: 1/1/2027 2 pm - 6 pm Garret Browning, Oasis"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "flp",
+   "band": "Chris Shrader",
+   "start": "16:00",
+   "end": "20:00",
+   "stage": "Oasis Rooftop",
+   "source": "Garth Brooks' Friends in Low Places own schedule https://friendsbarnashville.com/api/schedule, seen Dec 26, 2026 morning: 1/1/2027 4 pm - 8 pm Chris Shrader, Oasis"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "flp",
+   "band": "Michael Scalabrino",
+   "start": "20:00",
+   "end": "00:00",
+   "stage": "Oasis Rooftop",
+   "source": "Garth Brooks' Friends in Low Places own schedule https://friendsbarnashville.com/api/schedule, seen Dec 26, 2026 morning: 1/1/2027 8 pm - 12 am Michael Scalabrino, Oasis"
   }
  ],
  "closures": [
