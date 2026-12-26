@@ -222,6 +222,22 @@ function seoSetsByBar(date,barId){
 app.get('/robots.txt',(q,r)=>{r.type('text/plain').send(SEO.robotsTxt());});
 app.get('/sitemap.xml',(q,r)=>{r.set('Content-Type','application/xml; charset=utf-8').send(SEO.sitemapXml(seoBars(),nightNow()));});
 app.get(['/','/index.html'],(q,r,next)=>{try{const night=nightNow();const html=SEO.renderHome(fs.readFileSync(INDEX_HTML,'utf8'),{bars:seoBars(),byBar:seoSetsByBar(night),night});r.set('Cache-Control','no-cache').type('html').send(html);}catch(e){console.error('seo home',e.message);next();}});
+const GUIDES=require('./guides');
+function seoRoofBarIds(){
+  const ids=new Set();
+  for(const r of db.prepare("SELECT DISTINCT bar_id, stage FROM sets WHERE stage IS NOT NULL AND TRIM(stage)<>''").all()){
+    if(WALK_ROOF(r.stage))ids.add(r.bar_id);
+  }
+  return [...ids];
+}
+function WALK_ROOF(stage){return require('./public/broadway-walk').isRoofStage(stage);}
+function sendGuide(render){return (q,r)=>{try{const night=nightNow();r.set('Cache-Control','no-cache').type('html').send(render(night));}catch(e){console.error('guide',e.message);r.status(500).type('text').send('Guide unavailable');}};}
+app.get('/guides',sendGuide(night=>GUIDES.renderGuidesHub({bars:seoBars(),byBar:seoSetsByBar(night),night})));
+app.get('/broadway-music-times',sendGuide(night=>GUIDES.renderMusicTimes({bars:seoBars(),byBar:seoSetsByBar(night),night})));
+app.get('/broadway-cover-charges',sendGuide(night=>GUIDES.renderCoverCharges({bars:seoBars(),byBar:seoSetsByBar(night),night})));
+app.get('/broadway-bar-map',sendGuide(night=>GUIDES.renderBarMap({bars:seoBars(),byBar:seoSetsByBar(night),night})));
+app.get('/broadway-rooftop-bars',sendGuide(night=>GUIDES.renderRooftops({bars:seoBars(),byBar:seoSetsByBar(night),night,roofBarIds:seoRoofBarIds()})));
+app.get('/new-years-eve-broadway',sendGuide(night=>GUIDES.renderNye({bars:seoBars(),nyeByBar:seoSetsByBar(GUIDES.NYE_DATE),night})));
 app.use(express.static(path.join(__dirname,'public'),{setHeaders(res,filePath){if(path.basename(filePath)==='sw.js'){res.set('Cache-Control','no-cache');res.set('Service-Worker-Allowed','/');}}}));
 // today through the furthest lineup date, plus the canonical bar list, for the public day filter.
 function lineupSpan(){

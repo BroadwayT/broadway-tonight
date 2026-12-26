@@ -6,6 +6,35 @@ const LB = require('./public/live-band');
 const TF = require('./public/timefmt');
 const WALK = require('./public/broadway-walk');
 
+function nightKey(t) {
+  const [h, m] = String(t || '').split(':').map(Number);
+  return ((Number.isFinite(h) ? (h < 6 ? h + 24 : h) : 0) * 60) + (Number.isFinite(m) ? m : 0);
+}
+
+function barFaqs(bar, sets, neighbors) {
+  const named = sets || [];
+  const who = named.length ? [...new Set(named.map(s => s.band))].slice(0, 6).join(', ') : '';
+  const first = named.length ? named.slice().sort((a, b) => nightKey(a.set_start) - nightKey(b.set_start))[0] : null;
+  const near = (neighbors || []).map(n => n.name).join(', ');
+  return [
+    {
+      q: 'Who is playing at ' + bar.name + ' tonight?',
+      a: named.length ? who + (named.length > 6 ? ', and more on this page.' : '.') : 'Named acts are not posted yet for tonight. The bar may still list live bands all day until names go up. Check back, or see tonight\'s full Broadway lineup.',
+      html: named.length ? escHtml(who) + (named.length > 6 ? ', and more on this page.' : '.') : 'Named acts are not posted yet for tonight. The bar may still list live bands all day until names go up. Check back, or see tonight\'s full Broadway lineup.'
+    },
+    {
+      q: 'What time does live music start at ' + bar.name + '?',
+      a: first ? 'The first posted named set tonight starts at ' + TF.formatTime(first.set_start) + '.' : 'A named start time is not posted yet for tonight.',
+      html: first ? 'The first posted named set tonight starts at ' + escHtml(TF.formatTime(first.set_start)) + '.' : 'A named start time is not posted yet for tonight.'
+    },
+    {
+      q: 'Where is ' + bar.name + ' located on Broadway?',
+      a: bar.name + ' is at ' + (bar.address || 'Lower Broadway') + ', Nashville. ' + (near ? 'Nearby bars on the same block: ' + near + '.' : 'See the block-by-block map for neighboring rooms.'),
+      html: escHtml(bar.name) + ' is at ' + escHtml(bar.address || 'Lower Broadway') + ', Nashville. ' + (near ? 'Nearby bars on the same block: ' + neighbors.map(n => '<a href="/bar/' + escHtml(encodeURIComponent(n.id)) + '">' + escHtml(n.name) + '</a>').join(', ') + '.' : 'See the <a href="/broadway-bar-map">block-by-block map</a> for neighboring rooms.')
+    }
+  ];
+}
+
 const SITE = 'https://broadwaytonightnash.com';
 const HOME_TITLE = 'Broadway Tonight | Live Music Lineup on Lower Broadway Nashville';
 const HOME_DESC = 'Live music lineup tonight on Lower Broadway in Nashville. See who is playing right now across 37 honky-tonks, bar by bar and set by set.';
@@ -60,11 +89,31 @@ function robotsTxt() {
   return 'User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /admin\nSitemap: ' + SITE + '/sitemap.xml\n';
 }
 
+const GUIDE_LOCS = [
+  ['/guides', '0.9'],
+  ['/broadway-music-times', '0.9'],
+  ['/broadway-cover-charges', '0.8'],
+  ['/broadway-bar-map', '0.8'],
+  ['/broadway-rooftop-bars', '0.8'],
+  ['/new-years-eve-broadway', '0.8']
+];
+
 function sitemapXml(bars, today) {
   const url = (loc, pr) => '  <url>\n    <loc>' + escHtml(loc) + '</loc>\n    <lastmod>' + escHtml(today) + '</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>' + pr + '</priority>\n  </url>';
   return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-    [url(SITE + '/', '1.0'), ...bars.map(b => url(SITE + '/bar/' + encodeURIComponent(b.id), '0.8'))].join('\n') +
+    [url(SITE + '/', '1.0'), ...GUIDE_LOCS.map(([p, pr]) => url(SITE + p, pr)), ...bars.map(b => url(SITE + '/bar/' + encodeURIComponent(b.id), '0.8'))].join('\n') +
     '\n</urlset>\n';
+}
+
+function guideNavHtml() {
+  return '<nav><h2>Broadway guides</h2><ul>' +
+    '<li><a href="/guides">All Broadway guides</a></li>' +
+    '<li><a href="/broadway-music-times">What time live music starts on Broadway</a></li>' +
+    '<li><a href="/broadway-cover-charges">Cover charges and age rules</a></li>' +
+    '<li><a href="/broadway-bar-map">Block-by-block bar map</a></li>' +
+    '<li><a href="/broadway-rooftop-bars">Rooftop bars with live music tonight</a></li>' +
+    '<li><a href="/new-years-eve-broadway">New Year\'s Eve on Broadway</a></li>' +
+    '</ul></nav>';
 }
 
 function venueLd(bar) {
@@ -153,7 +202,7 @@ function renderHome(html, { bars, byBar, night }) {
       const sets = byBar[b.id] || [];
       return '<section><h3><a href="/bar/' + escHtml(encodeURIComponent(b.id)) + '">' + escHtml(b.name) + '</a></h3><p>' + escHtml(b.address || '') + ', Nashville, TN</p>' +
         (sets.length ? '<ul>' + sets.map(s => '<li>' + escHtml(setLine(s)) + '</li>').join('') + '</ul>' : '<p>Set times not posted yet.</p>') + '</section>';
-    }).join('\n');
+    }).join('\n') + '\n' + guideNavHtml();
   return inject(html, HOME_TITLE, head, noscript);
 }
 
@@ -169,16 +218,36 @@ function renderBar(html, { bar, bars, sets, night }) {
   const title = bar.name + ' Live Music Tonight | Broadway Tonight Nashville';
   const desc = barDescription(bar, sets);
   const canonical = SITE + '/bar/' + encodeURIComponent(bar.id);
-  const ld = { '@context': 'https://schema.org', '@graph': [venueLd(bar), ...sets.map(s => eventLd(bar, s, night))] };
+  const near = sameBlock(bar, bars);
+  const faqs = barFaqs(bar, sets, near);
+  const ld = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      venueLd(bar),
+      ...sets.map(s => eventLd(bar, s, night)),
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Broadway Tonight', item: SITE + '/' },
+          { '@type': 'ListItem', position: 2, name: bar.name, item: canonical }
+        ]
+      },
+      {
+        '@type': 'FAQPage',
+        mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } }))
+      }
+    ]
+  };
   const head = headTags({ title, desc, canonical, ld });
   const label = nightLabel(night);
-  const near = sameBlock(bar, bars);
   const noscript = '<article><h1>' + escHtml(bar.name) + ' live music tonight</h1>\n<p>' + escHtml(bar.address || '') + ', Nashville, TN</p>\n' +
     '<h2>Tonight\'s lineup' + (label ? ' (' + escHtml(label) + ')' : '') + '</h2>\n' +
     (sets.length ? '<ul>' + sets.map(s => '<li>' + escHtml(setLine(s)) + '</li>').join('') + '</ul>' : '<p>Set times not posted yet.</p>') +
     (near.length ? '\n<h2>More bars nearby</h2>\n' + barLinks(near) : '') +
+    '\n<section><h2>Questions</h2>' + faqs.map(f => '<h3>' + escHtml(f.q) + '</h3><p>' + f.html + '</p>').join('') + '</section>' +
+    '\n' + guideNavHtml() +
     '\n<p><a href="/">Full Lower Broadway lineup tonight on Broadway Tonight</a></p></article>';
   return inject(html, title, head, noscript);
 }
 
-module.exports = { SITE, HOME_TITLE, HOME_DESC, escHtml, jsonLd, isoAt, isoEnd, robotsTxt, sitemapXml, renderHome, renderBar, nightLabel };
+module.exports = { SITE, HOME_TITLE, HOME_DESC, escHtml, jsonLd, isoAt, isoEnd, robotsTxt, sitemapXml, renderHome, renderBar, nightLabel, GUIDE_LOCS, barFaqs, sameBlock };
