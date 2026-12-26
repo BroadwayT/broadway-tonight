@@ -533,6 +533,17 @@ a.card{display:block;color:inherit;text-decoration:none}
   justify-self:start;min-height:44px;padding:8px 14px;border-radius:999px;border:1px solid rgba(255,214,10,.4);
   background:transparent;color:var(--neon2);font:700 14px "DM Sans",system-ui,sans-serif;cursor:pointer;touch-action:manipulation;
 }
+.guides-nav{margin:20px 16px 0;padding:14px;border-radius:12px;border:1px solid var(--line);background:rgba(12,11,16,.88)}
+.guides-nav h2{margin:0 0 8px;font-size:22px}
+.guides-nav p{margin:0 0 10px;color:var(--muted);font-size:13px}
+.guides-nav a{display:block;padding:8px 0;color:var(--text);font-weight:700;text-decoration:none;border-top:1px solid var(--line)}
+.guides-nav a:first-of-type{border-top:0}
+.bar-faq{margin:8px 12px 0}
+.bar-faq h2{margin:18px 4px 8px}
+.bar-faq details{background:rgba(12,11,16,.92);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:0 0 8px}
+.bar-faq summary{cursor:pointer;font-weight:800}
+.bar-faq p{margin:8px 0 0;color:var(--muted);font-size:14px}
+.bar-faq a{color:var(--neon2);font-weight:700}
 </style>
 </head>
 <body>
@@ -676,6 +687,17 @@ a.card{display:block;color:inherit;text-decoration:none}
     <a href="https://www.youtube.com/@BroadwayTonightNash" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"/></svg>YouTube</a>
   </div>
 </div>
+
+<nav class="guides-nav" aria-label="Broadway guides">
+  <h2>BROADWAY GUIDES</h2>
+  <p>Plan the night, then jump back to the live lineup.</p>
+  <a href="/guides">All Broadway guides</a>
+  <a href="/broadway-music-times">What time live music starts</a>
+  <a href="/broadway-cover-charges">Cover charges and age rules</a>
+  <a href="/broadway-bar-map">Block-by-block bar map</a>
+  <a href="/broadway-rooftop-bars">Rooftop bars tonight</a>
+  <a href="/new-years-eve-broadway">New Year's Eve on Broadway</a>
+</nav>
 
 <p class="source-credit" style="text-align:center;font-size:12px;opacity:.7;margin:24px 16px 0">Listings from bars, artists and bar owners. Lineups can change; check with the venue. <a href="/privacy" style="color:inherit">Privacy</a></p>
 
@@ -1788,7 +1810,26 @@ async function renderBar(id){
     <h2>TONIGHT’S SETS</h2>
     ${closedEmpty?'':setsHtml}
     ${upcomingDaysHtml(b.upcomingDays,id)}
+    ${barFaqHtml(b,sets)}
     ${signupFormHtml('signupCardBar')}`;
+}
+function barFaqHtml(b,sets){
+  const named=namedSets(sets||[]);
+  const first=named.slice().sort(byStart)[0];
+  const who=[...new Set(named.map(s=>s.band))].slice(0,6).join(', ');
+  const street=(streetCache&&streetCache.bars)||[];
+  const place=BroadwayWalk.placeBar(b.address);
+  const near=street.filter(x=>{
+    if(x.barId===b.id)return false;
+    const q=BroadwayWalk.placeBar(x.address);
+    return place.zone===q.zone&&(place.zone!=='broadway'||place.block===q.block);
+  });
+  const nearHtml=near.length?near.map(n=>`<a href="/bar/${encodeURIComponent(n.barId)}" onclick="event.preventDefault();openBar('${n.barId}')">${esc(n.name)}</a>`).join(', '):'<a href="/broadway-bar-map">block-by-block map</a>';
+  return `<section class="bar-faq"><h2>QUESTIONS</h2>
+    <details open><summary>Who is playing at ${esc(b.name)} tonight?</summary><p>${named.length?esc(who)+(named.length>6?', and more on this page.':'.'):'Named acts are not posted yet for tonight. The bar may still list live bands all day until names go up. Check back, or see tonight\'s full Broadway lineup.'}</p></details>
+    <details><summary>What time does live music start at ${esc(b.name)}?</summary><p>${first?`The first posted named set tonight starts at ${esc(showTime(first.set_start))}.`:'A named start time is not posted yet for tonight.'}</p></details>
+    <details><summary>Where is ${esc(b.name)} located on Broadway?</summary><p>${esc(b.name)} is at ${esc(b.address||'Lower Broadway')}, Nashville. Nearby bars: ${nearHtml}.</p></details>
+  </section>`;
 }
 function splitSets(sets,hm){
   const groups={now:[],upcoming:[],ended:[]};

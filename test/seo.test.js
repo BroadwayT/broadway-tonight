@@ -30,17 +30,20 @@ test('robots.txt allows crawlers and points at the sitemap', async () => {
   assert.equal(await r.text(), 'User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /admin\nSitemap: https://broadwaytonightnash.com/sitemap.xml\n');
 });
 
-test('sitemap.xml lists home and all 37 bar pages with the Nashville date', async () => {
+test('sitemap.xml lists home, guides, and all 37 bar pages with the Nashville date', async () => {
   const r = await fetch(base + '/sitemap.xml');
   assert.equal(r.status, 200);
   assert.match(r.headers.get('content-type'), /application\/xml/);
   const xml = await r.text();
   assert.match(xml, /<urlset xmlns="http:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9">/);
   const locs = [...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map(m => m[1]);
-  assert.equal(locs.length, 38);
+  assert.equal(locs.length, 44);
   assert.equal(locs[0], 'https://broadwaytonightnash.com/');
+  for (const path of ['/guides', '/broadway-music-times', '/broadway-cover-charges', '/broadway-bar-map', '/broadway-rooftop-bars', '/new-years-eve-broadway']) {
+    assert.ok(locs.includes('https://broadwaytonightnash.com' + path), path);
+  }
   for (const [id] of BARS) assert.ok(locs.includes('https://broadwaytonightnash.com/bar/' + id), id);
-  assert.equal((xml.match(/<lastmod>2026-12-11<\/lastmod>/g) || []).length, 38);
+  assert.equal((xml.match(/<lastmod>2026-12-11<\/lastmod>/g) || []).length, 44);
   assert.match(xml, /<priority>1\.0<\/priority>/);
 });
 
@@ -74,6 +77,9 @@ for (const id of ['tootsies', 'olered']) {
     const [ld] = ldOf(html);
     const venue = ld['@graph'][0];
     assert.deepEqual(venue['@type'], ['BarOrPub', 'MusicVenue']);
+    assert.ok(ld['@graph'].some(x => x['@type'] === 'FAQPage'));
+    assert.match(html, /Who is playing at /);
+    assert.match(html, /href="\/guides"/);
     assert.equal(venue.name, bar[1]);
     assert.equal(venue.address.addressLocality, 'Nashville');
     const events = ld['@graph'].filter(x => x['@type'] === 'MusicEvent');
