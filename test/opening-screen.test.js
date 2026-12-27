@@ -62,8 +62,8 @@ test('hot right now opens the artist page and does not change the stored pick', 
   assert.doesNotMatch(hot, /openBar\(/);
   assert.match(server, /slug:band\?bandLinkFor\(band\):''/);
   const featured = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'featured.json'), 'utf8'));
-  assert.equal(featured.hotRightNow.band, 'Melissa Livingstone');
-  assert.equal(featured.hotRightNow.barId, 'aldeans');
+  assert.equal(featured.hotRightNow.band, 'Joe Barron');
+  assert.equal(featured.hotRightNow.barId, 'thisbar');
 });
 
 test('the main page background is the street photo, not Ole Red or Second Fiddle footage', () => {
