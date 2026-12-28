@@ -23322,10 +23322,10 @@
    "date": "2026-12-31",
    "bar": "whiskeybent",
    "band": "Will Clark",
-   "start": "18:00",
-   "end": "22:00",
+   "start": "22:00",
+   "end": "02:00",
    "stage": null,
-   "source": "Artist's own schedule willclarkcountry.com/schedule (verified Nov 29, 2026)"
+   "source": "Will Clark Country Music Facebook post, Dec 28, 2026"
   },
   {
    "date": "2026-12-01",
@@ -58878,10 +58878,10 @@
   {
    "date": "2027-01-01",
    "bar": "whiskeybent",
-   "band": "Jessie Cain Band",
+   "band": "Will Clark",
    "start": "22:00",
    "end": "01:00",
-   "source": "Whiskey Bent Saloon own site schedule backend (https://whiskeybentnash.com/live-music), seen Dec 26, 2026 morning. No end time given, so end is start plus 3 hours. Fri 2027-01-01 22:00 Jessie Cain Band"
+   "source": "Will Clark Country Music Facebook post, Dec 28, 2026"
   },
   {
    "date": "2027-01-01",
@@ -61236,6 +61236,15 @@
    "end": "02:00",
    "stage": null,
    "source": "Doc Holliday's Saloon own Instagram Story (@dochollidayssaloon), MUSIC LINEUP graphic, seen Monday Dec 28, 2026 about 10:17 AM PT. DEC 28 | MON: 11-3PM TIM BAKER, 3-6PM DYLAN FARRELL, 6-10PM CHRIS MONHOLLEN, 10-2AM JAKE HOLDER. DEC 29 | TUES: 12-3PM LUCAS ALEXANDER, 3-6PM ADDISON SIMMONS, 6-10PM BILLY MASTERS, 10-2AM JOHNNY GRAY. DEC 30 | WED: 12-3PM ZACK NEAL, 3-6PM GEORGE SHINGLETON, 6-10PM DYLAN FARRELL, 10-2AM BILLY MASTERS."
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "luckybastard",
+   "band": "Will Clark",
+   "start": "16:00",
+   "end": "20:00",
+   "stage": null,
+   "source": "Will Clark Country Music Facebook post, Dec 28, 2026"
   }
  ],
  "closures": [
