@@ -60412,6 +60412,24 @@
    "end": "02:00",
    "stage": "2nd Floor",
    "source": "Honky Tonk School public schedule sheet for Honky Tonk Central (https://docs.google.com/spreadsheets/d/16S6tlF0UXGmKHI3MY3VcpGAxsSX18MQj7D-upDu_WSE, linked from https://www.honkytonkschool.org/schedules, Sunday column), seen Sunday Dec 27, 2026; sheet dates ignored because the sheets update on a revolving basis; 2nd 10:00 PM"
+  },
+  {
+   "date": "2026-12-29",
+   "bar": "boogiebar",
+   "band": "Blaine Holcomb",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "main stage",
+   "source": "Hank Williams Jr.'s Boogie Bar own JamJuice embed https://jamjuice.com/api/embed/organizations/69c2cfb8c12fc93411dfbda9/bookings (Tuesday Dec 29, 2026, 6:00 PM-10:00 PM CT, main stage, Blaine Holcomb); seen Dec 27 2026 about 10:30 PM PT"
+  },
+  {
+   "date": "2026-12-29",
+   "bar": "kanebrown",
+   "band": "Noah Ferrell and The Northern Lights Band",
+   "start": "20:00",
+   "end": "00:00",
+   "stage": null,
+   "source": "Kane Brown's On Broadway own Strumn widget https://api.strumn.com/api/v1/public/events?widget=true&dateFrom=12/27/2026&dateTo=01/04/2027&venueId=198 (Tuesday Dec 29, 2026, 8:00 PM-12:00 AM, Noah Ferrell and The Northern Lights Band); seen Dec 27 2026 about 10:30 PM PT"
   }
  ],
  "closures": [
