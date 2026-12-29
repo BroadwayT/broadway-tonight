@@ -22,7 +22,7 @@ const GUIDE_PATHS = [
 const GUIDES = [
   { path: '/broadway-music-times', title: 'What time live music starts', blurb: 'Today\'s first and last sets at every Lower Broadway bar, earliest first.' },
   { path: '/broadway-cover-charges', title: 'Cover charges and age rules', blurb: 'The no-cover walk-in norm, plus hours and age rules when this site has them on file.' },
-  { path: '/broadway-bar-map', title: 'Block-by-block bar map', blurb: 'All 37 bars from the river to 5th Ave, North and South sides, with tonight\'s set counts.' },
+  { path: '/broadway-bar-map', title: 'Block-by-block bar map', blurb: 'Every listed bar from the river to 5th Ave, North and South sides, with tonight\'s set counts.' },
   { path: '/broadway-rooftop-bars', title: 'Rooftop bars with live music', blurb: 'Rooftop stages pulled from tonight\'s posted sets, with times and bar pages.' },
   { path: '/new-years-eve-broadway', title: 'New Year\'s Eve on Broadway', blurb: 'Dec 31 lineups plus the verified ticketed vs free walk-in admission guide.' }
 ];
@@ -191,7 +191,7 @@ function directoryHtml(bars, byBar) {
       html += '<p class="note card">The Second Fiddle at 420 Broadway, between Tootsie\'s and Layla\'s, permanently closed in January 2026. If you are looking for that room, it is no longer open.</p>';
     }
     if (blk.key === 5 && !g.north.length && !g.south.length) {
-      html += '<p class="small">None of the 37 bars on this site currently use a 500 Broadway street number. Nearby rooms just off 5th Ave are listed below.</p>';
+      html += '<p class="small">None of the ' + bars.length + ' bars on this site currently use a 500 Broadway street number. Nearby rooms just off 5th Ave are listed below.</p>';
     } else {
       html += '<div class="sides"><div class="side"><h3>North / Ryman side, even numbers</h3>' + sideList(g.north) + '</div>' +
         '<div class="side"><h3>South side, odd numbers</h3>' + sideList(g.south) + '</div></div>';
@@ -207,7 +207,7 @@ function renderGuidesHub({ bars, byBar, night }) {
   const title = 'Broadway Guides | Lower Broadway Nashville Honky-Tonk Directory';
   const desc = 'Evergreen Lower Broadway guides: music start times, cover charges, a block-by-block bar map, rooftop sets, and New Year\'s Eve, plus every bar page on Broadway Tonight.';
   const faqs = [
-    { q: 'What is on the Broadway guides hub?', a: 'Five live-data guides for Lower Broadway, plus a directory of all 37 bar pages grouped by block and side of the street.', plain: 'Five live-data guides for Lower Broadway, plus a directory of all 37 bar pages grouped by block and side of the street.' },
+    { q: 'What is on the Broadway guides hub?', a: 'Five live-data guides for Lower Broadway, plus a directory of all ' + bars.length + ' bar pages grouped by block and side of the street.', plain: 'Five live-data guides for Lower Broadway, plus a directory of all ' + bars.length + ' bar pages grouped by block and side of the street.' },
     { q: 'Where can I see who is playing tonight?', a: 'Open <a href="/">tonight\'s full Broadway lineup</a> for the live board, or tap any bar name for that room\'s sets.', plain: 'Open tonight\'s full Broadway lineup for the live board, or tap any bar name for that room\'s sets.' },
     { q: 'Do these guides invent hours or cover charges?', a: 'No. Set times come from the live lineup. If hours, covers, or age rules are not stored for a bar, the page says Check with the bar.', plain: 'No. Set times come from the live lineup. If hours, covers, or age rules are not stored for a bar, the page says Check with the bar.' }
   ];
@@ -217,7 +217,7 @@ function renderGuidesHub({ bars, byBar, night }) {
     '<div class="guide-grid">' + GUIDES.map(g =>
       '<a class="guide-card" href="' + g.path + '"><strong>' + esc(g.title) + '</strong><span>' + esc(g.blurb) + '</span></a>'
     ).join('') + '</div>' +
-    '<h2>All 37 bars, block by block</h2>' +
+    '<h2>All ' + bars.length + ' bars, block by block</h2>' +
     '<p>Even street numbers on Broadway are the North / Ryman side. Odd numbers are the South side. Set counts are named live sets posted for tonight.</p>' +
     directoryHtml(bars, byBar);
   return layout({

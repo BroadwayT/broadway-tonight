@@ -47,6 +47,7 @@
     flp: 'Friends in Low Places',
     bootbarn: 'The Stage',
     roberts: "Robert's",
+    adcocks: "Adcock's",
     layla: "Layla's",
     boogiebar: 'Boogie Bar',
     ajs: "AJ's",

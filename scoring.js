@@ -1,11 +1,12 @@
 // Implements /workspace/broadway-hotscore-mvp-spec.md exactly.
-const db=require('./db');
+const db=require('./db'),BARS=require('./bars');
 const PRIOR=3.5,C=20,H=3600e3;
 const ctDay=(t=Date.now())=>new Intl.DateTimeFormat('en-CA',{timeZone:'America/Chicago'}).format(new Date(t));
 // CT "night" = calendar day shifted by 3h (snapshot at 3 AM CT)
 const ctNight=(t=Date.now())=>ctDay(t-3*H);
 function score(windowH,halfLife,now=Date.now()){
-  const bars=db.prepare('SELECT * FROM bars').all();
+  const night=ctNight(now);
+  const bars=db.prepare('SELECT * FROM bars').all().filter(b=>BARS.listedOn(b.id,night));
   const rows=db.prepare('SELECT bar_id,rating,created_at,check_in,device_id FROM ratings WHERE hidden=0 AND created_at>=? AND created_at<=?').all(now-windowH*H,now);
   return bars.map(b=>{
     const r=rows.filter(x=>x.bar_id===b.id);let sw=0,swr=0;
@@ -25,7 +26,8 @@ function snapshotTonight(now=Date.now()){ // run at 3 AM CT (and on demand); rec
 function streaks(now=Date.now()){
   const w=Object.fromEntries(week(now).map(s=>[s.barId,s.score]));
   const live=new Set(tonight(now).filter(s=>s.visible).slice(0,5).map(s=>s.barId));
-  return db.prepare('SELECT * FROM bars').all().map(b=>{
+  const night=ctNight(now);
+  return db.prepare('SELECT * FROM bars').all().filter(b=>BARS.listedOn(b.id,night)).map(b=>{
     let st=0;
     // walk back from last completed night; one miss resets (stops)
     for(let d=1;d<400;d++){const day=ctNight(now-d*24*H);if(db.prepare('SELECT 1 FROM daily_top5 WHERE day=? AND bar_id=?').get(day,b.id))st++;else break;}

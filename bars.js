@@ -30,6 +30,8 @@ const BARS=[
  ['flp',"Garth Brooks' Friends in Low Places",'411 Broadway','https://www.friendsbarnashville.com'],
  ['bootbarn','The Stage on Broadway','412 Broadway','https://thestageonbroadway.com'],
  ['roberts',"Robert's Western World",'416 Broadway','https://www.robertswesternworld.com'],
+ // Grand opening Dec 30, 2026; listed on this site from Jan 1, 2027. Optional 5th field is the first listed night (YYYY-MM-DD).
+ ['adcocks',"Adcock's Honky Tonk",'417 Broadway','https://adcocksnash.com/','2027-01-01'],
  ['layla',"Layla's Honky Tonk",'418 Broadway','https://www.laylasnashville.com'],
  ['boogiebar',"Hank Williams Jr.'s Boogie Bar",'419 Broadway','https://www.hanksnash.com'],
  ['ajs',"AJ's Good Time Bar",'421 Broadway','https://www.ajsgoodtimebar.com'],
@@ -39,6 +41,10 @@ const BARS=[
  ['teddys',"Teddy's Tavern",'104 Rep. John Lewis Way S','https://teddystaverntn.com'],
 ];
 const STREET_ORDER=Object.fromEntries(BARS.map((b,i)=>[b[0],i+1]));
+const START_ON=Object.fromEntries(BARS.filter(b=>b[4]).map(b=>[b[0],b[4]]));
+// A bar with a start date stays off the site (and gets no TBA grid) until that night.
+function listedOn(id,date){const start=START_ON[id];return !start||String(date||'')>=start;}
+function listedBars(date){return BARS.filter(b=>listedOn(b[0],date));}
 // Nashville Underground closed May 31, 2026. Drop it (and its sets) on startup so an
 // existing DB stops listing the bar, its TBA grid, and its owner link.
 function purgeClosed(db){
@@ -55,4 +61,4 @@ function upsertBars(db){const crypto=require('crypto');
   for(const b of db.prepare('SELECT id FROM bars WHERE id NOT IN (SELECT bar_id FROM owner_tokens)').all())
    db.prepare('INSERT INTO owner_tokens(token,bar_id,created_at) VALUES(?,?,?)').run(crypto.randomBytes(24).toString('hex'),b.id,Date.now());})();
  return added;}
-module.exports={BARS,STREET_ORDER,upsertBars};
+module.exports={BARS,STREET_ORDER,START_ON,listedOn,listedBars,upsertBars};

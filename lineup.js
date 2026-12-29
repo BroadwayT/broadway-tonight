@@ -23,9 +23,16 @@ function closedTonight(bar,date){return SLOTS.every(s=>isClosed(bar,date,s[0]));
 function applyClosures(fromDate){let n=0;for(const c of CLOSED){if(c.date<fromDate)continue;
  for(const r of db.prepare("SELECT id,set_start FROM sets WHERE bar_id=? AND date=? AND band_id=? AND COALESCE(source,'grid')='grid' AND id NOT IN (SELECT DISTINCT set_id FROM ratings WHERE set_id IS NOT NULL AND COALESCE(device_id,'') NOT LIKE 'seed-dev-%')").all(c.bar,c.date,TBA_ID))
   if(isClosed(c.bar,c.date,r.set_start))n+=db.prepare('DELETE FROM sets WHERE id=?').run(r.id).changes;}return n;}
-// Create the 4-slot grid for every bar on a night (idempotent).
+// Drop sets for a bar on nights before its start date (never rated rows).
+function purgeUnlisted(){const B=require('./bars');let n=0;
+ for(const r of db.prepare('SELECT DISTINCT bar_id,date FROM sets').all()){
+  if(B.listedOn(r.bar_id,r.date))continue;
+  n+=db.prepare("DELETE FROM sets WHERE bar_id=? AND date=? AND id NOT IN (SELECT DISTINCT set_id FROM ratings WHERE set_id IS NOT NULL AND COALESCE(device_id,'') NOT LIKE 'seed-dev-%')").run(r.bar_id,r.date).changes;}
+ return n;}
+// Create the 4-slot grid for every bar on a night (idempotent). Bars before their start date are skipped.
 function ensureDay(date){db.prepare('INSERT OR IGNORE INTO bands(id,name) VALUES(?,?)').run(TBA_ID,TBA_NAME);
-db.prepare('UPDATE bands SET name=? WHERE id=? AND name<>?').run(TBA_NAME,TBA_ID,TBA_NAME);const bars=db.prepare('SELECT id FROM bars').all();
+db.prepare('UPDATE bands SET name=? WHERE id=? AND name<>?').run(TBA_NAME,TBA_ID,TBA_NAME);purgeUnlisted();
+ const B=require('./bars');const bars=db.prepare('SELECT id FROM bars').all().filter(b=>B.listedOn(b.id,date));
  const ins=db.prepare('INSERT OR IGNORE INTO sets(id,bar_id,band_id,date,set_start,set_end,set_window_id,source) VALUES(?,?,?,?,?,?,?,?)');let n=0;
  db.transaction(()=>{for(const b of bars)SLOTS.forEach((s,i)=>{if(isClosed(b.id,date,s[0])||slotTaken(b.id,date,i))return;n+=ins.run(`${date}-${b.id}-${i}`,b.id,TBA_ID,date,s[0],s[1],`${date}-slot${i}`,'grid').changes;});})();return n;}
 // Replace seed sample band names (band0..band19) on today/future nights with TBA.
@@ -119,8 +126,8 @@ function purgeRetiredListings(fromDate){const rows=db.prepare("SELECT id,bar_id,
   if(gm){const sl=SLOTS[+gm[1]];n+=db.prepare("UPDATE sets SET band_id=?,set_start=?,set_end=?,stage=NULL,source='grid',source_url=NULL WHERE id=?").run(TBA_ID,sl[0],sl[1],r.id).changes;}
   else n+=db.prepare('DELETE FROM sets WHERE id=?').run(r.id).changes;}
  return n;}
-function applyManual(fromDate){let n=0;for(const d of new Set(MANUAL.map(m=>m.date)))if(d>=fromDate)ensureDay(d);const bars=new Set(db.prepare('SELECT id FROM bars').all().map(b=>b.id));
- db.transaction(()=>{for(const m of MANUAL){if(m.date<fromDate||!bars.has(m.bar))continue;const bid=bandIdFor(m.band),si=slotFor(+m.start.slice(0,2)),end=manualEnd(m),stage=manualStage(m);
+function applyManual(fromDate){let n=0;for(const d of new Set(MANUAL.map(m=>m.date)))if(d>=fromDate)ensureDay(d);const BARS=require('./bars');const bars=new Set(db.prepare('SELECT id FROM bars').all().map(b=>b.id));
+ db.transaction(()=>{for(const m of MANUAL){if(m.date<fromDate||!bars.has(m.bar)||!BARS.listedOn(m.bar,m.date))continue;const bid=bandIdFor(m.band),si=slotFor(+m.start.slice(0,2)),end=manualEnd(m),stage=manualStage(m);
   // A stage beside the main floor is stored under an id that includes the start. Move a same-stage row
   // whose start is within 90 min onto the manual time and delete the other unrated copies, including a
   // rooftop set that was left on the grid-slot id. Reverting that id to TBA here would let the main-floor
@@ -190,9 +197,9 @@ async function refresh(dates){if(running)return running;running=(async()=>{const
   db.prepare("DELETE FROM sets WHERE date=? AND id GLOB '*-x*' AND id NOT IN (SELECT DISTINCT set_id FROM ratings WHERE set_id IS NOT NULL) AND EXISTS (SELECT 1 FROM sets t WHERE t.bar_id=sets.bar_id AND t.date=sets.date AND t.band_id=sets.band_id AND t.set_start=sets.set_start AND t.id<sets.id)").run(d);
   db.prepare("UPDATE sets SET band_id=?,source='grid',source_url=NULL WHERE date=? AND band_id IN (SELECT id FROM bands WHERE name LIKE 'TBD%' OR name LIKE 'TBA%') AND band_id<>?").run(TBA_ID,d,TBA_ID);
   dropSkippedDJs(d);}
- const bars=db.prepare('SELECT id,name FROM bars').all();
+ const BARS=require('./bars');const bars=db.prepare('SELECT id,name FROM bars').all();
  for(const b of bars){const per={},used0={};let src=null,diags=[];
-  for(const d of dates){let r;try{r=await SRC.barEvents(b.id,d)}catch(e){res.errors.push(b.id+': '+e.message);continue;}
+  for(const d of dates){if(!BARS.listedOn(b.id,d))continue;let r;try{r=await SRC.barEvents(b.id,d)}catch(e){res.errors.push(b.id+': '+e.message);continue;}
    diags=r.diags;if(r.source)src=r.source;const evs=r.events.slice().sort((x,y)=>(x.start<'03:00'?'24'+x.start:x.start).localeCompare(y.start<'03:00'?'24'+y.start:y.start));
    // Tonight: sources drop sets that already started or finished, so never downgrade tonight's
    // already-listed acts to TBA or delete them; only add/replace. Future nights get a full resync.
@@ -215,8 +222,8 @@ async function refresh(dates){if(running)return running;running=(async()=>{const
  try{applyManual(nightNow())}catch(e){res.errors.push('manual: '+e.message)}
  last=res;console.log('[lineup] refresh',JSON.stringify({dates,errors:res.errors}));return res;})();
  try{return await running}finally{running=null}}
-function start(){const tick=()=>{try{const n=nightNow();purgeRetiredListings(n);ensureDay(n);ensureDay(nextNight(n));clearSampleBands(n);applyManual(n);}catch(e){console.error('[lineup] grid',e)}};
+function start(){const tick=()=>{try{const n=nightNow();purgeRetiredListings(n);purgeUnlisted();ensureDay(n);ensureDay(nextNight(n));clearSampleBands(n);applyManual(n);}catch(e){console.error('[lineup] grid',e)}};
  tick();setInterval(tick,5*60e3); // night flip at 3 AM CT: grid for the new night appears within 5 min (and a day ahead)
  const run=()=>{const n=nightNow();refresh([n,nextNight(n)]).catch(e=>console.error('[lineup] refresh',e));};
  setTimeout(run,15e3);setInterval(run,H);} // hourly while awake; also runs ~15s after every boot/wake
-module.exports={dropSkippedDJs,applyManual,applyClosures,collapseManualDupes,dropRemovedManual,dropCoveredTba,purgeRetiredListings,dedupeManual,preferManual,isBarOwnSource,isAggregatorSource,isClosed,closedTonight,ensureDay,refresh,start,clearSampleBands,nextNight,status:()=>last,BAR_SOURCE};
+module.exports={dropSkippedDJs,applyManual,applyClosures,collapseManualDupes,dropRemovedManual,dropCoveredTba,purgeRetiredListings,purgeUnlisted,dedupeManual,preferManual,isBarOwnSource,isAggregatorSource,isClosed,closedTonight,ensureDay,refresh,start,clearSampleBands,nextNight,status:()=>last,BAR_SOURCE};
