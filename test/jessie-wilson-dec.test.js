@@ -37,10 +37,23 @@ test('Jessie Wilson keeps Friday Luke rooftop 2-6 and Saturday Bell Bottoms Up 4
   assert.equal(jessie('2026-12-25').length, 0);
   assert.equal(jessie('2026-12-26').length, 0);
 
+  const nye = jessie('2026-12-31');
+  assert.equal(nye.length, 1);
+  assert.deepEqual(
+    [nye[0].bar, nye[0].start, nye[0].end, nye[0].stage],
+    ['casarosa', '14:00', '17:00', 'First Floor']
+  );
+  assert.match(nye[0].source, /casarosanashville\.com\/music/);
+
   const standing = MANUAL.filter(m => m.band === 'Jessie Wilson' && m.date >= '2026-12-18');
-  assert.ok(standing.length >= 2);
+  assert.ok(standing.length >= 3);
   for (const m of standing) {
     assert.equal(OFF.has(m.date), false, m.date);
+    if (m.date === '2026-12-31') {
+      assert.deepEqual([m.bar, m.start, m.end, m.stage], ['casarosa', '14:00', '17:00', 'First Floor']);
+      assert.match(m.source, /casarosanashville\.com\/music/);
+      continue;
+    }
     const day = new Date(m.date + 'T12:00:00Z').getUTCDay();
     if (day === 5) {
       assert.deepEqual([m.bar, m.start, m.end, m.stage], ['luke32', '14:00', '18:00', 'Rooftop Stage']);
