@@ -43,9 +43,9 @@ test('/api/picks keeps its keys and the stored featured artist and bar', async (
   assert.equal(featured.bandSpotlight.name, 'Joe Barron');
   assert.equal(featured.barOfTheWeek.barId, 'postys');
   assert.equal(featured.barOfTheWeek.weekOf, '2026-11-16');
-  assert.equal(featured.hotRightNow.band, 'Donny Lee');
-  assert.equal(featured.hotRightNow.barId, 'boogiebar');
-  assert.equal(featured.hotRightNow.line, "Playing Hank Williams Jr.'s Boogie Bar today 6:30 PM to 12 AM.");
+  assert.equal(featured.hotRightNow.band, 'Morgan Alexander');
+  assert.equal(featured.hotRightNow.barId, 'wildhorse');
+  assert.equal(featured.hotRightNow.line, "Playing Luke Combs' Category 10 today 8 PM to 12 AM.");
   assert.deepEqual(Object.keys(featured.hotRightNow).sort(), ['band', 'barId', 'line']);
 
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'bt-picks-'));
@@ -77,10 +77,10 @@ test('/api/picks keeps its keys and the stored featured artist and bar', async (
     assert.equal(picks.barOfTheWeek.name, "Post Malone's Posty's");
     assert.equal(typeof picks.barOfTheWeek.weekOf, 'string');
     assert.equal(Object.prototype.hasOwnProperty.call(picks.barOfTheWeek, 'weekOf'), true);
-    assert.equal(picks.hotRightNow.band, 'Donny Lee');
-    assert.equal(picks.hotRightNow.barId, 'boogiebar');
-    assert.equal(picks.hotRightNow.barName, "Hank Williams Jr.'s Boogie Bar");
-    assert.equal(picks.hotRightNow.line, "Playing Hank Williams Jr.'s Boogie Bar today 6:30 PM to 12 AM.");
+    assert.equal(picks.hotRightNow.band, 'Morgan Alexander');
+    assert.equal(picks.hotRightNow.barId, 'wildhorse');
+    assert.equal(picks.hotRightNow.barName, "Luke Combs' Category 10");
+    assert.equal(picks.hotRightNow.line, "Playing Luke Combs' Category 10 today 8 PM to 12 AM.");
     assert.deepEqual(Object.keys(picks).sort(), ['bandSpotlight', 'barOfTheWeek', 'hotRightNow']);
 
     const bar = await (await fetch(base + '/api/bars/postys')).json();
@@ -137,10 +137,10 @@ test('a deploy updates Hot Right Now and leaves the host Featured Artist and Fea
       await new Promise(r => setTimeout(r, 250));
     }
     assert.ok(picks, 'server did not start');
-    assert.equal(picks.hotRightNow.band, 'Donny Lee');
-    assert.equal(picks.hotRightNow.barId, 'boogiebar');
-    assert.equal(picks.hotRightNow.barName, "Hank Williams Jr.'s Boogie Bar");
-    assert.equal(picks.hotRightNow.line, "Playing Hank Williams Jr.'s Boogie Bar today 6:30 PM to 12 AM.");
+    assert.equal(picks.hotRightNow.band, 'Morgan Alexander');
+    assert.equal(picks.hotRightNow.barId, 'wildhorse');
+    assert.equal(picks.hotRightNow.barName, "Luke Combs' Category 10");
+    assert.equal(picks.hotRightNow.line, "Playing Luke Combs' Category 10 today 8 PM to 12 AM.");
     assert.equal(picks.bandSpotlight.name, 'Conner Sweet Band');
     assert.equal(picks.bandSpotlight.story, 'Leave this Conner Sweet story.');
     assert.equal(picks.barOfTheWeek.barId, 'bootbarn');
@@ -155,8 +155,8 @@ test('a deploy updates Hot Right Now and leaves the host Featured Artist and Fea
     assert.equal(saved.barOfTheWeek.blurb, 'Leave this Stage blurb.');
     assert.equal(saved.barOfTheWeek.history, 'Leave this Stage history.');
     assert.equal(saved.barOfTheWeek.weekOf, '2026-11-16');
-    assert.equal(saved.hotRightNow.band, 'Donny Lee');
-    assert.equal(saved.hotRightNow.barId, 'boogiebar');
+    assert.equal(saved.hotRightNow.band, 'Morgan Alexander');
+    assert.equal(saved.hotRightNow.barId, 'wildhorse');
     assert.deepEqual(Object.keys(saved.hotRightNow).sort(), ['band', 'barId', 'line']);
     const seed = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'featured.json'), 'utf8'));
     assert.equal(seed.bandSpotlight.name, 'Joe Barron');
