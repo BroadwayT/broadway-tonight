@@ -31144,19 +31144,10 @@
    "date": "2026-12-31",
    "bar": "redneckriviera",
    "band": "Ashley Lynn",
-   "start": "22:00",
-   "end": "01:00",
+   "start": "21:00",
+   "end": "00:00",
    "stage": null,
-   "source": "Ashley Lynn Instagram flyer @ashleylynn0fficial (collab with @rnrbarnash), posted Dec 4 2026"
-  },
-  {
-   "date": "2027-01-01",
-   "bar": "redneckriviera",
-   "band": "Ashley Lynn",
-   "start": "22:00",
-   "end": "01:00",
-   "stage": null,
-   "source": "Ashley Lynn Instagram flyer @ashleylynn0fficial (collab with @rnrbarnash), posted Dec 4 2026"
+   "source": "John Rich's Redneck Riviera own events page https://www.redneckrivieranashville.com/events/, Thursday 12/31 9pm Ashley Lynn; seen Dec 29, 2026 morning. End not printed; start plus 3 hours."
   },
   {
    "date": "2027-01-02",
@@ -56627,11 +56618,11 @@
   {
    "date": "2026-12-29",
    "bar": "legends",
-   "band": "Chad Caprio",
+   "band": "The Other Guys",
    "start": "14:45",
    "end": "18:15",
    "stage": null,
-   "source": "Broadway Entertainment Booking calendar on Legends Corner own site https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get, Legends Corner, Tue Dec 29; seen Dec 23, 2026"
+   "source": "Legends Corner own Instagram story (@legendscorner), TUESDAY Live Music Lineup: 2:45PM-6:15PM THE OTHER GUYS; seen Dec 29, 2026 morning. A second Legends story says THE OTHER GUYS TUESDAY 2:15-6:15 pm. Kept the daily lineup start of 2:45 PM."
   },
   {
    "date": "2026-12-29",
@@ -56780,11 +56771,11 @@
   {
    "date": "2026-12-29",
    "bar": "jbjs",
-   "band": "Patrick Sharrow",
+   "band": "Mark Nemer-Rachel Stacy band/Rae Radick band",
    "start": "14:00",
    "end": "18:00",
    "stage": "Main Stage",
-   "source": "JBJ's Nashville own JamJuice bookings feed, Tue Dec 29; seen Dec 23, 2026"
+   "source": "JBJ's Nashville own JamJuice bookings feed, Tue Dec 29 14:00-18:00 Main Stage performer listed as Mark Nemer-Rachel Stacy band/Rae Radick band; seen Dec 29, 2026 morning"
   },
   {
    "date": "2026-12-29",
@@ -57538,14 +57529,6 @@
   },
   {
    "date": "2026-12-30",
-   "bar": "kanebrown",
-   "band": "Cami Nyx",
-   "start": "16:00",
-   "end": "20:00",
-   "source": "Kane Brown's On Broadway official Strumn public feed (venueId 198), Wed Dec 30 Cami Nyx 16:00-20:00; seen Dec 24, 2026 morning"
-  },
-  {
-   "date": "2026-12-30",
    "bar": "whiskeyrow",
    "band": "Thomas Larson",
    "start": "11:00",
@@ -58248,9 +58231,9 @@
    "date": "2026-12-31",
    "bar": "redneckriviera",
    "band": "Jay Bragg",
-   "start": "14:00",
-   "end": "17:00",
-   "source": "John Rich's Redneck Riviera own events page https://redneckrivieranashville.com/events/, Thu Dec 31 2pm Jay Bragg; end not given, start+3h (Nashville Music Calendar lists 14:00-17:00); seen Dec 24, 2026 night"
+   "start": "12:00",
+   "end": "15:00",
+   "source": "John Rich's Redneck Riviera own events page https://www.redneckrivieranashville.com/events/, Thursday 12/31 12pm Jay Bragg; seen Dec 29, 2026 morning. End not printed; start plus 3 hours."
   },
   {
    "date": "2026-12-31",
@@ -58264,9 +58247,9 @@
    "date": "2026-12-31",
    "bar": "redneckriviera",
    "band": "Megan Ruger",
-   "start": "18:00",
-   "end": "21:00",
-   "source": "John Rich's Redneck Riviera own events page https://redneckrivieranashville.com/events/, Thu Dec 31 6pm Megan Ruger; end not given, start+3h (Nashville Music Calendar lists 18:00-21:00); seen Dec 24, 2026 night"
+   "start": "16:00",
+   "end": "19:00",
+   "source": "John Rich's Redneck Riviera own events page https://www.redneckrivieranashville.com/events/, Thursday 12/31 4pm Megan Ruger; seen Dec 29, 2026 morning. End not printed; start plus 3 hours."
   },
   {
    "date": "2026-12-31",
@@ -60469,8 +60452,8 @@
    "bar": "kanebrown",
    "band": "Ross Reign",
    "start": "20:00",
-   "end": "00:00",
-   "source": "Kane Brown's On Broadway official embedded Strumn feed https://api.strumn.com/api/v1/public/events?widget=true&dateFrom=12/27/2026&dateTo=01/03/2027&venueId=198, Wed Dec 30 20:00-00:00 Band Ross Reign; seen Monday Dec 28, 2026 morning"
+   "end": "02:30",
+   "source": "Kane Brown's On Broadway official Strumn feed, Wed Dec 30 Ross Reign 20:00-02:30; seen Dec 29, 2026 morning"
   },
   {
    "date": "2026-12-30",
@@ -62100,6 +62083,1507 @@
    "end": "00:00",
    "stage": null,
    "source": "Lucky Bastard Saloon Instagram Story (@luckybastardsaloon, Tuesday 2026-12-29 lineup): Ricky Rooker 8:00 PM-12:00 AM"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "jbjs",
+   "band": "Mark Nemer-Rachel Stacy band/Rae Radick band",
+   "start": "16:00",
+   "end": "20:00",
+   "stage": "Rooftop",
+   "source": "JBJ's Nashville own JamJuice bookings feed, 2026-12-30; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "aldeans",
+   "band": "Ashley Christensen",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Dining Stage",
+   "source": "Jason Aldean's own music page https://jasonaldeansbar.com/nashville/music/, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "aldeans",
+   "band": "Johnny Cochran",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": "Rooftop Stage",
+   "source": "Jason Aldean's own music page https://jasonaldeansbar.com/nashville/music/, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "aldeans",
+   "band": "Rob Carter",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Dining Stage",
+   "source": "Jason Aldean's own music page https://jasonaldeansbar.com/nashville/music/, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "aldeans",
+   "band": "No Good Deed Band",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Rooftop Stage",
+   "source": "Jason Aldean's own music page https://jasonaldeansbar.com/nashville/music/, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "aldeans",
+   "band": "The Beasley Brothers",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Dining Stage",
+   "source": "Jason Aldean's own music page https://jasonaldeansbar.com/nashville/music/, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "aldeans",
+   "band": "Casey Jamerson",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Rooftop Stage",
+   "source": "Jason Aldean's own music page https://jasonaldeansbar.com/nashville/music/, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "aldeans",
+   "band": "Chase Ryan",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Dining Stage",
+   "source": "Jason Aldean's own music page https://jasonaldeansbar.com/nashville/music/, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "bellbottomsup",
+   "band": "Amber DeLaCruz",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Dining Stage",
+   "source": "Lainey Wilson's Bell Bottoms Up own music page https://bellbottomsupbar.com/music/, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "bellbottomsup",
+   "band": "Haden Carpenter",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": "Rooftop Stage",
+   "source": "Lainey Wilson's Bell Bottoms Up own music page https://bellbottomsupbar.com/music/, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "bellbottomsup",
+   "band": "Sam Paul Hayes",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Dining Stage",
+   "source": "Lainey Wilson's Bell Bottoms Up own music page https://bellbottomsupbar.com/music/, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "bellbottomsup",
+   "band": "Melissa Livingstone",
+   "start": "16:00",
+   "end": "19:00",
+   "stage": "Rooftop Stage",
+   "source": "Lainey Wilson's Bell Bottoms Up own music page https://bellbottomsupbar.com/music/, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "bellbottomsup",
+   "band": "Noah Silver",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Dining Stage",
+   "source": "Lainey Wilson's Bell Bottoms Up own music page https://bellbottomsupbar.com/music/, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "bellbottomsup",
+   "band": "Aly Cutter",
+   "start": "20:00",
+   "end": "23:00",
+   "stage": "Rooftop Stage",
+   "source": "Lainey Wilson's Bell Bottoms Up own music page https://bellbottomsupbar.com/music/, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "bellbottomsup",
+   "band": "Mike Beach",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Dining Stage",
+   "source": "Lainey Wilson's Bell Bottoms Up own music page https://bellbottomsupbar.com/music/, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "casarosa",
+   "band": "Devon Beck",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "First Floor",
+   "source": "Miranda Lambert's Casa Rosa own music page https://casarosanashville.com/music/, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "casarosa",
+   "band": "Jara Ward",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Cantina Rooftop",
+   "source": "Miranda Lambert's Casa Rosa own music page https://casarosanashville.com/music/, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "casarosa",
+   "band": "Rachel Schumacher",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "First Floor",
+   "source": "Miranda Lambert's Casa Rosa own music page https://casarosanashville.com/music/, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "casarosa",
+   "band": "Lexie Laplante",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Cantina Rooftop",
+   "source": "Miranda Lambert's Casa Rosa own music page https://casarosanashville.com/music/, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "casarosa",
+   "band": "Rylan Fowler",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "First Floor",
+   "source": "Miranda Lambert's Casa Rosa own music page https://casarosanashville.com/music/, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "casarosa",
+   "band": "Kaley & Co.",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Cantina Rooftop",
+   "source": "Miranda Lambert's Casa Rosa own music page https://casarosanashville.com/music/, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "casarosa",
+   "band": "Tanner Olsen",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "First Floor",
+   "source": "Miranda Lambert's Casa Rosa own music page https://casarosanashville.com/music/, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "kanebrown",
+   "band": "Jake Holder and The Misfits",
+   "start": "14:00",
+   "end": "18:00",
+   "source": "Kane Brown's On Broadway official Strumn feed, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "luke32",
+   "band": "Matt Poling",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Bank Floor Stage",
+   "source": "Luke's 32 Bridge own live music page https://lukes32bridge.com/live-music/, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "luke32",
+   "band": "Cameron Merrell",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Rooftop Stage",
+   "source": "Luke's 32 Bridge own live music page https://lukes32bridge.com/live-music/, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "luke32",
+   "band": "Justin Bryan",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Bank Floor Stage",
+   "source": "Luke's 32 Bridge own live music page https://lukes32bridge.com/live-music/, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "luke32",
+   "band": "Bobby McClendon",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Bank Floor Stage",
+   "source": "Luke's 32 Bridge own live music page https://lukes32bridge.com/live-music/, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "luke32",
+   "band": "Nick Walker",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Rooftop Stage",
+   "source": "Luke's 32 Bridge own live music page https://lukes32bridge.com/live-music/, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "luke32",
+   "band": "Tomlinson and Taylor",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Bank Floor Stage",
+   "source": "Luke's 32 Bridge own live music page https://lukes32bridge.com/live-music/, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "postys",
+   "band": "Tyler Barron",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Main Stage",
+   "source": "Post Malone's Posty's own music page https://postysbar.com/music/, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "postys",
+   "band": "Joe Barron",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Main Stage",
+   "source": "Post Malone's Posty's own music page https://postysbar.com/music/, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "postys",
+   "band": "Shane Rivers Band",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Main Stage",
+   "source": "Post Malone's Posty's own music page https://postysbar.com/music/, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "thisbar",
+   "band": "Jessie Rose & The Blue Collar Boys",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Main Stage",
+   "source": "Morgan Wallen's This Bar own music page https://mwthisbar.com/music/, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "thisbar",
+   "band": "Bryan Schaffer",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar own music page https://mwthisbar.com/music/, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "thisbar",
+   "band": "Reagan Woodside",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Main Stage",
+   "source": "Morgan Wallen's This Bar own music page https://mwthisbar.com/music/, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "thisbar",
+   "band": "Christopher Knagge",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Club Stage",
+   "source": "Morgan Wallen's This Bar own music page https://mwthisbar.com/music/, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "thisbar",
+   "band": "Ryan Ernest",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar own music page https://mwthisbar.com/music/, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "thisbar",
+   "band": "Griffin Sinclair",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Main Stage",
+   "source": "Morgan Wallen's This Bar own music page https://mwthisbar.com/music/, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "thisbar",
+   "band": "Amber DeLaCruz",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Club Stage",
+   "source": "Morgan Wallen's This Bar own music page https://mwthisbar.com/music/, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "thisbar",
+   "band": "Henry Martin",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar own music page https://mwthisbar.com/music/, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "thisbar",
+   "band": "Brian Thomas",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Main Stage",
+   "source": "Morgan Wallen's This Bar own music page https://mwthisbar.com/music/, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "thisbar",
+   "band": "Angie Rey",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar own music page https://mwthisbar.com/music/, 2027-01-01; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "aldeans",
+   "band": "Cameron Merrell",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Dining Stage",
+   "source": "Jason Aldean's own music page https://jasonaldeansbar.com/nashville/music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "aldeans",
+   "band": "Tyler Barron",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Rooftop Stage",
+   "source": "Jason Aldean's own music page https://jasonaldeansbar.com/nashville/music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "aldeans",
+   "band": "Ryan Ernest",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Dining Stage",
+   "source": "Jason Aldean's own music page https://jasonaldeansbar.com/nashville/music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "aldeans",
+   "band": "Tyson Hanes Band",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Rooftop Stage",
+   "source": "Jason Aldean's own music page https://jasonaldeansbar.com/nashville/music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "aldeans",
+   "band": "Griffin Sinclair",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Dining Stage",
+   "source": "Jason Aldean's own music page https://jasonaldeansbar.com/nashville/music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "aldeans",
+   "band": "Casey Jamerson",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Rooftop Stage",
+   "source": "Jason Aldean's own music page https://jasonaldeansbar.com/nashville/music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "aldeans",
+   "band": "Angie Rey",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Dining Stage",
+   "source": "Jason Aldean's own music page https://jasonaldeansbar.com/nashville/music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "bellbottomsup",
+   "band": "Chloe Lawson",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Dining Stage",
+   "source": "Lainey Wilson's Bell Bottoms Up own music page https://bellbottomsupbar.com/music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "bellbottomsup",
+   "band": "Lexie Laplante",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": "Rooftop Stage",
+   "source": "Lainey Wilson's Bell Bottoms Up own music page https://bellbottomsupbar.com/music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "bellbottomsup",
+   "band": "Christopher Knagge",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Dining Stage",
+   "source": "Lainey Wilson's Bell Bottoms Up own music page https://bellbottomsupbar.com/music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "bellbottomsup",
+   "band": "Ashley Christensen",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Dining Stage",
+   "source": "Lainey Wilson's Bell Bottoms Up own music page https://bellbottomsupbar.com/music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "bellbottomsup",
+   "band": "Tomlinson and Taylor",
+   "start": "20:00",
+   "end": "23:00",
+   "stage": "Rooftop Stage",
+   "source": "Lainey Wilson's Bell Bottoms Up own music page https://bellbottomsupbar.com/music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "bellbottomsup",
+   "band": "Brad Redlich",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Dining Stage",
+   "source": "Lainey Wilson's Bell Bottoms Up own music page https://bellbottomsupbar.com/music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "casarosa",
+   "band": "I Love You Goodbye",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "First Floor",
+   "source": "Miranda Lambert's Casa Rosa own music page https://casarosanashville.com/music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "casarosa",
+   "band": "Ariel McReynolds",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Cantina Rooftop",
+   "source": "Miranda Lambert's Casa Rosa own music page https://casarosanashville.com/music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "casarosa",
+   "band": "Dominique Hutchinson",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "First Floor",
+   "source": "Miranda Lambert's Casa Rosa own music page https://casarosanashville.com/music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "casarosa",
+   "band": "Amber DeLaCruz",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Cantina Rooftop",
+   "source": "Miranda Lambert's Casa Rosa own music page https://casarosanashville.com/music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "casarosa",
+   "band": "Adam Bruno",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "First Floor",
+   "source": "Miranda Lambert's Casa Rosa own music page https://casarosanashville.com/music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "casarosa",
+   "band": "Aly Cutter",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Cantina Rooftop",
+   "source": "Miranda Lambert's Casa Rosa own music page https://casarosanashville.com/music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "casarosa",
+   "band": "Josh Paige",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "First Floor",
+   "source": "Miranda Lambert's Casa Rosa own music page https://casarosanashville.com/music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "goodnight",
+   "band": "Sara Avalos / The Handsome Hangovers",
+   "start": "10:00",
+   "end": "14:00",
+   "source": "Jelly Roll's Goodnight Nashville official Strumn feed, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "kanebrown",
+   "band": "Cami Nyx",
+   "start": "10:00",
+   "end": "14:00",
+   "source": "Kane Brown's On Broadway official Strumn feed, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "luke32",
+   "band": "Kyle Elliott",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Bank Floor Stage",
+   "source": "Luke's 32 Bridge own live music page https://lukes32bridge.com/live-music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "luke32",
+   "band": "Mitch Carter",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Rooftop Stage",
+   "source": "Luke's 32 Bridge own live music page https://lukes32bridge.com/live-music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "luke32",
+   "band": "Rylan Fowler",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Bank Floor Stage",
+   "source": "Luke's 32 Bridge own live music page https://lukes32bridge.com/live-music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "luke32",
+   "band": "Kaley & Co.",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Rooftop Stage",
+   "source": "Luke's 32 Bridge own live music page https://lukes32bridge.com/live-music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "luke32",
+   "band": "Brian Thomas",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Bank Floor Stage",
+   "source": "Luke's 32 Bridge own live music page https://lukes32bridge.com/live-music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "luke32",
+   "band": "The Beasley Brothers",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Rooftop Stage",
+   "source": "Luke's 32 Bridge own live music page https://lukes32bridge.com/live-music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "luke32",
+   "band": "Bobby McClendon",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Bank Floor Stage",
+   "source": "Luke's 32 Bridge own live music page https://lukes32bridge.com/live-music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "postys",
+   "band": "Devon Beck",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Main Stage",
+   "source": "Post Malone's Posty's own music page https://postysbar.com/music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "postys",
+   "band": "Justin Bryan",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Main Stage",
+   "source": "Post Malone's Posty's own music page https://postysbar.com/music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "postys",
+   "band": "Bear Redell",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Main Stage",
+   "source": "Post Malone's Posty's own music page https://postysbar.com/music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "postys",
+   "band": "Erath Old",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Bar and Grill Stage",
+   "source": "Post Malone's Posty's own music page https://postysbar.com/music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "postys",
+   "band": "Tanner Olsen",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Bar and Grill Stage",
+   "source": "Post Malone's Posty's own music page https://postysbar.com/music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "thisbar",
+   "band": "Phillips Family Electric",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Main Stage",
+   "source": "Morgan Wallen's This Bar own music page https://mwthisbar.com/music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "thisbar",
+   "band": "Noah Silver",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar own music page https://mwthisbar.com/music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "thisbar",
+   "band": "Sheyna Gee",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Main Stage",
+   "source": "Morgan Wallen's This Bar own music page https://mwthisbar.com/music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "thisbar",
+   "band": "Haden Carpenter",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Club Stage",
+   "source": "Morgan Wallen's This Bar own music page https://mwthisbar.com/music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "thisbar",
+   "band": "Papa Bear & The Love Den",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar own music page https://mwthisbar.com/music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "thisbar",
+   "band": "Lazer & Levi",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Main Stage",
+   "source": "Morgan Wallen's This Bar own music page https://mwthisbar.com/music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "thisbar",
+   "band": "Nathan Wilson",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Club Stage",
+   "source": "Morgan Wallen's This Bar own music page https://mwthisbar.com/music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "thisbar",
+   "band": "Liz Labelle",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar own music page https://mwthisbar.com/music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "thisbar",
+   "band": "Chase Ryan",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Main Stage",
+   "source": "Morgan Wallen's This Bar own music page https://mwthisbar.com/music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "thisbar",
+   "band": "J. Hartley",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar own music page https://mwthisbar.com/music/, 2027-01-02; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "aldeans",
+   "band": "Ryan Ernest",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Dining Stage",
+   "source": "Jason Aldean's own music page https://jasonaldeansbar.com/nashville/music/, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "aldeans",
+   "band": "Johnny Cochran",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Rooftop Stage",
+   "source": "Jason Aldean's own music page https://jasonaldeansbar.com/nashville/music/, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "aldeans",
+   "band": "Ariel McReynolds",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Dining Stage",
+   "source": "Jason Aldean's own music page https://jasonaldeansbar.com/nashville/music/, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "aldeans",
+   "band": "Angie Rey",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Rooftop Stage",
+   "source": "Jason Aldean's own music page https://jasonaldeansbar.com/nashville/music/, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "aldeans",
+   "band": "Chloe Lawson",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Dining Stage",
+   "source": "Jason Aldean's own music page https://jasonaldeansbar.com/nashville/music/, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "aldeans",
+   "band": "Kaley & Co.",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Rooftop Stage",
+   "source": "Jason Aldean's own music page https://jasonaldeansbar.com/nashville/music/, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "aldeans",
+   "band": "Nick Walker",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Dining Stage",
+   "source": "Jason Aldean's own music page https://jasonaldeansbar.com/nashville/music/, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "bellbottomsup",
+   "band": "Shelton & HWY TENN",
+   "start": "09:00",
+   "end": "12:00",
+   "stage": "Dining Stage",
+   "source": "Lainey Wilson's Bell Bottoms Up own music page https://bellbottomsupbar.com/music/, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "bellbottomsup",
+   "band": "Amber DeLaCruz",
+   "start": "09:00",
+   "end": "12:00",
+   "stage": "Rooftop Stage",
+   "source": "Lainey Wilson's Bell Bottoms Up own music page https://bellbottomsupbar.com/music/, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "bellbottomsup",
+   "band": "Mitch Carter",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": "Dining Stage",
+   "source": "Lainey Wilson's Bell Bottoms Up own music page https://bellbottomsupbar.com/music/, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "bellbottomsup",
+   "band": "Sam Paul Hayes",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Rooftop Stage",
+   "source": "Lainey Wilson's Bell Bottoms Up own music page https://bellbottomsupbar.com/music/, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "bellbottomsup",
+   "band": "Noah Silver",
+   "start": "16:00",
+   "end": "19:00",
+   "stage": "Dining Stage",
+   "source": "Lainey Wilson's Bell Bottoms Up own music page https://bellbottomsupbar.com/music/, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "bellbottomsup",
+   "band": "Jessica Rose",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Rooftop Stage",
+   "source": "Lainey Wilson's Bell Bottoms Up own music page https://bellbottomsupbar.com/music/, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "bellbottomsup",
+   "band": "Lexie Laplante",
+   "start": "20:00",
+   "end": "23:00",
+   "stage": "Dining Stage",
+   "source": "Lainey Wilson's Bell Bottoms Up own music page https://bellbottomsupbar.com/music/, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "boogiebar",
+   "band": "Paul Juneau",
+   "start": "08:30",
+   "end": "12:00",
+   "stage": "main stage",
+   "source": "Hank Williams Jr.'s Boogie Bar own JamJuice bookings feed, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "boogiebar",
+   "band": "Lexie Rut",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "3rd Floor",
+   "source": "Hank Williams Jr.'s Boogie Bar own JamJuice bookings feed, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "boogiebar",
+   "band": "4 Dudes 1 Fiddle",
+   "start": "16:00",
+   "end": "20:00",
+   "stage": "main stage",
+   "source": "Hank Williams Jr.'s Boogie Bar own JamJuice bookings feed, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "boogiebar",
+   "band": "Millie",
+   "start": "20:00",
+   "end": "00:00",
+   "stage": "main stage",
+   "source": "Hank Williams Jr.'s Boogie Bar own JamJuice bookings feed, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "casarosa",
+   "band": "Ashley Chapman",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "First Floor",
+   "source": "Miranda Lambert's Casa Rosa own music page https://casarosanashville.com/music/, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "casarosa",
+   "band": "I Love You Goodbye",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": "Cantina Rooftop",
+   "source": "Miranda Lambert's Casa Rosa own music page https://casarosanashville.com/music/, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "casarosa",
+   "band": "Rachel Schumacher",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "First Floor",
+   "source": "Miranda Lambert's Casa Rosa own music page https://casarosanashville.com/music/, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "casarosa",
+   "band": "Jessie Rose & The Blue Collar Boys",
+   "start": "16:00",
+   "end": "19:00",
+   "stage": "Cantina Rooftop",
+   "source": "Miranda Lambert's Casa Rosa own music page https://casarosanashville.com/music/, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "casarosa",
+   "band": "Tanner Olsen",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "First Floor",
+   "source": "Miranda Lambert's Casa Rosa own music page https://casarosanashville.com/music/, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "casarosa",
+   "band": "Brad Redlich",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "First Floor",
+   "source": "Miranda Lambert's Casa Rosa own music page https://casarosanashville.com/music/, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "jbjs",
+   "band": "Patrick Sharrow",
+   "start": "09:00",
+   "end": "12:00",
+   "stage": "Main Stage",
+   "source": "JBJ's Nashville own JamJuice bookings feed, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "jbjs",
+   "band": "Kelsey Hickman",
+   "start": "16:00",
+   "end": "20:00",
+   "stage": "Main Stage",
+   "source": "JBJ's Nashville own JamJuice bookings feed, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "luke32",
+   "band": "Tyler Barron",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Bank Floor Stage",
+   "source": "Luke's 32 Bridge own live music page https://lukes32bridge.com/live-music/, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "luke32",
+   "band": "Ashley Christensen",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": "Rooftop Stage",
+   "source": "Luke's 32 Bridge own live music page https://lukes32bridge.com/live-music/, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "luke32",
+   "band": "Devon Beck",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Bank Floor Stage",
+   "source": "Luke's 32 Bridge own live music page https://lukes32bridge.com/live-music/, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "luke32",
+   "band": "Aly Cutter",
+   "start": "16:00",
+   "end": "19:00",
+   "stage": "Rooftop Stage",
+   "source": "Luke's 32 Bridge own live music page https://lukes32bridge.com/live-music/, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "luke32",
+   "band": "Josh Paige",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Bank Floor Stage",
+   "source": "Luke's 32 Bridge own live music page https://lukes32bridge.com/live-music/, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "luke32",
+   "band": "Dominique Hutchinson",
+   "start": "20:00",
+   "end": "23:00",
+   "stage": "Rooftop Stage",
+   "source": "Luke's 32 Bridge own live music page https://lukes32bridge.com/live-music/, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "luke32",
+   "band": "J. Hartley",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Bank Floor Stage",
+   "source": "Luke's 32 Bridge own live music page https://lukes32bridge.com/live-music/, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "postys",
+   "band": "Matt Poling",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Main Stage",
+   "source": "Post Malone's Posty's own music page https://postysbar.com/music/, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "postys",
+   "band": "Phillips Family Electric",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Main Stage",
+   "source": "Post Malone's Posty's own music page https://postysbar.com/music/, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "postys",
+   "band": "Brian Thomas",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Main Stage",
+   "source": "Post Malone's Posty's own music page https://postysbar.com/music/, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "postys",
+   "band": "No Good Deed Band",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Main Stage",
+   "source": "Post Malone's Posty's own music page https://postysbar.com/music/, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "thisbar",
+   "band": "Sheyna Gee",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Main Stage",
+   "source": "Morgan Wallen's This Bar own music page https://mwthisbar.com/music/, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "thisbar",
+   "band": "Kyle Elliott",
+   "start": "12:00",
+   "end": "15:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar own music page https://mwthisbar.com/music/, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "thisbar",
+   "band": "Rylan Fowler",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Main Stage",
+   "source": "Morgan Wallen's This Bar own music page https://mwthisbar.com/music/, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "thisbar",
+   "band": "Joe Barron",
+   "start": "16:00",
+   "end": "19:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar own music page https://mwthisbar.com/music/, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "thisbar",
+   "band": "Bobby McClendon",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Main Stage",
+   "source": "Morgan Wallen's This Bar own music page https://mwthisbar.com/music/, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "thisbar",
+   "band": "Brooke Taylor",
+   "start": "20:00",
+   "end": "23:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar own music page https://mwthisbar.com/music/, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "thisbar",
+   "band": "Bear Redell",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Main Stage",
+   "source": "Morgan Wallen's This Bar own music page https://mwthisbar.com/music/, 2027-01-03; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-04",
+   "bar": "boogiebar",
+   "band": "Hailey Dawn",
+   "start": "12:00",
+   "end": "16:00",
+   "stage": "main stage",
+   "source": "Hank Williams Jr.'s Boogie Bar own JamJuice bookings feed, 2027-01-04; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-04",
+   "bar": "boogiebar",
+   "band": "4 Dudes 1 Fiddle",
+   "start": "16:00",
+   "end": "20:00",
+   "stage": "main stage",
+   "source": "Hank Williams Jr.'s Boogie Bar own JamJuice bookings feed, 2027-01-04; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-04",
+   "bar": "bootbarn",
+   "band": "Shane Chisholm",
+   "start": "10:00",
+   "end": "14:15",
+   "stage": "Main Floor",
+   "source": "Broadway Entertainment Booking calendar used by The Stage on Broadway, 2027-01-04; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-04",
+   "bar": "bootbarn",
+   "band": "Blaine Bunting",
+   "start": "14:45",
+   "end": "18:15",
+   "stage": "Main Floor",
+   "source": "Broadway Entertainment Booking calendar used by The Stage on Broadway, 2027-01-04; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-04",
+   "bar": "bootbarn",
+   "band": "Three Lane",
+   "start": "18:45",
+   "end": "22:15",
+   "stage": "Main Floor",
+   "source": "Broadway Entertainment Booking calendar used by The Stage on Broadway, 2027-01-04; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-04",
+   "bar": "bootbarn",
+   "band": "Rachael Blount",
+   "start": "22:45",
+   "end": "02:30",
+   "stage": "Main Floor",
+   "source": "Broadway Entertainment Booking calendar used by The Stage on Broadway, 2027-01-04; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-04",
+   "bar": "goodnight",
+   "band": "Andrew Mack",
+   "start": "12:00",
+   "end": "16:00",
+   "source": "Jelly Roll's Goodnight Nashville official Strumn feed, 2027-01-04; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-04",
+   "bar": "goodnight",
+   "band": "Brian Russell Collins/Kenzi Whittington and The Boyz",
+   "start": "16:30",
+   "end": "20:30",
+   "source": "Jelly Roll's Goodnight Nashville official Strumn feed, 2027-01-04; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-04",
+   "bar": "goodnight",
+   "band": "Layken Urie",
+   "start": "21:00",
+   "end": "01:00",
+   "source": "Jelly Roll's Goodnight Nashville official Strumn feed, 2027-01-04; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-04",
+   "bar": "jbjs",
+   "band": "Nick Smith",
+   "start": "12:00",
+   "end": "16:00",
+   "stage": "Main Stage",
+   "source": "JBJ's Nashville own JamJuice bookings feed, 2027-01-04; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-04",
+   "bar": "jbjs",
+   "band": "The Future Legends",
+   "start": "16:00",
+   "end": "20:00",
+   "stage": "Main Stage",
+   "source": "JBJ's Nashville own JamJuice bookings feed, 2027-01-04; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-04",
+   "bar": "kanebrown",
+   "band": "Tyler Cannon Band",
+   "start": "12:00",
+   "end": "16:00",
+   "source": "Kane Brown's On Broadway official Strumn feed, 2027-01-04; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-04",
+   "bar": "kanebrown",
+   "band": "Jake Holder and The Misfits",
+   "start": "16:00",
+   "end": "20:00",
+   "source": "Kane Brown's On Broadway official Strumn feed, 2027-01-04; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-04",
+   "bar": "legends",
+   "band": "Noah Tellish",
+   "start": "10:00",
+   "end": "14:15",
+   "source": "Broadway Entertainment Booking calendar used by Legends Corner, 2027-01-04; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-04",
+   "bar": "legends",
+   "band": "Katie Marie",
+   "start": "14:45",
+   "end": "18:15",
+   "source": "Broadway Entertainment Booking calendar used by Legends Corner, 2027-01-04; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-04",
+   "bar": "legends",
+   "band": "Rachael Turner",
+   "start": "18:45",
+   "end": "22:15",
+   "source": "Broadway Entertainment Booking calendar used by Legends Corner, 2027-01-04; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-04",
+   "bar": "legends",
+   "band": "Aaron Patrick",
+   "start": "22:45",
+   "end": "02:30",
+   "source": "Broadway Entertainment Booking calendar used by Legends Corner, 2027-01-04; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-04",
+   "bar": "olered",
+   "band": "Morgan Alexander",
+   "start": "11:00",
+   "end": "15:00",
+   "source": "Ole Red Nashville own live music calendar https://olered.com/nashville/live-music/, 2027-01-04; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-04",
+   "bar": "olered",
+   "band": "Andrew Marshall",
+   "start": "15:30",
+   "end": "19:30",
+   "source": "Ole Red Nashville own live music calendar https://olered.com/nashville/live-music/, 2027-01-04; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-04",
+   "bar": "olered",
+   "band": "Mathew Barringer",
+   "start": "20:00",
+   "end": "00:00",
+   "source": "Ole Red Nashville own live music calendar https://olered.com/nashville/live-music/, 2027-01-04; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-04",
+   "bar": "whiskeybent",
+   "band": "Michael Leatherman (Duo)",
+   "start": "12:00",
+   "end": "15:00",
+   "source": "Michael Leatherman own events page https://michaelleatherman.com/events, standing Monday 12-3pm duo at Whiskey Bent, 2027-01-04; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-04",
+   "bar": "wildhorse",
+   "band": "J.P. Burr",
+   "start": "12:00",
+   "end": "15:00",
+   "source": "Luke Combs' Category 10 own calendar https://www.category10.com/nashville/calendar/, 2027-01-04; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-04",
+   "bar": "wildhorse",
+   "band": "Lydia Simonds",
+   "start": "15:30",
+   "end": "18:30",
+   "source": "Luke Combs' Category 10 own calendar https://www.category10.com/nashville/calendar/, 2027-01-04; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-04",
+   "bar": "wildhorse",
+   "band": "Johnny Widner",
+   "start": "19:00",
+   "end": "22:00",
+   "source": "Luke Combs' Category 10 own calendar https://www.category10.com/nashville/calendar/, 2027-01-04; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "acme",
+   "band": "Father Jumanji",
+   "start": "20:00",
+   "end": "23:00",
+   "stage": "First floor",
+   "source": "Acme Feed & Seed own Instagram story (@acmenashville), Friday 1.1 first floor: FATHER JUMANJI 8-11 PM; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "kanebrown",
+   "band": "Harlo",
+   "start": "21:00",
+   "end": "01:00",
+   "stage": "DUSK Rooftop",
+   "source": "Kane Brown's On Broadway official Strumn feed, Fri Jan 1 21:00-01:00 DUSK - ROOFTOP Harlo; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "nudies",
+   "band": "Jabe Burgess",
+   "start": "11:00",
+   "end": "14:00",
+   "source": "Jabe Burgess own Instagram story (@jabeburgess, posted Dec 28, 2026), NYE week show schedule: Sat - Nudies (solo) 11am-3; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "flp",
+   "band": "The Other Guys",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": "Honky Tonk",
+   "source": "Friends in Low Places own Instagram live music graphic (@friendsbarnash), shared by @isaacharrismusic about 20 hours before Dec 29, 2026 morning, week of Dec 28-Jan 3: The Other Guys; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "flp",
+   "band": "Lucas John",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "Honky Tonk",
+   "source": "Friends in Low Places own Instagram live music graphic (@friendsbarnash), shared by @isaacharrismusic about 20 hours before Dec 29, 2026 morning, week of Dec 28-Jan 3: Lucas John; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "flp",
+   "band": "Mathew Barringer",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "Honky Tonk",
+   "source": "Friends in Low Places own Instagram live music graphic (@friendsbarnash), shared by @isaacharrismusic about 20 hours before Dec 29, 2026 morning, week of Dec 28-Jan 3: Mathew Barringer; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "flp",
+   "band": "Liam Coleman",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "Honky Tonk",
+   "source": "Friends in Low Places own Instagram live music graphic (@friendsbarnash), shared by @isaacharrismusic about 20 hours before Dec 29, 2026 morning, week of Dec 28-Jan 3: Liam Coleman; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "flp",
+   "band": "Chris Shrader",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": "Honky Tonk",
+   "source": "Friends in Low Places own Instagram live music graphic (@friendsbarnash), shared by @isaacharrismusic about 20 hours before Dec 29, 2026 morning, week of Dec 28-Jan 3: Chris Shrader; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "flp",
+   "band": "Chris Lee & Sarah Spicer",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "Honky Tonk",
+   "source": "Friends in Low Places own Instagram live music graphic (@friendsbarnash), shared by @isaacharrismusic about 20 hours before Dec 29, 2026 morning, week of Dec 28-Jan 3: Chris Lee & Sarah Spicer; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "flp",
+   "band": "Jacob Morris",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "Honky Tonk",
+   "source": "Friends in Low Places own Instagram live music graphic (@friendsbarnash), shared by @isaacharrismusic about 20 hours before Dec 29, 2026 morning, week of Dec 28-Jan 3: Jacob Morris; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "flp",
+   "band": "Frankie Rae",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "Honky Tonk",
+   "source": "Friends in Low Places own Instagram live music graphic (@friendsbarnash), shared by @isaacharrismusic about 20 hours before Dec 29, 2026 morning, week of Dec 28-Jan 3: Frankie Rae; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "flp",
+   "band": "Kelly & Sarah",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": "Honky Tonk",
+   "source": "Friends in Low Places own Instagram live music graphic (@friendsbarnash), shared by @isaacharrismusic about 20 hours before Dec 29, 2026 morning, week of Dec 28-Jan 3: Kelly & Sarah; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "flp",
+   "band": "The Other'd",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "Honky Tonk",
+   "source": "Friends in Low Places own Instagram live music graphic (@friendsbarnash), shared by @isaacharrismusic about 20 hours before Dec 29, 2026 morning, week of Dec 28-Jan 3: The Other'd; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "flp",
+   "band": "Isaac Harris",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "Honky Tonk",
+   "source": "Friends in Low Places own Instagram live music graphic (@friendsbarnash), shared by @isaacharrismusic about 20 hours before Dec 29, 2026 morning, week of Dec 28-Jan 3: Isaac Harris; seen Dec 29, 2026 morning"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "flp",
+   "band": "Frankie Moody",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "Honky Tonk",
+   "source": "Friends in Low Places own Instagram live music graphic (@friendsbarnash), shared by @isaacharrismusic about 20 hours before Dec 29, 2026 morning, week of Dec 28-Jan 3: Frankie Moody; seen Dec 29, 2026 morning"
   },
   {
    "date": "2027-01-08",
