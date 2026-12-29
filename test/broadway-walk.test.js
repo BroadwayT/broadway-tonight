@@ -19,6 +19,7 @@ test('every bar lands on a Broadway block side or the nearby section, none dropp
   assert.equal(find('olered'), '3RD \u2013 4TH AVE north');
   assert.equal(find('honkytonkcentral'), '3RD \u2013 4TH AVE south');
   assert.equal(find('tootsies'), '4TH \u2013 5TH AVE north');
+  assert.equal(find('adcocks'), '4TH \u2013 5TH AVE south');
   assert.equal(find('rippys'), '4TH \u2013 5TH AVE south');
   for (const id of ['dochollidays', 'stillery', 'wildhorse', 'bellbottomsup', 'thisbar', 'teddys']) assert.equal(find(id), 'nearby', id);
 });

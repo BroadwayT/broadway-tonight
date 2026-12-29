@@ -3,7 +3,7 @@ const assert = require('node:assert/strict');
 const { spawn } = require('node:child_process');
 const fs = require('fs'), os = require('os'), path = require('path');
 const SEO = require('../seo.js');
-const { BARS } = require('../bars.js');
+const BARS = require('../bars.js');
 
 const ROOT = path.join(__dirname, '..');
 const PORT = 39000 + Math.floor(Math.random() * 1000);
@@ -42,7 +42,8 @@ test('sitemap.xml lists home, guides, and all 37 bar pages with the Nashville da
   for (const path of ['/guides', '/broadway-music-times', '/broadway-cover-charges', '/broadway-bar-map', '/broadway-rooftop-bars', '/new-years-eve-broadway']) {
     assert.ok(locs.includes('https://broadwaytonightnash.com' + path), path);
   }
-  for (const [id] of BARS) assert.ok(locs.includes('https://broadwaytonightnash.com/bar/' + id), id);
+  for (const [id] of BARS.listedBars('2026-12-11')) assert.ok(locs.includes('https://broadwaytonightnash.com/bar/' + id), id);
+  assert.equal(locs.includes('https://broadwaytonightnash.com/bar/adcocks'), false);
   assert.equal((xml.match(/<lastmod>2026-12-11<\/lastmod>/g) || []).length, 44);
   assert.match(xml, /<priority>1\.0<\/priority>/);
 });
@@ -69,7 +70,7 @@ for (const id of ['tootsies', 'olered']) {
     const r = await fetch(base + '/bar/' + id);
     assert.equal(r.status, 200);
     const html = await r.text();
-    const bar = BARS.find(b => b[0] === id);
+    const bar = BARS.BARS.find(b => b[0] === id);
     assert.ok(html.includes('<title>' + SEO.escHtml(bar[1]) + ' Live Music Tonight | Broadway Tonight Nashville</title>'));
     assert.match(html, /<meta name="description" content="[^"]*Lower Broadway, Nashville[^"]*">/);
     assert.ok(html.includes('<link rel="canonical" href="https://broadwaytonightnash.com/bar/' + id + '">'));

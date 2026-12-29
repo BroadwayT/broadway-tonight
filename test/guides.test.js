@@ -2,7 +2,8 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const { spawn } = require('node:child_process');
 const fs = require('fs'), os = require('os'), path = require('path');
-const { BARS } = require('../bars.js');
+const BARS = require('../bars.js');
+const LISTED = BARS.listedBars('2026-12-26');
 const SEO = require('../seo.js');
 
 const ROOT = path.join(__dirname, '..');
@@ -73,10 +74,11 @@ for (const pathName of GUIDE_PATHS) {
 
 test('/guides lists all 37 bars', async () => {
   const html = await (await fetch(base + '/guides')).text();
-  for (const [id, name] of BARS) {
+  for (const [id, name] of LISTED) {
     assert.ok(html.includes('/bar/' + id), id);
     assert.ok(html.includes(SEO.escHtml(name)), name);
   }
+  assert.equal(html.includes('/bar/adcocks'), false);
   assert.match(html, /100 block/);
   assert.match(html, /400 block/);
   assert.match(html, /500 block/);
@@ -89,7 +91,8 @@ test('/broadway-music-times shows live summary stats and all 37 bars earliest fi
   assert.match(html, /Latest finish today/);
   assert.match(html, /Bars with music by noon/);
   assert.match(html, /Named live sets today/);
-  for (const [id] of BARS) assert.ok(html.includes('/bar/' + id), id);
+  for (const [id] of LISTED) assert.ok(html.includes('/bar/' + id), id);
+  assert.equal(html.includes('/bar/adcocks'), false);
   assert.match(html, /First set/);
   assert.match(html, /Last set/);
 });
@@ -99,7 +102,8 @@ test('/broadway-cover-charges does not invent hours or age rules', async () => {
   assert.match(html, /free walk-in/i);
   assert.match(html, /Check with the bar/);
   assert.match(html, /21\+/);
-  for (const [id] of BARS) assert.ok(html.includes('/bar/' + id), id);
+  for (const [id] of LISTED) assert.ok(html.includes('/bar/' + id), id);
+  assert.equal(html.includes('/bar/adcocks'), false);
 });
 
 test('/broadway-bar-map notes The Second Fiddle closure and live set counts', async () => {
@@ -108,7 +112,8 @@ test('/broadway-bar-map notes The Second Fiddle closure and live set counts', as
   assert.match(html, /420 Broadway/);
   assert.match(html, /January 2026/);
   assert.match(html, /sets today/);
-  for (const [id] of BARS) assert.ok(html.includes('/bar/' + id), id);
+  for (const [id] of LISTED) assert.ok(html.includes('/bar/' + id), id);
+  assert.equal(html.includes('/bar/adcocks'), false);
 });
 
 test('/broadway-rooftop-bars lists rooftop rooms from schedule data', async () => {

@@ -6,7 +6,7 @@ const path = require('path');
 const { spawn } = require('node:child_process');
 const Database = require('better-sqlite3');
 const F = require('../public/lineup-filter');
-const { BARS } = require('../bars');
+const BARS = require('../bars');
 
 const ROOT = path.join(__dirname, '..');
 const HTML = fs.readFileSync(path.join(ROOT, 'public', 'index.html'), 'utf8');
@@ -184,8 +184,9 @@ test('lineup api reports today, the furthest date, and the bar list', async () =
   const row = db.prepare('SELECT MAX(date) AS d FROM sets WHERE date>=?').get(today);
   db.close();
   assert.equal(body.through, row.d);
-  assert.equal(body.bars.length, BARS.length);
-  assert.deepEqual(body.bars.map(b => b.id), BARS.map(b => b[0]));
+  const listed = BARS.listedBars(today);
+  assert.equal(body.bars.length, listed.length);
+  assert.deepEqual(body.bars.map(b => b.id), listed.map(b => b[0]));
   assert.equal(body.bars.find(b => b.id === 'tootsies').name, "Tootsie's Orchid Lounge");
   assert.equal(body.bars.find(b => b.id === 'bootbarn').name, 'The Stage on Broadway');
   const late = (body.sets || []).filter(s => s.set_end === '02:00');

@@ -212,16 +212,16 @@ app.use((req,res,next)=>{
 // ---- SEO: robots, sitemap, server-rendered head + JSON-LD + noscript lineup (no visible UI change) ----
 const SEO=require('./seo');
 const INDEX_HTML=path.join(__dirname,'public','index.html');
-const seoBars=()=>db.prepare('SELECT id,name,address FROM bars').all().sort((a,b)=>(BARS.STREET_ORDER[a.id]||99)-(BARS.STREET_ORDER[b.id]||99));
+const seoBars=(date=nightNow())=>db.prepare('SELECT id,name,address FROM bars').all().filter(b=>BARS.listedOn(b.id,date)).sort((a,b)=>(BARS.STREET_ORDER[a.id]||99)-(BARS.STREET_ORDER[b.id]||99));
 function seoSetsByBar(date,barId){
  const rows=barId?db.prepare('SELECT s.*,bd.name band FROM sets s JOIN bands bd ON bd.id=s.band_id WHERE s.date=? AND s.bar_id=?').all(date,barId)
   :db.prepare('SELECT s.*,bd.name band FROM sets s JOIN bands bd ON bd.id=s.band_id WHERE s.date=?').all(date);
- const by={};for(const r of rows){if(!LB.isLiveBand(r))continue;(by[r.bar_id]=by[r.bar_id]||[]).push(r);}
+ const by={};for(const r of rows){if(!LB.isLiveBand(r)||!BARS.listedOn(r.bar_id,date))continue;(by[r.bar_id]=by[r.bar_id]||[]).push(r);}
  for(const k of Object.keys(by))by[k].sort((a,b)=>nightKey(a.set_start)-nightKey(b.set_start));
  return by;}
 app.get('/robots.txt',(q,r)=>{r.type('text/plain').send(SEO.robotsTxt());});
-app.get('/sitemap.xml',(q,r)=>{r.set('Content-Type','application/xml; charset=utf-8').send(SEO.sitemapXml(seoBars(),nightNow()));});
-app.get(['/','/index.html'],(q,r,next)=>{try{const night=nightNow();const html=SEO.renderHome(fs.readFileSync(INDEX_HTML,'utf8'),{bars:seoBars(),byBar:seoSetsByBar(night),night});r.set('Cache-Control','no-cache').type('html').send(html);}catch(e){console.error('seo home',e.message);next();}});
+app.get('/sitemap.xml',(q,r)=>{const night=nightNow();r.set('Content-Type','application/xml; charset=utf-8').send(SEO.sitemapXml(seoBars(night),night));});
+app.get(['/','/index.html'],(q,r,next)=>{try{const night=nightNow();const html=SEO.renderHome(fs.readFileSync(INDEX_HTML,'utf8'),{bars:seoBars(night),byBar:seoSetsByBar(night),night});r.set('Cache-Control','no-cache').type('html').send(html);}catch(e){console.error('seo home',e.message);next();}});
 const GUIDES=require('./guides');
 function seoRoofBarIds(){
   const ids=new Set();
@@ -232,24 +232,25 @@ function seoRoofBarIds(){
 }
 function WALK_ROOF(stage){return require('./public/broadway-walk').isRoofStage(stage);}
 function sendGuide(render){return (q,r)=>{try{const night=nightNow();r.set('Cache-Control','no-cache').type('html').send(render(night));}catch(e){console.error('guide',e.message);r.status(500).type('text').send('Guide unavailable');}};}
-app.get('/guides',sendGuide(night=>GUIDES.renderGuidesHub({bars:seoBars(),byBar:seoSetsByBar(night),night})));
-app.get('/broadway-music-times',sendGuide(night=>GUIDES.renderMusicTimes({bars:seoBars(),byBar:seoSetsByBar(night),night})));
-app.get('/broadway-cover-charges',sendGuide(night=>GUIDES.renderCoverCharges({bars:seoBars(),byBar:seoSetsByBar(night),night})));
-app.get('/broadway-bar-map',sendGuide(night=>GUIDES.renderBarMap({bars:seoBars(),byBar:seoSetsByBar(night),night})));
-app.get('/broadway-rooftop-bars',sendGuide(night=>GUIDES.renderRooftops({bars:seoBars(),byBar:seoSetsByBar(night),night,roofBarIds:seoRoofBarIds()})));
-app.get('/new-years-eve-broadway',sendGuide(night=>GUIDES.renderNye({bars:seoBars(),nyeByBar:seoSetsByBar(GUIDES.NYE_DATE),night})));
+app.get('/guides',sendGuide(night=>GUIDES.renderGuidesHub({bars:seoBars(night),byBar:seoSetsByBar(night),night})));
+app.get('/broadway-music-times',sendGuide(night=>GUIDES.renderMusicTimes({bars:seoBars(night),byBar:seoSetsByBar(night),night})));
+app.get('/broadway-cover-charges',sendGuide(night=>GUIDES.renderCoverCharges({bars:seoBars(night),byBar:seoSetsByBar(night),night})));
+app.get('/broadway-bar-map',sendGuide(night=>GUIDES.renderBarMap({bars:seoBars(night),byBar:seoSetsByBar(night),night})));
+app.get('/broadway-rooftop-bars',sendGuide(night=>GUIDES.renderRooftops({bars:seoBars(night),byBar:seoSetsByBar(night),night,roofBarIds:seoRoofBarIds()})));
+app.get('/new-years-eve-broadway',sendGuide(night=>GUIDES.renderNye({bars:seoBars(GUIDES.NYE_DATE),nyeByBar:seoSetsByBar(GUIDES.NYE_DATE),night})));
 app.use(express.static(path.join(__dirname,'public'),{setHeaders(res,filePath){if(path.basename(filePath)==='sw.js'){res.set('Cache-Control','no-cache');res.set('Service-Worker-Allowed','/');}}}));
 // today through the furthest lineup date, plus the canonical bar list, for the public day filter.
-function lineupSpan(){
+function lineupSpan(date){
  const today=nightNow();
  const row=db.prepare('SELECT MAX(date) AS d FROM sets WHERE date>=?').get(today);
  const through=row&&/^\d{4}-\d{2}-\d{2}$/.test(row.d||'')&&row.d>=today?row.d:today;
- return {today,through,bars:BARS.BARS.map(b=>({id:b[0],name:b[1]}))};
+ const night=date&&/^\d{4}-\d{2}-\d{2}$/.test(date)?date:today;
+ return {today,through,bars:BARS.listedBars(night).map(b=>({id:b[0],name:b[1]}))};
 }
 app.get('/api/lineup',(req,res)=>{const date=(!req.query.date||req.query.date==='today')?nightNow():req.query.date;
- const rows=orderLineup(db.prepare(`SELECT s.*,b.name bar,bd.name band FROM sets s JOIN bars b ON b.id=s.bar_id JOIN bands bd ON bd.id=s.band_id WHERE s.date=? ORDER BY b.name,s.set_start`).all(date));
+ const rows=orderLineup(db.prepare(`SELECT s.*,b.name bar,bd.name band FROM sets s JOIN bars b ON b.id=s.bar_id JOIN bands bd ON bd.id=s.band_id WHERE s.date=? ORDER BY b.name,s.set_start`).all(date)).filter(r=>BARS.listedOn(r.bar_id,date));
  const mine=new Set(db.prepare('SELECT set_id FROM ratings WHERE device_id=?').all(req.deviceId).map(r=>r.set_id));
- const span=lineupSpan();
+ const span=lineupSpan(date);
  res.json({date,today:span.today,through:span.through,bars:span.bars,closedBars:span.bars.filter(b=>L.closedTonight(b.id,date)).map(b=>b.id),sets:tagEngaged(TIPS.decorate(hideNonBands(rows.map(r=>({...r,ratedByMe:mine.has(r.id)})))))});});
 const VIBES=new Set(['loud','chill','packed','dancing','tipsy']);
 function vibesForBars(barIds,windowH){
@@ -290,7 +291,8 @@ app.get('/api/leaderboards/streak',(q,r)=>r.json(cached('s',60e3,()=>withVibes(S
 app.get('/api/bars/:id/score',(q,r)=>r.json({tonight:S.tonight().find(s=>s.barId===q.params.id),week:S.week().find(s=>s.barId===q.params.id)}));
 app.get('/api/featured',(q,r)=>r.json(db.prepare('SELECT sp.*,b.name,b.address FROM sponsors sp JOIN bars b ON b.id=sp.bar_id WHERE day=? LIMIT 3').all(nightNow()).map(x=>({...x,sponsored:true,label:'Sponsored'}))));
 app.get('/api/bars/:id',(req,res)=>{const id=req.params.id;const bar=db.prepare('SELECT * FROM bars WHERE id=?').get(id);if(!bar)return res.status(404).json({error:'unknown bar'});
- const date=nightNow();const mine=new Set(db.prepare('SELECT set_id FROM ratings WHERE device_id=?').all(req.deviceId).map(r=>r.set_id));
+ const date=nightNow();if(!BARS.listedOn(id,date))return res.status(404).json({error:'unknown bar'});
+ const mine=new Set(db.prepare('SELECT set_id FROM ratings WHERE device_id=?').all(req.deviceId).map(r=>r.set_id));
  const sets=orderBarSets(db.prepare(`SELECT s.*,bd.name band FROM sets s JOIN bands bd ON bd.id=s.band_id WHERE s.bar_id=? AND s.date=? ORDER BY s.set_start`).all(id,date)).map(r=>({...r,ratedByMe:mine.has(r.id)}));
  const t=S.tonight().find(x=>x.barId===id);const tonight=t&&!t.visible?{...t,score:null,base:null}:t||null;
  const sponsored=!!db.prepare('SELECT 1 FROM sponsors WHERE bar_id=? AND day=?').get(id,date);
@@ -327,7 +329,7 @@ function hourCounts(windowH){
 app.get('/api/now',(req,res)=>{
   const date=nightNow(), hm=ctHM();
   const rows=db.prepare(`SELECT s.*,b.name bar,b.address,bd.name band FROM sets s JOIN bars b ON b.id=s.bar_id JOIN bands bd ON bd.id=s.band_id WHERE s.date=?`).all(date);
-  const live=hideNonBands(rows).filter(r=>inSet(hm,r.set_start,r.set_end))
+  const live=hideNonBands(rows).filter(r=>inSet(hm,r.set_start,r.set_end)&&BARS.listedOn(r.bar_id,date))
     .sort((a,b)=>(STREET_ORDER[a.bar_id]||99)-(STREET_ORDER[b.bar_id]||99))
     .map(r=>({barId:r.bar_id,bar:r.bar,address:r.address,band:r.band,bandId:r.band_id,setId:r.id,set_start:r.set_start,set_end:r.set_end,stage:stageOf(r)||null,streetOrder:STREET_ORDER[r.bar_id]||99}));
   res.json({date,ctTime:hm,nowPlaying:tagEngaged(TIPS.decorate(live))});
@@ -344,7 +346,7 @@ app.get('/api/pulse',(req,res)=>{
 app.get('/api/street',(req,res)=>{
   const date=nightNow(), hm=ctHM();
   const tonight=Object.fromEntries(S.tonight().map(s=>[s.barId,s]));
-  const bars=db.prepare('SELECT * FROM bars').all().sort((a,b)=>(STREET_ORDER[a.id]||99)-(STREET_ORDER[b.id]||99));
+  const bars=db.prepare('SELECT * FROM bars').all().filter(b=>BARS.listedOn(b.id,date)).sort((a,b)=>(STREET_ORDER[a.id]||99)-(STREET_ORDER[b.id]||99));
   const vibes=vibesForBars(bars.map(b=>b.id),6);
   const counts=hourCounts(6);
   const setsAll=db.prepare(`SELECT s.*,bd.name band FROM sets s JOIN bands bd ON bd.id=s.band_id WHERE s.date=?`).all(date);
@@ -373,7 +375,7 @@ app.get('/api/search',(req,res)=>{
   if(q.length<2)return res.json({q,date:today,today,matches:[]});
   const requested=String(req.query.date||'');
   const date=/^\d{4}-\d{2}-\d{2}$/.test(requested)?requested:today;
-  const rows=TIPS.decorate(db.prepare(`SELECT s.*,b.name bar,b.address,bd.name band FROM sets s JOIN bars b ON b.id=s.bar_id JOIN bands bd ON bd.id=s.band_id WHERE s.date=? AND lower(bd.name) LIKE ? ORDER BY s.set_start`).all(date,'%'+q+'%'));
+  const rows=TIPS.decorate(db.prepare(`SELECT s.*,b.name bar,b.address,bd.name band FROM sets s JOIN bars b ON b.id=s.bar_id JOIN bands bd ON bd.id=s.band_id WHERE s.date=? AND lower(bd.name) LIKE ? ORDER BY s.set_start`).all(date,'%'+q+'%')).filter(r=>BARS.listedOn(r.bar_id,date));
   const hm=ctHM();
   res.json({q,date,today,matches:hideNonBands(rows).map(r=>({id:r.id,barId:r.bar_id,bar:r.bar,address:r.address,band:r.band,set_start:r.set_start,set_end:r.set_end,stage:stageOf(r)||null,note:r.note||null,live:date===today&&inSet(hm,r.set_start,r.set_end),engaged:ENG.isEngaged(r),engagedIg:ENG.engagedInstagram(r)||null,ig:r.ig||null,igUrl:r.igUrl||null,tt:r.tt||null,ttUrl:r.ttUrl||null}))});
 });
@@ -408,7 +410,9 @@ app.get('/bar/underground',(q,r)=>r.redirect(302,'/'));
 app.get('/bar/:id',(q,r)=>{
  const id=q.params.id,bar=db.prepare('SELECT id,name,address FROM bars WHERE id=?').get(id);
  if(!bar)return r.sendFile(INDEX_HTML);
- try{const night=nightNow();const html=SEO.renderBar(fs.readFileSync(INDEX_HTML,'utf8'),{bar,bars:seoBars(),sets:seoSetsByBar(night,id)[id]||[],night});r.set('Cache-Control','no-cache').type('html').send(html);}
+ const night=nightNow();
+ if(!BARS.listedOn(id,night))return r.redirect(302,'/');
+ try{const html=SEO.renderBar(fs.readFileSync(INDEX_HTML,'utf8'),{bar,bars:seoBars(night),sets:seoSetsByBar(night,id)[id]||[],night});r.set('Cache-Control','no-cache').type('html').send(html);}
  catch(e){console.error('seo bar',e.message);r.sendFile(INDEX_HTML);}});
 const ADMIN_KEY=process.env.ADMIN_KEY||'';
 app.use('/api/admin',(q,r,n)=>{const k=String(q.get('x-admin-key')||q.query.key||'');const ok=ADMIN_KEY&&k.length===ADMIN_KEY.length&&crypto.timingSafeEqual(Buffer.from(k),Buffer.from(ADMIN_KEY));if(!ok)return r.status(401).json({error:'unauthorized'});n();});

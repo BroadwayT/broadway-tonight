@@ -38,6 +38,10 @@ function barFaqs(bar, sets, neighbors) {
 const SITE = 'https://broadwaytonightnash.com';
 const HOME_TITLE = 'Broadway Tonight | Live Music Lineup on Lower Broadway Nashville';
 const HOME_DESC = 'Live music lineup tonight on Lower Broadway in Nashville. See who is playing right now across 37 honky-tonks, bar by bar and set by set.';
+function homeDesc(barCount) {
+  const n = Number(barCount) > 0 ? Number(barCount) : 37;
+  return 'Live music lineup tonight on Lower Broadway in Nashville. See who is playing right now across ' + n + ' honky-tonks, bar by bar and set by set.';
+}
 
 function escHtml(s) {
   return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -188,15 +192,16 @@ function renderHome(html, { bars, byBar, night }) {
   const items = bars.map((b, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE + '/bar/' + encodeURIComponent(b.id), name: b.name }));
   const events = [];
   for (const b of bars) for (const s of byBar[b.id] || []) events.push(eventLd(b, s, night));
+  const desc = homeDesc(bars.length);
   const ld = {
     '@context': 'https://schema.org',
     '@graph': [
-      { '@type': 'WebSite', '@id': SITE + '/#website', name: 'Broadway Tonight', url: SITE + '/', description: HOME_DESC },
+      { '@type': 'WebSite', '@id': SITE + '/#website', name: 'Broadway Tonight', url: SITE + '/', description: desc },
       { '@type': 'ItemList', name: 'Lower Broadway bars', numberOfItems: items.length, itemListElement: items },
       ...(events.length ? [{ '@type': 'ItemList', name: 'Live bands tonight on Lower Broadway' + (label ? ', ' + label : ''), numberOfItems: events.length, itemListElement: events.map((e, i) => ({ '@type': 'ListItem', position: i + 1, item: e })) }] : [])
     ]
   };
-  const head = headTags({ title: HOME_TITLE, desc: HOME_DESC, canonical: SITE + '/', ld });
+  const head = headTags({ title: HOME_TITLE, desc, canonical: SITE + '/', ld });
   const noscript = '<h2>Live music tonight on Lower Broadway, Nashville' + (label ? ' (' + escHtml(label) + ')' : '') + '</h2>\n' +
     bars.map(b => {
       const sets = byBar[b.id] || [];
@@ -250,4 +255,4 @@ function renderBar(html, { bar, bars, sets, night }) {
   return inject(html, title, head, noscript);
 }
 
-module.exports = { SITE, HOME_TITLE, HOME_DESC, escHtml, jsonLd, isoAt, isoEnd, robotsTxt, sitemapXml, renderHome, renderBar, nightLabel, GUIDE_LOCS, barFaqs, sameBlock };
+module.exports = { SITE, HOME_TITLE, HOME_DESC, homeDesc, escHtml, jsonLd, isoAt, isoEnd, robotsTxt, sitemapXml, renderHome, renderBar, nightLabel, GUIDE_LOCS, barFaqs, sameBlock };
