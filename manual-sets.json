@@ -55964,8 +55964,8 @@
    "band": "Lazer & Levi",
    "start": "18:00",
    "end": "22:00",
-   "stage": null,
-   "source": "Lazer & Levi's own Instagram December schedule post (@lazerandlevi, 'Final shows of 2026', posted Dec 10, 2026), sent by CJ Dec 22, 2026. Artist lists 6-10p at Post Malone's."
+   "stage": "Main Stage",
+   "source": "Posty's official music page https://postysbar.com/music/ (Thursday 12/31/2026, Lazer & Levi, Main Stage, 6:00 pm). Lazer & Levi's own Instagram December schedule post (@lazerandlevi, 'Final shows of 2026', posted Dec 10, 2026) lists 6-10p at Post Malone's."
   },
   {
    "date": "2026-12-23",
@@ -61695,6 +61695,411 @@
    "end": "23:00",
    "stage": "Rooftop",
    "source": "Jelly Roll's Goodnight Nashville official Instagram Story (@goodnightnash, seen Dec 28, 2026 night): Battle of the Bands After Party on the rooftop, performance by Rictor, Tuesday December 29, 8 PM. End not given, start+3h."
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "aldeans",
+   "band": "Nick West",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Dining Stage",
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/ (Thursday 12/31/2026, Nick West, Dining Stage, 10:00 am; end not given, start+3h)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "aldeans",
+   "band": "Sam Paul Hayes",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Rooftop Stage",
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/ (Thursday 12/31/2026, Sam Paul Hayes, Rooftop Stage, 10:00 am; end not given, start+3h)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "aldeans",
+   "band": "Ariel McReynolds",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Dining Stage",
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/ (Thursday 12/31/2026, Ariel McReynolds, Dining Stage, 2:00 pm; end not given, start+3h)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "aldeans",
+   "band": "Ryan Spencer",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Rooftop Stage",
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/ (Thursday 12/31/2026, Ryan Spencer, Rooftop Stage, 2:00 pm; end not given, start+3h)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "aldeans",
+   "band": "Rylan Fowler",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Dining Stage",
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/ (Thursday 12/31/2026, Rylan Fowler, Dining Stage, 6:00 pm; end not given, start+3h)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "aldeans",
+   "band": "Casey Jamerson",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Dining Stage",
+   "source": "Jason Aldean's official music page https://jasonaldeansbar.com/nashville/music/ (Thursday 12/31/2026, Casey Jamerson, Dining Stage, 10:00 pm; end not given, start+3h; rooftop DJ skipped)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "bellbottomsup",
+   "band": "Nalani Rothrock",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Dining Stage",
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/ (Thursday 12/31/2026, Nalani Rothrock, Dining Stage, 10:00 am; end not given, start+3h)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "bellbottomsup",
+   "band": "Devon Beck",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Rooftop Stage",
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/ (Thursday 12/31/2026, Devon Beck, Rooftop Stage, 10:00 am; end not given, start+3h)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "bellbottomsup",
+   "band": "Dominique Hutchinson",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Dining Stage",
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/ (Thursday 12/31/2026, Dominique Hutchinson, Dining Stage, 2:00 pm; end not given, start+3h)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "bellbottomsup",
+   "band": "Lexie Laplante",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Rooftop Stage",
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/ (Thursday 12/31/2026, Lexie Laplante, Rooftop Stage, 2:00 pm; end not given, start+3h)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "bellbottomsup",
+   "band": "Melissa Livingstone",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Dining Stage",
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/ (Thursday 12/31/2026, Melissa Livingstone, Dining Stage, 6:00 pm; end not given, start+3h)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "bellbottomsup",
+   "band": "No Good Deed Band",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Rooftop Stage",
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/ (Thursday 12/31/2026, No Good Deed Band, Rooftop Stage, 6:00 pm; end not given, start+3h)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "bellbottomsup",
+   "band": "Nicole Sumerlyn",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Dining Stage",
+   "source": "Bell Bottoms Up official music page https://bellbottomsupbar.com/music/ (Thursday 12/31/2026, Nicole Sumerlyn, Dining Stage, 10:00 pm; end not given, start+3h; rooftop DJ skipped)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "casarosa",
+   "band": "Rachel Schumacher",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "First Floor",
+   "source": "Casa Rosa official music page https://casarosanashville.com/music/ (Thursday December 31, Rachel Schumacher, First Floor, 10 AM; end not given, start+3h)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "casarosa",
+   "band": "I Love You Goodbye",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Cantina Rooftop",
+   "source": "Casa Rosa official music page https://casarosanashville.com/music/ (Thursday December 31, I Love You Goodbye, Cantina Rooftop, 10 AM; end not given, start+3h)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "casarosa",
+   "band": "Jessie Wilson",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "First Floor",
+   "source": "Casa Rosa official music page https://casarosanashville.com/music/ (Thursday December 31, Jessie Wilson, First Floor, 2 PM; end not given, start+3h)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "casarosa",
+   "band": "Jessica Rose",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Cantina Rooftop",
+   "source": "Casa Rosa official music page https://casarosanashville.com/music/ (Thursday December 31, Jessica Rose, Cantina Rooftop, 2 PM; end not given, start+3h)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "casarosa",
+   "band": "Josh Paige",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "First Floor",
+   "source": "Casa Rosa official music page https://casarosanashville.com/music/ (Thursday December 31, Josh Paige, First Floor, 6 PM; end not given, start+3h)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "casarosa",
+   "band": "Amber DeLaCruz",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Cantina Rooftop",
+   "source": "Casa Rosa official music page https://casarosanashville.com/music/ (Thursday December 31, Amber DeLaCruz, Cantina Rooftop, 6 PM; end not given, start+3h)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "casarosa",
+   "band": "Liz Labelle",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "First Floor",
+   "source": "Casa Rosa official music page https://casarosanashville.com/music/ (Thursday December 31, Liz Labelle, First Floor, 10 PM; end not given, start+3h; Cantina Rooftop DJ skipped)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "luke32",
+   "band": "Haden Carpenter",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Bank Floor Stage",
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/ (Dec 31, Haden Carpenter, Bank Floor Stage, 10:00 AM; end not given, start+3h)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "luke32",
+   "band": "Johnny Cochran",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Rooftop Stage",
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/ (Dec 31, Johnny Cochran, Rooftop Stage, 10:00 AM; end not given, start+3h)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "luke32",
+   "band": "Reagan Woodside",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Bank Floor Stage",
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/ (Dec 31, Reagan Woodside, Bank Floor Stage, 2:00 PM; end not given, start+3h)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "luke32",
+   "band": "Joe Barron",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Rooftop Stage",
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/ (Dec 31, Joe Barron, Rooftop Stage, 2:00 PM; end not given, start+3h)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "luke32",
+   "band": "Bobby McClendon",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Bank Floor Stage",
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/ (Dec 31, Bobby McClendon, Bank Floor Stage, 6:00 PM; end not given, start+3h)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "luke32",
+   "band": "Mark Burke",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Rooftop Stage",
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/ (Dec 31, Mark Burke, Rooftop Stage, 6:00 PM; end not given, start+3h)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "luke32",
+   "band": "Shane Rivers Band",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Bank Floor Stage",
+   "source": "Luke's 32 Bridge official live music page https://lukes32bridge.com/live-music/ (Dec 31, Shane Rivers Band, Bank Floor Stage, 10:00 PM; end not given, start+3h; rooftop DJ skipped)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "postys",
+   "band": "Jara Ward",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Main Stage",
+   "source": "Posty's official music page https://postysbar.com/music/ (Thursday 12/31/2026, Jara Ward, Main Stage, 10:00 am; end not given, start+3h)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "postys",
+   "band": "Jessie Rose & The Blue Collar Boys",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Bar and Grill Stage",
+   "source": "Posty's official music page https://postysbar.com/music/ (Thursday 12/31/2026, Jessie Rose & The Blue Collar Boys, Bar and Grill Stage, 10:00 am; end not given, start+3h)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "postys",
+   "band": "Kyle Elliott",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Main Stage",
+   "source": "Posty's official music page https://postysbar.com/music/ (Thursday 12/31/2026, Kyle Elliott, Main Stage, 2:00 pm; end not given, start+3h)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "postys",
+   "band": "Matt Poling",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Bar and Grill Stage",
+   "source": "Posty's official music page https://postysbar.com/music/ (Thursday 12/31/2026, Matt Poling, Bar and Grill Stage, 2:00 pm; end not given, start+3h)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "postys",
+   "band": "Cameron Merrell",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Bar and Grill Stage",
+   "source": "Posty's official music page https://postysbar.com/music/ (Thursday 12/31/2026, Cameron Merrell, Bar and Grill Stage, 6:00 pm; end not given, start+3h)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "postys",
+   "band": "Tomlinson and Taylor",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Bar and Grill Stage",
+   "source": "Posty's official music page https://postysbar.com/music/ (Thursday 12/31/2026, Tomlinson and Taylor, Bar and Grill Stage, 10:00 pm; end not given, start+3h; Main Stage and rooftop DJs skipped)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "thisbar",
+   "band": "Tyler Barron",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Main Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (Thursday 12/31/2026, Tyler Barron, Main Stage, 10:00 am; end not given, start+3h)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "thisbar",
+   "band": "Brad Redlich",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Club Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (Thursday 12/31/2026, Brad Redlich, Club Stage, 10:00 am; end not given, start+3h)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "thisbar",
+   "band": "Ryan Jacobs",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (Thursday 12/31/2026, Ryan Jacobs, Rooftop Stage, 10:00 am; end not given, start+3h)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "thisbar",
+   "band": "Justin Bryan",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Main Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (Thursday 12/31/2026, Justin Bryan, Main Stage, 2:00 pm; end not given, start+3h)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "thisbar",
+   "band": "Phillips Family Electric",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Club Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (Thursday 12/31/2026, Phillips Family Electric, Club Stage, 2:00 pm; end not given, start+3h)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "thisbar",
+   "band": "Henry Martin",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (Thursday 12/31/2026, Henry Martin, Rooftop Stage, 2:00 pm; end not given, start+3h)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "thisbar",
+   "band": "Brian Thomas",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Main Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (Thursday 12/31/2026, Brian Thomas, Main Stage, 6:00 pm; end not given, start+3h)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "thisbar",
+   "band": "The Beasley Brothers",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Club Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (Thursday 12/31/2026, The Beasley Brothers, Club Stage, 6:00 pm; end not given, start+3h)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "thisbar",
+   "band": "Nathan Wilson",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (Thursday 12/31/2026, Nathan Wilson, Rooftop Stage, 6:00 pm; end not given, start+3h)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "thisbar",
+   "band": "Angie Rey",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Main Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (Thursday 12/31/2026, Angie Rey, Main Stage, 10:00 pm; end not given, start+3h; Club Stage DJ skipped)"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "thisbar",
+   "band": "J. Hartley",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": "Rooftop Stage",
+   "source": "Morgan Wallen's This Bar official music page https://mwthisbar.com/music/ (Thursday 12/31/2026, J. Hartley, Rooftop Stage, 10:00 pm; end not given, start+3h)"
+  },
+  {
+   "date": "2026-12-29",
+   "bar": "luckybastard",
+   "band": "Ricky Rooker",
+   "start": "20:00",
+   "end": "00:00",
+   "stage": null,
+   "source": "Lucky Bastard Saloon Instagram Story (@luckybastardsaloon, Tuesday 2026-12-29 lineup): Ricky Rooker 8:00 PM-12:00 AM"
   }
  ],
  "closures": [
