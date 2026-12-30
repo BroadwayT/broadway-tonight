@@ -63727,6 +63727,33 @@
    "end": "22:00",
    "stage": null,
    "source": "Lucky Bastard Saloon own live-bands page https://www.luckybastardsaloon.com/live-bands, 'Too Hot for Leather, Thu, Dec 31, 6:00 pm - 10:00 pm'; seen Dec 29, 2026 night TBA fill."
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "nudies",
+   "band": "Mike Riley",
+   "start": "14:30",
+   "end": "18:30",
+   "stage": "1st Floor",
+   "source": "Nudie's Honky Tonk official homepage https://www.nudieshonkytonk.com (This Week's Band Schedule, Wednesday column), seen Tuesday Dec 29, 2026 night; Wednesday 1st Floor 2:30PM"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "nudies",
+   "band": "Brandon Jackson",
+   "start": "18:30",
+   "end": "22:30",
+   "stage": "1st Floor",
+   "source": "Nudie's Honky Tonk official homepage https://www.nudieshonkytonk.com (This Week's Band Schedule, Wednesday column), seen Tuesday Dec 29, 2026 night; Wednesday 1st Floor 6:30PM"
+  },
+  {
+   "date": "2026-12-30",
+   "bar": "nudies",
+   "band": "Multi Ultra",
+   "start": "22:30",
+   "end": "02:00",
+   "stage": "1st Floor",
+   "source": "Nudie's Honky Tonk official homepage https://www.nudieshonkytonk.com (This Week's Band Schedule, Wednesday column), seen Tuesday Dec 29, 2026 night; Wednesday 1st Floor 10:30PM"
   }
  ],
  "closures": [
