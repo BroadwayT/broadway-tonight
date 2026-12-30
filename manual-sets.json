@@ -59138,11 +59138,11 @@
   {
    "date": "2027-01-02",
    "bar": "olered",
-   "band": "The Gray’s",
+   "band": "The Grays",
    "start": "14:30",
    "end": "17:30",
-   "stage": null,
-   "source": "Ole Red Nashville calendar widget (olered.com/nashville/live-music, POST olered.com/nashville/wp-admin/admin-ajax.php action=olered_get_calendar, args[date]=1/2/2027), venue exactly 'Ole Red Nashville', 'The Gray’s 2:30 PM - 5:30 PM'; seen Sunday Dec 27, 2026 morning"
+   "stage": "Rooftop",
+   "source": "The Grays' own Instagram post (@thegraysofficial, Dec 29, 2026): 'The Grays Live at Ole Red, The Rooftop, Saturday 2:30-5:30 PM, Broadway Nashville TN'"
   },
   {
    "date": "2027-01-02",
