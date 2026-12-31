@@ -20,6 +20,7 @@ test('engaged artists get their Instagram handle under the name, and notes stay 
   assert.match(html, /function engagedIgLink\(/);
   assert.match(html, /https:\/\/www\.instagram\.com\/\$\{encodeURIComponent\(h\)\}\//);
   assert.equal(ENG.engagedInstagram({ band: 'Wendy Newcomer' }), 'wendynewcomer');
+  assert.equal(ENG.engagedInstagram({ band: 'Wendy Newcomer & the Nashville Cats' }), 'wendynewcomer');
   assert.equal(ENG.engagedInstagram({ band: 'Isaac Cole' }), 'isaaccolemusic');
   assert.equal(ENG.engagedInstagram({ band: 'One Last Troubadour' }), 'onelasttroubadour');
   assert.equal(ENG.engagedInstagram({ band: 'Nick Smith' }), '');

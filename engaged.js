@@ -35,13 +35,13 @@ function load(){
   let list=[];try{list=JSON.parse(fs.readFileSync(FILE,'utf8'));}catch(e){list=[];}
   if(list&&list.bands)list=list.bands;
   if(!Array.isArray(list))list=[];
-  const names=new Set(),handles=new Set(),igByName=new Map(),nameByHandle=new Map();
+  const names=new Set(),handles=new Set(),igByName=new Map();
   const fileIg=igFromHandlesFile();
   for(const b of list){
     const n=normName(b&&b.name);if(n)names.add(n);
     const h=normHandle(b&&(b.instagram||b.handle));if(h)handles.add(h);
     const ig=h||(n&&fileIg.get(n))||'';
-    if(n&&ig&&HANDLE_RE.test(ig)){igByName.set(n,ig);nameByHandle.set(ig,n);}
+    if(n&&ig&&HANDLE_RE.test(ig)){igByName.set(n,ig);}
     else if(n&&ig)igByName.set(n,ig);
   }
   // Manual schedules sometimes name the act and put @handle in the source note.
@@ -49,7 +49,7 @@ function load(){
     for(const s of manual.sets||[]){
       const tags=[...String(s.source||'').matchAll(/@([a-z0-9._]+)/ig)].map(m=>m[1].toLowerCase());
       const t=tags.find(t=>handles.has(t));
-      if(t){const n=normName(s.band);if(n){names.add(n);const ig=nameByHandle.get(t);if(ig&&!igByName.has(n))igByName.set(n,ig);}}
+      if(t){const n=normName(s.band);if(n){names.add(n);if(HANDLE_RE.test(t)&&!igByName.has(n))igByName.set(n,t);}}
     }
   }catch(e){}
   cache={names,handles,igByName};mtime=st.mtimeMs;return cache;
