@@ -12,12 +12,13 @@ input:focus{outline:2px solid var(--neon);border-color:transparent}h2{font-size:
 button{width:100%;min-height:58px;border:0;border-radius:16px;background:var(--neon);color:#fff;font-size:20px;font-weight:800;box-shadow:0 0 22px rgba(255,45,149,.5)}
 button:disabled{opacity:.6}#toast{position:fixed;left:16px;right:16px;bottom:calc(86px + var(--safe-b));background:var(--lime);color:#000;font-weight:700;padding:14px;border-radius:12px;text-align:center;display:none}
 #toast.err{background:#ff5a5a;color:#fff}details.tips{margin-top:12px}details.tips summary{cursor:pointer;font-weight:600;color:#ffd60a}details.tips .hint{font-size:12px;opacity:.75;margin:6px 0}input[readonly]{opacity:.6}
+.lineups-note{margin:18px 0 0;color:var(--muted);font-size:12px;opacity:.75;text-align:center}
 </style></head><body>
 <div class="brand">Broadway Tonight</div><h1 id="name">Loading…</h1><p class="sub" id="sub">Update tonight's lineup</p>
 <form id="f"><div id="sets"></div><h2>Your contact (optional)</h2><div class="card">
 <label for="email">Email</label><input id="email" type="email" inputmode="email" autocomplete="email" placeholder="you@bar.com">
 <label for="phone">Phone</label><input id="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(615) 555-0100"></div>
-<div class="bar"><button id="save" type="submit" disabled>Save</button></div></form><div id="toast"></div>
+<div class="bar"><button id="save" type="submit" disabled>Save</button></div></form><p class="lineups-note">Lineups subject to change</p><div id="toast"></div>
 <script>
 const tok=location.pathname.split('/').filter(Boolean).pop(),api='/api/owner/'+encodeURIComponent(tok),$=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
