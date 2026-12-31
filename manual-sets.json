@@ -64798,24 +64798,6 @@
   },
   {
    "date": "2027-01-02",
-   "bar": "bellbottomsup",
-   "band": "Jessie Wilson",
-   "start": "16:00",
-   "end": "19:00",
-   "stage": "Rooftop Stage",
-   "source": "Lainey Wilson's Bell Bottoms Up own music page https://bellbottomsupbar.com/music/: 2027-01-02 16:00-19:00 Jessie Wilson; no end time given, used start + 3 hours; seen Dec 31, 2026"
-  },
-  {
-   "date": "2027-01-02",
-   "bar": "bootbarn",
-   "band": "Mac Watts",
-   "start": "10:00",
-   "end": "14:15",
-   "stage": "Main Floor",
-   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get: 2027-01-02 10:00-14:15 Mac Watts (Mac Watts | active | Main Floor/The Stage); seen Dec 31, 2026"
-  },
-  {
-   "date": "2027-01-02",
    "bar": "kanebrown",
    "band": "Logan Layman",
    "start": "18:00",
@@ -64996,15 +64978,6 @@
    "end": "14:15",
    "stage": "Main Floor",
    "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get: 2027-01-06 10:00-14:15 Easton Hamlin (Easton Hamlin | active | Main Floor/The Stage); seen Dec 31, 2026"
-  },
-  {
-   "date": "2027-01-06",
-   "bar": "bootbarn",
-   "band": "Mac Watts",
-   "start": "14:45",
-   "end": "18:15",
-   "stage": "Main Floor",
-   "source": "The Stage on Broadway own Broadway Entertainment Booking feed https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get: 2027-01-06 14:45-18:15 Mac Watts (Mac Watts | active | Main Floor/The Stage); seen Dec 31, 2026"
   },
   {
    "date": "2027-01-06",
