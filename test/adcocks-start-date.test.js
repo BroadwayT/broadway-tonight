@@ -103,7 +103,12 @@ test("before Jan 1 Adcock's is absent from tonight, street, sitemap, and the bar
     assert.equal(jan1.bars.some(b => b.id === 'adcocks'), true);
     const grid = (jan1.sets || []).filter(s => s.bar_id === 'adcocks');
     assert.equal(grid.length, 4, JSON.stringify(grid));
-    assert.ok(grid.every(s => s.band === 'Live bands all day' || s.band_id === 'tba' || s.source === 'grid'));
+    assert.deepEqual(grid.map(s => [s.band, s.set_start, s.set_end, s.stage, s.source]), [
+      ['4 Dudes 1 Fiddle', '10:30', '14:00', 'First Floor', 'manual'],
+      ['Hunter West', '14:00', '18:00', 'First Floor', 'manual'],
+      ['Christina Brennan', '18:00', '22:00', 'First Floor', 'manual'],
+      ["Riley's Naked", '22:00', '02:30', 'First Floor', 'manual']
+    ]);
   });
 });
 

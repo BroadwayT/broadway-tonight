@@ -64615,6 +64615,141 @@
    "end": "01:00",
    "stage": null,
    "source": "Teddy's Tavern own live music page https://teddystaverntn.com/calendar, \"Teddy's Live Music Schedule December 28, 2026 - January 3, 2027\", Thursday December 31 Main Floor Paige Madison 10:30 PM-Close; end 01:00 from Thursday hours to 1 AM; calendar updated Dec 30 2026"
+  },
+  {
+   "date": "2026-12-31",
+   "bar": "layla",
+   "band": "Hunter West",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Layla's Honky Tonk official Instagram story (@laylasnashville) resharing @hunterwest5492, story headed WEDNESDAY, text \"@Layla's 2-6 tomorrow, then 6 shows in 3 days this weekend\", seen night of Dec 30, 2026 PT. Wednesday's \"tomorrow\" is Thursday Dec 31, 2026, 2-6 PM."
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "adcocks",
+   "band": "4 Dudes 1 Fiddle",
+   "start": "10:30",
+   "end": "14:00",
+   "stage": "First Floor",
+   "source": "Adcock's Honky Tonk own live music page https://adcocksnash.com/live-music/, embedded JamJuice calendar, Friday Jan 1, 2027, 4 Dudes 1 Fiddle 10:30 AM-2:00 PM, First Floor."
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "adcocks",
+   "band": "Hunter West",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "First Floor",
+   "source": "Adcock's Honky Tonk own live music page https://adcocksnash.com/live-music/, embedded JamJuice calendar, Friday Jan 1, 2027, Hunter West 2:00 PM-6:00 PM, First Floor."
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "adcocks",
+   "band": "Christina Brennan",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "First Floor",
+   "source": "Adcock's Honky Tonk own live music page https://adcocksnash.com/live-music/, embedded JamJuice calendar, Friday Jan 1, 2027, Christina Brennan 6:00 PM-10:00 PM, First Floor."
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "adcocks",
+   "band": "Riley’s Naked",
+   "start": "22:00",
+   "end": "02:30",
+   "stage": "First Floor",
+   "source": "Adcock's Honky Tonk own live music page https://adcocksnash.com/live-music/, embedded JamJuice calendar, Friday Jan 1, 2027, Riley’s Naked 10:00 PM-2:30 AM, First Floor."
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "bootleggers",
+   "band": "Layken Urie Band",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Bootleggers Inn own event page https://www.bootleggersnashville.com/event-details/layken-urie-band-1, Fri, Jan 01, 2027, 10:00 PM – Jan 02, 2027, 2:00 AM."
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "dochollidays",
+   "band": "Luke Landers",
+   "start": "11:00",
+   "end": "15:00",
+   "stage": null,
+   "source": "Doc Holliday's own event page https://www.dochollidaysnashville.com/event-details/new-years-day-at-docs, Jan 01, 2027, 11 AM–3 PM Luke Landers."
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "dochollidays",
+   "band": "Peyton Winstead",
+   "start": "15:00",
+   "end": "19:00",
+   "stage": null,
+   "source": "Doc Holliday's own event page https://www.dochollidaysnashville.com/event-details/new-years-day-at-docs, Jan 01, 2027, 3–7 PM Peyton Winstead."
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "dochollidays",
+   "band": "Brian Reah",
+   "start": "19:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Doc Holliday's own event page https://www.dochollidaysnashville.com/event-details/new-years-day-at-docs, Jan 01, 2027, 7–10 PM Brian Reah."
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "dochollidays",
+   "band": "Jonny Gray",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Doc Holliday's own event page https://www.dochollidaysnashville.com/event-details/new-years-day-at-docs, Jan 01, 2027, 10 PM–2 AM Jonny Gray."
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "stillery",
+   "band": "Lacey Rashea",
+   "start": "15:30",
+   "end": "18:30",
+   "stage": null,
+   "source": "The Stillery Downtown Nashville own location page https://www.thestillery.com/locations/downtown-nashville/, January 1, 2027, 3:30 pm - 6:30 pm Lacey Rashea."
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "teddys",
+   "band": "Emily Miller",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Teddy's Tavern own live music page https://teddystaverntn.com/calendar, \"Teddy's Live Music Schedule December 28, 2026 - January 3, 2027\", Friday, January 1, Main Floor, Emily Miller 11:00 AM - 2:00 PM."
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "teddys",
+   "band": "Lucas Barela",
+   "start": "14:30",
+   "end": "18:00",
+   "stage": null,
+   "source": "Teddy's Tavern own live music page https://teddystaverntn.com/calendar, Friday, January 1, Main Floor, Lucas Barela 2:30 - 6:00 PM."
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "teddys",
+   "band": "Justine Blazer",
+   "start": "18:30",
+   "end": "22:00",
+   "stage": null,
+   "source": "Teddy's Tavern own live music page https://teddystaverntn.com/calendar, Friday, January 1, Main Floor, Justine Blazer 6:30 - 10 PM."
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "teddys",
+   "band": "Paige Madison",
+   "start": "22:30",
+   "end": "01:00",
+   "stage": null,
+   "source": "Teddy's Tavern own live music page https://teddystaverntn.com/calendar, Friday, January 1, Main Floor, Paige Madison 10:30 PM - Close; end 01:00 from Teddy's posted Friday hours 11 AM-1 AM."
   }
  ],
  "closures": [
