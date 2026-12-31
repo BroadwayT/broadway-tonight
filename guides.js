@@ -148,6 +148,7 @@ function layout({ title, desc, path, crumbs, faqs, body, night }) {
     '<p class="footer">Listings come from the bars, artists, and this site\'s live lineup. Set times can change. Hours, covers, and age rules that are not stored here are marked Check with the bar. Times are Nashville Central. ' +
     (night ? 'Lineup night: ' + esc(SEO.nightLabel(night)) + '. ' : '') +
     '<a href="/privacy">Privacy</a></p>' +
+    '<p class="lineups-note">Lineups subject to change</p>' +
     '</div><script src="/guides-signup.js"></script></body></html>';
 }
 

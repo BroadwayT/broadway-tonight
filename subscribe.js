@@ -244,11 +244,13 @@ function unsubscribeHtml(ok){
   h1{font-size:32px;line-height:1.05;margin:0 0 12px;letter-spacing:-.02em}
   p{font-size:16px;line-height:1.45;color:#c9c0d4;margin:0 0 18px}
   a{color:#ffd60a;font-weight:700;text-decoration:none}
+  .lineups-note{margin:28px 0 0;color:#9a91a8;font-size:12px;opacity:.8}
 </style></head><body><main>
 <p class="kicker">Broadway Tonight</p>
 <h1>${esc(title)}</h1>
 <p>${esc(detail)}</p>
 <p><a href="/">Back to tonight</a></p>
+<p class="lineups-note">Lineups subject to change</p>
 </main></body></html>`;
 }
 
