@@ -8,7 +8,7 @@ const express=require('express');
 
 const TZ='America/Chicago';
 const SOURCES=['instagram','tiktok','google','direct','other'];
-const LINKS=new Set(['website','instagram','tickets','tip']);
+const LINKS=new Set(['website','bar_website','instagram','tiktok','youtube','facebook','twitter','spotify','tickets','tip','maps','other']);
 const SELF_HOSTS=new Set(['broadwaytonightnash.com','broadway-tonight.onrender.com','localhost','127.0.0.1']);
 const BOT=/bot|spider|crawl|slurp|facebookexternalhit|embedly|quora|pinterest|slackbot|discordbot|telegrambot|whatsapp|applebot|headless|phantomjs|puppeteer|lighthouse|pagespeed|pingdom|uptimerobot|semrush|ahrefs|mj12bot|dotbot|petalbot|bytespider|gptbot|claudebot|amazonbot|yandex|baiduspider|duckduckbot|sogou|ia_archiver|bingpreview|linkedinbot|twitterbot|redditbot|curl\/|wget\/|python-requests|go-http-client|libwww|previewbot/i;
 

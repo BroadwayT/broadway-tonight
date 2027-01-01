@@ -20,7 +20,7 @@ const RETIRED = [
 test('the public page calls the sections Featured Artist and Featured Bar', () => {
   const html = fs.readFileSync(PUBLIC_HTML, 'utf8');
   assert.match(html, />Featured Artist</);
-  assert.equal((html.match(/>Featured Bar</g) || []).length, 2);
+  assert.equal((html.match(/>Featured Bar</g) || []).length, 3);
   assert.match(html, /· Featured Bar/);
   assert.match(html, /is the Featured Bar on Broadway Tonight/);
   assert.match(html, /· Featured Artist/);

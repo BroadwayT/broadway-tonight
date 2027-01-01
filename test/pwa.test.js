@@ -96,9 +96,10 @@ test('home-screen launch opens the lineup screen at the top, so featured cards c
   const home = html.slice(html.indexOf('id="panel-home"'), html.indexOf('id="panel-bar"'));
   const nowAt = home.indexOf('id="nowList"');
   const daysAt = home.indexOf('id="dayTabs"');
+  const stripAt = home.indexOf('id="featuredBarStrip"');
   const lineupAt = home.indexOf('id="lineupAnchor"');
   const featuredAt = home.indexOf('id="barOfWeek"');
-  assert.ok(daysAt > 0 && daysAt < nowAt && nowAt < lineupAt && featuredAt > lineupAt, 'opening order is day tabs, playing now, lineup, then featured cards');
+  assert.ok(daysAt > 0 && daysAt < stripAt && stripAt < nowAt && nowAt < lineupAt && featuredAt > lineupAt, 'opening order is day tabs, featured bar strip, playing now, lineup, then featured cards');
 });
 
 test('service worker uses a versioned shell cache and network-first lineup', () => {

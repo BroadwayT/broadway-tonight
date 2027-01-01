@@ -11,7 +11,8 @@ test('opening screen is the lineup view on the street photo, with a vertical now
   assert.match(html, /url\("\/media\/street\.jpg"\)/);
   assert.equal(fs.existsSync(path.join(ROOT, 'public', 'media', 'street.jpg')), true);
   const home = html.slice(html.indexOf('id="panel-home"'), html.indexOf('id="panel-bar"'));
-  assert.ok(home.indexOf('id="dayTabs"') < home.indexOf('PLAYING RIGHT NOW'));
+  assert.ok(home.indexOf('id="dayTabs"') < home.indexOf('id="featuredBarStrip"'));
+  assert.ok(home.indexOf('id="featuredBarStrip"') < home.indexOf('PLAYING RIGHT NOW'));
   assert.ok(home.indexOf('PLAYING RIGHT NOW') < home.indexOf('id="nowList"'));
   assert.ok(home.indexOf('id="nowList"') < home.indexOf('id="lineupAnchor"'));
   assert.ok(home.indexOf('id="lineupAnchor"') < home.indexOf('id="lineupFilter"'));
