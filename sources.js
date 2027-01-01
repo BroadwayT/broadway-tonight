@@ -21,6 +21,8 @@ const SOURCES={
  goodnight:[{type:'strumn',url:'https://goodnightnashville.com/',city:'Nashville',venueName:/goodnight nashville/i}],
  // Hank Williams Jr.'s Boogie Bar embeds a JamJuice schedule
  boogiebar:[{type:'jamjuice',url:'https://www.hanksnash.com/live-music',org:'69c2cfb8c12fc93411dfbda9'}],
+ // Adcock's Honky Tonk embeds a JamJuice schedule on its own live-music page. Rooftop is DJs only.
+ adcocks:[{type:'jamjuice',url:'https://adcocksnash.com/live-music/',org:'69b83d55276da721a6495024',skipDJ:true}],
 };
 // JSON-API sources (the bar's own site embeds these widgets). Return [{start,end,name,stage,url}] for night d (CT, 3 AM rollover).
 const API={
@@ -39,7 +41,7 @@ const API={
   const r=await fetch(u,{headers:{'User-Agent':UA,'Accept':'application/json'},signal:AbortSignal.timeout(20000)});diag.http=r.status;if(!r.ok)throw new Error('jamjuice http '+r.status);
   const j=await r.json();const out=[];
   for(const e of (Array.isArray(j)?j:[])){if(!e.performer||!e.performer.name||!e.startDateTime)continue;const a=ctParts(Date.parse(e.startDateTime));
-   if(nightOfMs(Date.parse(e.startDateTime))!==d)continue;out.push({start:a.time,end:e.endDateTime?ctParts(Date.parse(e.endDateTime)).time:null,name:e.performer.name,stage:e.jobSite&&e.jobSite.name||''});}
+   if(nightOfMs(Date.parse(e.startDateTime))!==d)continue;out.push({start:a.time,end:e.endDateTime?ctParts(Date.parse(e.endDateTime)).time:null,name:e.performer.name,stage:e.jobSite&&e.jobSite.name||'',raw:[e.performanceType,e.title].filter(Boolean).join(' ')});}
   return out;},
 };
 const robotsCache={};

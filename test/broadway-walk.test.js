@@ -21,6 +21,10 @@ test('every bar lands on a Broadway block side or the nearby section, none dropp
   assert.equal(find('tootsies'), '4TH \u2013 5TH AVE north');
   assert.equal(find('adcocks'), '4TH \u2013 5TH AVE south');
   assert.equal(find('rippys'), '4TH \u2013 5TH AVE south');
+  const south400 = L.blocks[3].south.map(x => x.barId);
+  assert.ok(south400.indexOf('flp') < south400.indexOf('adcocks'));
+  assert.ok(south400.indexOf('adcocks') < south400.indexOf('boogiebar'));
+  assert.equal(south400[south400.indexOf('adcocks') + 1], 'boogiebar');
   for (const id of ['dochollidays', 'stillery', 'wildhorse', 'bellbottomsup', 'thisbar', 'teddys']) assert.equal(find(id), 'nearby', id);
 });
 

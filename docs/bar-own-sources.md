@@ -28,3 +28,7 @@
 - Doc Holliday's Saloon: https://www.dochollidaysnashville.com/livemusic is a Wix events calendar. Dec 7 read "No events".
 - Teddy's Tavern: https://teddystaverntn.com/calendar still shows the Aug 3 to 9, 2026 schedule (stale).
 - Bandsintown venue pages return a bot check (403) to curl.
+
+## Morning lineup check, Friday January 1, 2027 (added pages)
+
+- Adcock's Honky Tonk: https://adcocksnash.com/live-music/ embeds JamJuice org `69b83d55276da721a6495024`. The page script labels First Floor as Main floor. Hours on https://adcocksnash.com/visit/: 10 AM to 2 AM every day through Sunday, January 3. Instagram @adcocksnash is linked from the bar site; the profile itself returned a login wall from this check.

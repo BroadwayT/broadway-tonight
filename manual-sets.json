@@ -64616,7 +64616,7 @@
    "band": "4 Dudes 1 Fiddle",
    "start": "10:30",
    "end": "14:00",
-   "stage": "First Floor",
+   "stage": "Main Floor",
    "source": "Adcock's Honky Tonk own live music page https://adcocksnash.com/live-music/, embedded JamJuice calendar, Friday Jan 1, 2027, 4 Dudes 1 Fiddle 10:30 AM-2:00 PM, First Floor."
   },
   {
@@ -64625,7 +64625,7 @@
    "band": "Hunter West",
    "start": "14:00",
    "end": "18:00",
-   "stage": "First Floor",
+   "stage": "Main Floor",
    "source": "Adcock's Honky Tonk own live music page https://adcocksnash.com/live-music/, embedded JamJuice calendar, Friday Jan 1, 2027, Hunter West 2:00 PM-6:00 PM, First Floor."
   },
   {
@@ -64634,7 +64634,7 @@
    "band": "Christina Brennan",
    "start": "18:00",
    "end": "22:00",
-   "stage": "First Floor",
+   "stage": "Main Floor",
    "source": "Adcock's Honky Tonk own live music page https://adcocksnash.com/live-music/, embedded JamJuice calendar, Friday Jan 1, 2027, Christina Brennan 6:00 PM-10:00 PM, First Floor."
   },
   {
@@ -64643,7 +64643,7 @@
    "band": "Riley’s Naked",
    "start": "22:00",
    "end": "02:30",
-   "stage": "First Floor",
+   "stage": "Main Floor",
    "source": "Adcock's Honky Tonk own live music page https://adcocksnash.com/live-music/, embedded JamJuice calendar, Friday Jan 1, 2027, Riley’s Naked 10:00 PM-2:30 AM, First Floor."
   },
   {
@@ -64750,7 +64750,7 @@
    "band": "Highway Mannequins",
    "start": "10:30",
    "end": "14:00",
-   "stage": "First Floor",
+   "stage": "Main Floor",
    "source": "Adcock's Honky Tonk own live music page embedded JamJuice calendar https://jamjuice.com/api/embed/organizations/69b83d55276da721a6495024/bookings: 2027-01-02: Highway Mannequins, 10:30-14:00; First Floor; Official Adcock's live-music page https://adcocksnash.com/live-music/ embeds this feed; Band @ Adcock's Honkytonk; seen Dec 31, 2026"
   },
   {
@@ -64759,7 +64759,7 @@
    "band": "Ashton Smith",
    "start": "14:00",
    "end": "18:00",
-   "stage": "First Floor",
+   "stage": "Main Floor",
    "source": "Adcock's Honky Tonk own live music page embedded JamJuice calendar https://jamjuice.com/api/embed/organizations/69b83d55276da721a6495024/bookings: 2027-01-02: Ashton Smith, 14:00-18:00; First Floor; Official Adcock's live-music page https://adcocksnash.com/live-music/ embeds this feed; Band @ Ernest Tubb Record Shop; seen Dec 31, 2026"
   },
   {
@@ -64768,7 +64768,7 @@
    "band": "Christina Brennan",
    "start": "18:00",
    "end": "22:00",
-   "stage": "First Floor",
+   "stage": "Main Floor",
    "source": "Adcock's Honky Tonk own live music page embedded JamJuice calendar https://jamjuice.com/api/embed/organizations/69b83d55276da721a6495024/bookings: 2027-01-02: Christina Brennan, 18:00-22:00; First Floor; Official Adcock's live-music page https://adcocksnash.com/live-music/ embeds this feed; Band @ Adcock's Honkytonk; seen Dec 31, 2026"
   },
   {
@@ -64777,7 +64777,7 @@
    "band": "Riley's Naked",
    "start": "22:00",
    "end": "02:30",
-   "stage": "First Floor",
+   "stage": "Main Floor",
    "source": "Adcock's Honky Tonk own live music page embedded JamJuice calendar https://jamjuice.com/api/embed/organizations/69b83d55276da721a6495024/bookings: 2027-01-02: Riley's Naked, 22:00-02:30; First Floor; Official Adcock's live-music page https://adcocksnash.com/live-music/ embeds this feed; Band @ Adcock's Honkytonk; seen Dec 31, 2026"
   },
   {
@@ -64826,7 +64826,7 @@
    "band": "Justin Foster",
    "start": "10:30",
    "end": "14:00",
-   "stage": "First Floor",
+   "stage": "Main Floor",
    "source": "Adcock's Honky Tonk own live music page embedded JamJuice calendar https://jamjuice.com/api/embed/organizations/69b83d55276da721a6495024/bookings: 2027-01-03: Justin Foster, 10:30-14:00; First Floor; Official Adcock's live-music page https://adcocksnash.com/live-music/ embeds this feed; Band @ Adcock's Honkytonk; seen Dec 31, 2026"
   },
   {
@@ -64835,7 +64835,7 @@
    "band": "Hunter West",
    "start": "14:00",
    "end": "18:00",
-   "stage": "First Floor",
+   "stage": "Main Floor",
    "source": "Adcock's Honky Tonk own live music page embedded JamJuice calendar https://jamjuice.com/api/embed/organizations/69b83d55276da721a6495024/bookings: 2027-01-03: Hunter West, 14:00-18:00; First Floor; Official Adcock's live-music page https://adcocksnash.com/live-music/ embeds this feed; Band @ Adcock's Honkytonk; seen Dec 31, 2026"
   },
   {
@@ -64844,7 +64844,7 @@
    "band": "Pete's Diary",
    "start": "18:00",
    "end": "22:00",
-   "stage": "First Floor",
+   "stage": "Main Floor",
    "source": "Adcock's Honky Tonk own live music page embedded JamJuice calendar https://jamjuice.com/api/embed/organizations/69b83d55276da721a6495024/bookings: 2027-01-03: Pete's Diary, 18:00-22:00; First Floor; Official Adcock's live-music page https://adcocksnash.com/live-music/ embeds this feed; Band @ Adcock's Honkytonk; seen Dec 31, 2026"
   },
   {
@@ -65886,6 +65886,24 @@
    "end": "22:00",
    "stage": "Main Stage",
    "source": "@bearredell verified Instagram post 'January 2027 Upcoming Shows' flyer (sent by CJ Jan 1, 2027)"
+  },
+  {
+   "date": "2027-01-08",
+   "bar": "adcocks",
+   "band": "4 Dudes 1 Fiddle",
+   "start": "10:30",
+   "end": "14:00",
+   "stage": "Main Floor",
+   "source": "Adcock's Honky Tonk own live music page https://adcocksnash.com/live-music/, embedded JamJuice calendar https://jamjuice.com/api/embed/organizations/69b83d55276da721a6495024/bookings, Friday Jan 8, 2027, 4 Dudes 1 Fiddle 10:30 AM-2:00 PM. Feed lists First Floor; the bar page labels that floor Main floor. Seen Jan 1, 2027."
+  },
+  {
+   "date": "2027-01-09",
+   "bar": "adcocks",
+   "band": "Highway Mannequins",
+   "start": "10:30",
+   "end": "14:00",
+   "stage": "Main Floor",
+   "source": "Adcock's Honky Tonk own live music page https://adcocksnash.com/live-music/, embedded JamJuice calendar https://jamjuice.com/api/embed/organizations/69b83d55276da721a6495024/bookings, Saturday Jan 9, 2027, Highway Mannequins 10:30 AM-2:00 PM. Feed lists First Floor; the bar page labels that floor Main floor. Seen Jan 1, 2027."
   }
  ],
  "closures": [
