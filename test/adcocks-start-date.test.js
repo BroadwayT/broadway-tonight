@@ -11,6 +11,8 @@ const db = require('../db');
 const BARS = require('../bars');
 const L = require('../lineup');
 const SOCIAL = require('../socials');
+const SRC = require('../sources');
+const MANUAL = require('../manual-sets.json').sets;
 
 BARS.upsertBars(db);
 
@@ -41,6 +43,34 @@ test("Adcock's is on the canonical list at 417 Broadway with a Jan 1 2027 start"
   const stored = db.prepare('SELECT name,address FROM bars WHERE id=?').get('adcocks');
   assert.equal(stored.name, "Adcock's Honky Tonk");
   assert.equal(stored.address, '417 Broadway');
+});
+
+test("Adcock's own JamJuice source skips DJ sets and manual-sets.json lists every named band set from Jan 1 onward", () => {
+  assert.deepEqual(SRC.SOURCES.adcocks, [{ type: 'jamjuice', url: 'https://adcocksnash.com/live-music/', org: '69b83d55276da721a6495024', skipDJ: true }]);
+  assert.equal(SRC.keepAct(SRC.SOURCES.adcocks[0], { name: 'Riley Naked', raw: 'DJ Rooftop' }), false);
+  assert.equal(SRC.keepAct(SRC.SOURCES.adcocks[0], { name: 'Hunter West', raw: 'Band Band @ Adcock\'s Honkytonk' }), true);
+  const listed = MANUAL.filter(m => m.bar === 'adcocks' && m.date >= '2027-01-01')
+    .map(m => [m.date, m.band, m.start, m.end, m.stage])
+    .sort((a, b) => a[0].localeCompare(b[0]) || a[2].localeCompare(b[2]));
+  assert.deepEqual(listed, [
+    ['2027-01-01', '4 Dudes 1 Fiddle', '10:30', '14:00', 'Main Floor'],
+    ['2027-01-01', 'Hunter West', '14:00', '18:00', 'Main Floor'],
+    ['2027-01-01', 'Christina Brennan', '18:00', '22:00', 'Main Floor'],
+    ['2027-01-01', 'Riley’s Naked', '22:00', '02:30', 'Main Floor'],
+    ['2027-01-02', 'Highway Mannequins', '10:30', '14:00', 'Main Floor'],
+    ['2027-01-02', 'Ashton Smith', '14:00', '18:00', 'Main Floor'],
+    ['2027-01-02', 'Christina Brennan', '18:00', '22:00', 'Main Floor'],
+    ['2027-01-02', "Riley's Naked", '22:00', '02:30', 'Main Floor'],
+    ['2027-01-03', 'Justin Foster', '10:30', '14:00', 'Main Floor'],
+    ['2027-01-03', 'Hunter West', '14:00', '18:00', 'Main Floor'],
+    ['2027-01-03', "Pete's Diary", '18:00', '22:00', 'Main Floor'],
+    ['2027-01-08', '4 Dudes 1 Fiddle', '10:30', '14:00', 'Main Floor'],
+    ['2027-01-09', 'Highway Mannequins', '10:30', '14:00', 'Main Floor']
+  ]);
+  for (const m of MANUAL.filter(row => row.bar === 'adcocks' && row.date >= '2027-01-01')) {
+    assert.match(m.source, /https:\/\/adcocksnash\.com\/live-music\//);
+    assert.equal(/nashvillelineup\.com|nashvillemusiccalendar\.com/i.test(m.source), false);
+  }
 });
 
 test("Adcock's placeholder grid starts on 2027-01-01 and earlier leftover rows are purged", () => {
@@ -104,10 +134,10 @@ test("before Jan 1 Adcock's is absent from tonight, street, sitemap, and the bar
     const grid = (jan1.sets || []).filter(s => s.bar_id === 'adcocks');
     assert.equal(grid.length, 4, JSON.stringify(grid));
     assert.deepEqual(grid.map(s => [s.band, s.set_start, s.set_end, s.stage, s.source]), [
-      ['4 Dudes 1 Fiddle', '10:30', '14:00', 'First Floor', 'manual'],
-      ['Hunter West', '14:00', '18:00', 'First Floor', 'manual'],
-      ['Christina Brennan', '18:00', '22:00', 'First Floor', 'manual'],
-      ["Riley's Naked", '22:00', '02:30', 'First Floor', 'manual']
+      ['4 Dudes 1 Fiddle', '10:30', '14:00', 'Main Floor', 'manual'],
+      ['Hunter West', '14:00', '18:00', 'Main Floor', 'manual'],
+      ['Christina Brennan', '18:00', '22:00', 'Main Floor', 'manual'],
+      ["Riley's Naked", '22:00', '02:30', 'Main Floor', 'manual']
     ]);
   });
 });
