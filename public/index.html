@@ -310,6 +310,24 @@ details.earlier[open] summary:before{content:"▾ "}
 .day-tabs button span{display:block;font-family:"Bebas Neue",Impact,sans-serif;font-size:20px;line-height:1;margin-top:1px;font-weight:400}
 .day-tabs button.on{background:#e4c56a;border-color:#e4c56a;color:#1a1408}
 .day-tabs button.on b,.day-tabs button.on span{color:#1a1408}
+.featured-bar-strip{
+  display:flex;align-items:center;gap:8px;margin:0 12px 8px;padding:6px 8px 6px 10px;
+  min-height:40px;border-radius:12px;border:1px solid rgba(228,197,106,.45);
+  background:rgba(12,11,16,.92);
+}
+.featured-bar-strip .strip-label{
+  flex:0 0 auto;font-size:10px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--neon);font-weight:800;
+}
+.featured-bar-strip .strip-name{
+  flex:1;min-width:0;font-weight:700;font-size:14px;line-height:1.2;
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+}
+.featured-bar-strip .strip-visit{
+  flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;
+  min-height:32px;padding:0 12px;border-radius:999px;background:var(--neon);
+  color:var(--ink);font-weight:800;font-size:13px;text-decoration:none;
+}
 a.card{display:block;color:inherit;text-decoration:none}
 .street-dot{
   width:14px;height:14px;border-radius:50%;flex-shrink:0;border:2px solid #07060a;
@@ -558,6 +576,7 @@ a.card{display:block;color:inherit;text-decoration:none}
 <div id="panel-home" class="panel on">
   <div id="dayTabs" class="day-tabs" role="tablist" aria-label="Day"></div>
   <div id="homeBody">
+  <div id="featuredBarStrip" class="featured-bar-strip" hidden></div>
   <div class="sec" id="openTop"><h2>PLAYING RIGHT NOW</h2><small id="nowClock"></small></div>
   <div id="nowList" class="now-list"></div>
   <div class="sec" id="lineupAnchor"><h2>TODAY’S LINEUP</h2><button type="button" class="sec-link" id="pickTime" aria-expanded="false" aria-controls="lineupFilter">Pick a time</button></div>
@@ -683,9 +702,9 @@ a.card{display:block;color:inherit;text-decoration:none}
 <div class="follow-us">
   <div class="title">Follow us</div>
   <div class="social-row">
-    <a href="https://www.instagram.com/broadwaytonightnash/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>Instagram</a>
-    <a href="https://www.tiktok.com/@broadwaytonightnash" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor"><path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5 2.6 2.6 0 0 1 0-5.2c.27 0 .53.04.77.12V9.66a5.73 5.73 0 0 0-.77-.05 5.69 5.69 0 1 0 5.69 5.69V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3a4.3 4.3 0 0 1-3.25-1.48z"/></svg>TikTok</a>
-    <a href="https://www.youtube.com/@BroadwayTonightNash" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"/></svg>YouTube</a>
+    <a href="https://www.instagram.com/broadwaytonightnash/" target="_blank" rel="noopener" data-out="instagram"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>Instagram</a>
+    <a href="https://www.tiktok.com/@broadwaytonightnash" target="_blank" rel="noopener" data-out="tiktok"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor"><path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5 2.6 2.6 0 0 1 0-5.2c.27 0 .53.04.77.12V9.66a5.73 5.73 0 0 0-.77-.05 5.69 5.69 0 1 0 5.69 5.69V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3a4.3 4.3 0 0 1-3.25-1.48z"/></svg>TikTok</a>
+    <a href="https://www.youtube.com/@BroadwayTonightNash" target="_blank" rel="noopener" data-out="youtube"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"/></svg>YouTube</a>
   </div>
 </div>
 
@@ -727,15 +746,35 @@ const LAND=(()=>{try{const q=new URLSearchParams(location.search);return {ref:do
 function sendEvent(body){try{const json=JSON.stringify(body);if(navigator.sendBeacon){const blob=new Blob([json],{type:'application/json'});if(navigator.sendBeacon('/api/collect',blob))return;}fetch('/api/collect',{method:'POST',body:json,headers:{'Content-Type':'application/json'},keepalive:true}).catch(()=>{});}catch(e){}}
 function trackView(path){try{const p=String(path||'/');if(!p||p===lastTrack)return;lastTrack=p;sendEvent({t:'page',path:p,ref:LAND.ref,utm_source:LAND.utm_source,utm_medium:LAND.utm_medium,utm_campaign:LAND.utm_campaign});}catch(e){}}
 function trackOut(bar,link){try{sendEvent({t:'click',bar:bar||'',link:link||''});}catch(e){}}
-document.addEventListener('click',e=>{try{const el=e.target&&e.target.closest&&e.target.closest('a,button');if(!el)return;let kind=(el.getAttribute('data-out')||'').toLowerCase();let bar=el.getAttribute('data-bar')||'';if(!kind){const href=el.getAttribute('href')||'';if(/ticketmaster\.|axs\.com|eventbrite\.|seatgeek\.|ticketweb\.|tickets\.com/i.test(href))kind='tickets';}if(!kind)return;if(!bar&&typeof curBar==='string')bar=curBar;trackOut(bar,kind);}catch(err){}},true);
+function outboundKind(href){
+  const raw=String(href||'').trim();
+  if(!/^https?:\/\//i.test(raw))return '';
+  let host='';
+  try{host=String(new URL(raw,location.href).hostname||'').replace(/^www\./,'').toLowerCase();}catch(e){return '';}
+  if(!host)return '';
+  const self=String(location.hostname||'').replace(/^www\./,'').toLowerCase();
+  if(host===self||host==='localhost'||host==='127.0.0.1'||host==='broadwaytonightnash.com'||host==='broadway-tonight.onrender.com')return '';
+  if(/(^|\.)instagram\.com$/.test(host))return 'instagram';
+  if(/(^|\.)tiktok\.com$/.test(host))return 'tiktok';
+  if(/(^|\.)youtube\.com$/.test(host)||host==='youtu.be'||/(^|\.)youtube-nocookie\.com$/.test(host))return 'youtube';
+  if(/ticketmaster\.|axs\.com$|eventbrite\.|seatgeek\.|ticketweb\.|tickets\.com$/.test(host))return 'tickets';
+  if(/(^|\.)venmo\.com$/.test(host)||host==='cash.app'||/(^|\.)paypal\.(me|com)$/.test(host))return 'tip';
+  if(/(^|\.)google\.[a-z.]+$/.test(host)&&/\/maps/i.test(raw))return 'maps';
+  if(/(^|\.)facebook\.com$/.test(host)||host==='fb.com')return 'facebook';
+  if(/(^|\.)spotify\.com$/.test(host))return 'spotify';
+  if(/(^|\.)twitter\.com$/.test(host)||host==='x.com')return 'twitter';
+  return 'website';
+}
+document.addEventListener('click',e=>{try{const el=e.target&&e.target.closest&&e.target.closest('a,button');if(!el)return;let kind=(el.getAttribute('data-out')||'').toLowerCase();let bar=el.getAttribute('data-bar')||'';if(!kind)kind=outboundKind(el.getAttribute('href')||'');if(!kind)return;if(!bar&&typeof curBar==='string')bar=curBar;trackOut(bar,kind);}catch(err){}},true);
 const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const IG_SVG='<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>';
 const TT_SVG='<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="currentColor"><path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5 2.6 2.6 0 0 1 0-5.2c.27 0 .53.04.77.12V9.66a5.73 5.73 0 0 0-.77-.05 5.69 5.69 0 1 0 5.69 5.69V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3a4.3 4.3 0 0 1-3.25-1.48z"/></svg>';
 function socialBits(s){
   if(!s)return '';
   const out=[];
-  if(s.ig&&s.igUrl)out.push(`<a class="set-social" href="${esc(s.igUrl)}" target="_blank" rel="noopener" aria-label="Instagram @${esc(s.ig)}" onclick="event.stopPropagation()">${IG_SVG}<span>@${esc(s.ig)}</span></a>`);
-  if(s.tt&&s.ttUrl)out.push(`<a class="set-social" href="${esc(s.ttUrl)}" target="_blank" rel="noopener" aria-label="TikTok @${esc(s.tt)}" onclick="event.stopPropagation()">${TT_SVG}<span>@${esc(s.tt)}</span></a>`);
+  const bar=esc(s.bar_id||s.barId||'');
+  if(s.ig&&s.igUrl)out.push(`<a class="set-social" data-out="instagram" data-bar="${bar}" href="${esc(s.igUrl)}" target="_blank" rel="noopener" aria-label="Instagram @${esc(s.ig)}" onclick="event.stopPropagation()">${IG_SVG}<span>@${esc(s.ig)}</span></a>`);
+  if(s.tt&&s.ttUrl)out.push(`<a class="set-social" data-out="tiktok" data-bar="${bar}" href="${esc(s.ttUrl)}" target="_blank" rel="noopener" aria-label="TikTok @${esc(s.tt)}" onclick="event.stopPropagation()">${TT_SVG}<span>@${esc(s.tt)}</span></a>`);
   return out.join('');
 }
 function socialLinks(s){
@@ -968,7 +1007,7 @@ function weekCard(w){
     ${site}
     <div class="btn-row">
       <button type="button" class="btn" onclick="shareWeek()">Share</button>
-      <a class="btn" href="${esc(mapsUrl(w.name,w.address))}" target="_blank" rel="noopener">Map</a>
+      <a class="btn" data-out="maps" data-bar="${esc(w.barId)}" href="${esc(mapsUrl(w.name,w.address))}" target="_blank" rel="noopener">Map</a>
       <button type="button" class="btn" onclick="openBar('${w.barId}')">${w.tonightAt&&w.tonightAt.today===false?'See all sets':'Tonight’s sets'}</button>
     </div>
     ${ig?`<div style="margin-top:8px">${ig}</div>`:''}
@@ -981,9 +1020,9 @@ function spotCard(s){
   const sets=(s.nextSets||[]).slice(0,3).map(x=>`<button type="button" class="spot-set" onclick="openBar('${x.barId}')">${esc(dayLabel(x.date))} · ${withStage(esc(showRange(x.set_start,x.set_end)),x.stage)}<br>${esc(x.bar)}</button>`).join('');
   const all=s.slug?`<a class="ig-link" href="/band/${encodeURIComponent(s.slug)}" onclick="event.preventDefault();openBand('${s.slug}')">See all dates</a>`:'';
   const follows=[
-    s.instagram?`<a href="https://instagram.com/${encodeURIComponent(s.instagram)}" target="_blank" rel="noopener">Instagram</a>`:'',
-    s.tiktok?`<a href="https://www.tiktok.com/@${encodeURIComponent(s.tiktok)}" target="_blank" rel="noopener">TikTok</a>`:'',
-    s.website?`<a href="${esc(s.website)}" target="_blank" rel="noopener">Website</a>`:''
+    s.instagram?`<a data-out="instagram" href="https://instagram.com/${encodeURIComponent(s.instagram)}" target="_blank" rel="noopener">Instagram</a>`:'',
+    s.tiktok?`<a data-out="tiktok" href="https://www.tiktok.com/@${encodeURIComponent(s.tiktok)}" target="_blank" rel="noopener">TikTok</a>`:'',
+    s.website?`<a data-out="website" href="${esc(s.website)}" target="_blank" rel="noopener">Website</a>`:''
   ].filter(Boolean).join('');
   return `<div class="card spot" id="spotCard">
     <div class="on-now-kicker" style="padding:14px 16px 12px" id="band-spotlight">Featured Artist</div>
@@ -1013,6 +1052,15 @@ async function picks(){
   $('#barOfWeek').innerHTML=w?weekCard(w):'';
   const spot=$('#bandSpotlight');if(spot)spot.innerHTML=p.bandSpotlight?spotCard(p.bandSpotlight):'';
   $('#hotPick').innerHTML=p.hotRightNow?hotCard(p.hotRightNow):'';
+  featuredBarStrip(p.barOfTheWeek);
+}
+function featuredBarStrip(w){
+  const box=$('#featuredBarStrip');
+  if(!box)return;
+  if(!w||!w.name){box.hidden=true;box.innerHTML='';return;}
+  const visit=w.website?`<a class="strip-visit" data-out="website" data-bar="${esc(w.barId||'')}" href="${esc(w.website)}" target="_blank" rel="noopener">Visit</a>`:'';
+  box.hidden=false;
+  box.innerHTML=`<span class="strip-label">Featured Bar</span><span class="strip-name">${esc(w.name)}</span>${visit}`;
 }
 
 let nowReq=0;
@@ -1717,7 +1765,7 @@ function engagedIgLink(s,opt){
   if(!s||!s.engaged||!s.engagedIg||!LiveBand.isLiveBand(s))return '';
   if(!opt.hideSocial&&s.ig&&s.igUrl)return '';
   const h=String(s.engagedIg).replace(/^@/,'');
-  return `<a class="engaged-ig" href="https://www.instagram.com/${encodeURIComponent(h)}/" target="_blank" rel="noopener" aria-label="Instagram @${esc(h)}" onclick="event.stopPropagation()">@${esc(h)}</a>`;
+  return `<a class="engaged-ig" data-out="instagram" data-bar="${esc(s.bar_id||s.barId||'')}" href="https://www.instagram.com/${encodeURIComponent(h)}/" target="_blank" rel="noopener" aria-label="Instagram @${esc(h)}" onclick="event.stopPropagation()">@${esc(h)}</a>`;
 }
 function setNote(s){const n=String(s&&s.note||'').trim();return n?`<div class="set-note">${esc(n)}</div>`:'';}
 function setCard(s,opt){
@@ -1767,7 +1815,7 @@ async function renderBand(slug){const r=await fetch('/api/band/'+encodeURICompon
   $('#barDetail').innerHTML=`<div class="card">
     <div class="muted" style="text-transform:uppercase;letter-spacing:.12em;font-size:11px">Band</div>
     <div class="name" style="font-family:'Bebas Neue',Impact,sans-serif;font-size:34px;letter-spacing:.02em;margin-top:4px">${esc(b.name)}</div>
-    <div class="tip-row">${tipBtn(b)}${b.instagram?`<a class="ig-link" href="${esc(b.instagram)}" target="_blank" rel="noopener">Instagram ↗</a>`:''}${b.tiktok?`<a class="ig-link" href="${esc(b.tiktok)}" target="_blank" rel="noopener">TikTok ↗</a>`:''}</div>
+    <div class="tip-row">${tipBtn(b)}${b.instagram?`<a class="ig-link" data-out="instagram" href="${esc(b.instagram)}" target="_blank" rel="noopener">Instagram ↗</a>`:''}${b.tiktok?`<a class="ig-link" data-out="tiktok" href="${esc(b.tiktok)}" target="_blank" rel="noopener">TikTok ↗</a>`:''}</div>
     ${b.tip?'<div class="muted" style="font-size:12px;margin-top:8px">Tips go straight to the band through their own app. Broadway Tonight never handles money.</div>':''}
   </div><div class="venue-head">Upcoming sets</div>${up}`;}
 let curBar=null;let streetCache=null;
@@ -1804,7 +1852,7 @@ async function renderBar(id){
       ${st&&st.lastCall?`<div class="late-hint">${esc(st.lastCall.label)}</div>`:''}
       <div class="btn-row">
         <button type="button" class="btn primary" onclick="shareBar('${id}')">Share</button>
-        <a class="btn" href="${esc(mapsUrl(b.name,b.address))}" target="_blank" rel="noopener">Map</a>
+        <a class="btn" data-out="maps" data-bar="${esc(id)}" href="${esc(mapsUrl(b.name,b.address))}" target="_blank" rel="noopener">Map</a>
         <button type="button" class="btn" onclick="togglePlan('${id}','${jsStr(b.name)}')">${saved?'Remove plan':'＋ Tonight Plan'}</button>
       </div>
       ${b.barOfTheWeek&&b.barOfTheWeek.website?`<a class="visit-btn" data-out="website" data-bar="${esc(id)}" href="${esc(b.barOfTheWeek.website)}" target="_blank" rel="noopener">Visit their website</a>`:''}

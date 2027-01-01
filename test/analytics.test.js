@@ -217,6 +217,69 @@ test('http beacon and private stats',async()=>{
   }
 });
 
+test('server accepts tiktok and instagram outbound clicks',async()=>{
+  const db=mem();
+  db.exec('CREATE TABLE bars(id TEXT PRIMARY KEY, name TEXT)');
+  db.prepare('INSERT INTO bars(id,name) VALUES(?,?)').run('postys',"Post Malone's Posty's");
+  const a=analytics(db);
+  const ip='203.0.113.30';
+  const ig=a.record({kind:'click',bar:'postys',link:'instagram',ip,ua:MOBILE});
+  const tt=a.record({kind:'click',bar:'',link:'tiktok',ip,ua:MOBILE});
+  const yt=a.record({kind:'click',bar:'',link:'YouTube',ip,ua:UA});
+  const site=a.record({kind:'click',bar:'postys',link:'website',ip,ua:MOBILE});
+  const barSite=a.record({kind:'click',bar:'postys',link:'bar_website',ip,ua:MOBILE});
+  assert.equal(ig.stored,true);
+  assert.equal(tt.stored,true);
+  assert.equal(yt.stored,true);
+  assert.equal(site.stored,true);
+  assert.equal(barSite.stored,true);
+  assert.equal(a.record({kind:'click',bar:'postys',link:'not-a-link',ip,ua:UA}).reason,'link');
+  const stored=db.prepare('SELECT bar, link_type FROM outbound_clicks ORDER BY id').all();
+  assert.deepEqual(stored.map(r=>r.link_type),['instagram','tiktok','youtube','website','bar_website']);
+  const s=a.stats({from:'2026-11-13',to:'2026-11-13'});
+  const links=s.clicks.map(c=>c.link).sort();
+  assert.deepEqual(links,['bar_website','instagram','tiktok','website','youtube']);
+  assert.equal(s.clicks.find(c=>c.link==='website').bar,'postys');
+  assert.equal(s.clicks.find(c=>c.link==='tiktok').bar,'');
+
+  const app=express();
+  app.use(express.json());
+  A.mount(app,db,{now:()=>NOON,token:'stats-secret'});
+  const server=await listen(app);
+  const base='http://127.0.0.1:'+server.address().port;
+  try{
+    const tiktok=await fetch(base+'/api/collect',{
+      method:'POST',
+      headers:{'content-type':'application/json','user-agent':MOBILE,'x-forwarded-for':'203.0.113.31'},
+      body:JSON.stringify({t:'click',bar:'',link:'tiktok'})
+    });
+    assert.equal(tiktok.status,204);
+    const instagram=await fetch(base+'/api/collect',{
+      method:'POST',
+      headers:{'content-type':'text/plain;charset=UTF-8','user-agent':UA,'x-forwarded-for':'203.0.113.32'},
+      body:JSON.stringify({t:'click',bar:'postys',link:'instagram'})
+    });
+    assert.equal(instagram.status,204);
+    const rejected=await fetch(base+'/api/collect',{
+      method:'POST',
+      headers:{'content-type':'application/json','user-agent':UA,'x-forwarded-for':'203.0.113.33'},
+      body:JSON.stringify({t:'click',bar:'postys',link:'javascript'})
+    });
+    assert.equal(rejected.status,204);
+    const rows=db.prepare('SELECT link_type FROM outbound_clicks ORDER BY id').all().map(r=>r.link_type);
+    assert.equal(rows.filter(x=>x==='tiktok').length,2);
+    assert.equal(rows.filter(x=>x==='instagram').length,2);
+    assert.equal(rows.includes('javascript'),false);
+    const json=await fetch(base+'/api/stats?from=2026-11-13&to=2026-11-13',{headers:{'x-analytics-token':'stats-secret'}});
+    const body=await json.json();
+    assert.equal(body.clicks.some(c=>c.link==='tiktok'&&c.clicks===2),true);
+    assert.equal(body.clicks.some(c=>c.link==='instagram'),true);
+    assert.equal(body.clicks.some(c=>c.link==='website'),true);
+  }finally{
+    await new Promise(resolve=>server.close(resolve));
+  }
+});
+
 test('stats stay disabled until ANALYTICS_TOKEN is set',async()=>{
   const db=mem();
   const app=express();
