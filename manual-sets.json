@@ -57026,18 +57026,18 @@
    "bar": "bootleggers",
    "band": "Zack Neal",
    "start": "11:30",
-   "end": "14:00",
+   "end": "15:30",
    "stage": null,
-   "source": "Zack Neal's own Instagram Story (@zack_neal_music) Upcoming Gigs graphic; screenshot sent by CJ Dec 24, 2026"
+   "source": "Zack Neal's own Instagram Story (@zack_neal_music) Upcoming Gigs graphic; screenshot sent by CJ Dec 24, 2026. Bootleggers event page https://www.bootleggersnashville.com/event-details/zach-neal-2027-01-03-11-30 seen Jan 1, 2027, 11:30 AM-3:30 PM."
   },
   {
    "date": "2027-01-04",
    "bar": "bootleggers",
    "band": "Zack Neal",
    "start": "12:00",
-   "end": "15:00",
+   "end": "16:00",
    "stage": null,
-   "source": "Zack Neal's own Instagram Story (@zack_neal_music) Upcoming Gigs graphic; screenshot sent by CJ Dec 24, 2026"
+   "source": "Zack Neal's own Instagram Story (@zack_neal_music) Upcoming Gigs graphic; screenshot sent by CJ Dec 24, 2026. Bootleggers event page https://www.bootleggersnashville.com/event-details/zach-neal-2027-01-04-12-00 seen Jan 1, 2027, 12:00 PM-4:00 PM."
   },
   {
    "date": "2027-01-06",
@@ -57053,9 +57053,9 @@
    "bar": "bootleggers",
    "band": "Zack Neal",
    "start": "15:00",
-   "end": "18:00",
+   "end": "19:00",
    "stage": null,
-   "source": "Zack Neal's own Instagram Story (@zack_neal_music) Upcoming Gigs graphic; screenshot sent by CJ Dec 24, 2026"
+   "source": "Zack Neal's own Instagram Story (@zack_neal_music) Upcoming Gigs graphic; screenshot sent by CJ Dec 24, 2026. Bootleggers event page https://www.bootleggersnashville.com/event-details/zach-neal-2027-01-06-15-00 seen Jan 1, 2027, 3:00 PM-7:00 PM."
   },
   {
    "date": "2026-12-27",
@@ -58565,14 +58565,6 @@
    "start": "14:15",
    "end": "17:45",
    "source": "Category 10 Nashville calendar widget https://www.category10.com/nashville/calendar/ for 1/1/2027, seen Dec 26, 2026 morning: Charity Bowden 2:15 PM - 5:45 PM"
-  },
-  {
-   "date": "2027-01-01",
-   "bar": "wildhorse",
-   "band": "Johnny Widner",
-   "start": "14:45",
-   "end": "18:30",
-   "source": "Category 10 Nashville calendar widget https://www.category10.com/nashville/calendar/ for 1/1/2027, seen Dec 26, 2026 morning: Johnny Widner 2:45 PM - 6:30 PM"
   },
   {
    "date": "2027-01-01",
@@ -60901,7 +60893,7 @@
   {
    "date": "2027-01-03",
    "bar": "stillery",
-   "band": "Cody Joe Hodges",
+   "band": "John Hibbard",
    "start": "17:00",
    "end": "21:00",
    "source": "The Stillery downtown own iCal https://www.thestillery.com/?post_type=tribe_events&ical=1&eventDisplay=list&tribe_events_cat=downtown-nashville, Sun Jan 3 17:00-21:00 Cody Joe Hodges; seen Monday Dec 28, 2026 morning"
@@ -65309,6 +65301,492 @@
    "end": "18:00",
    "stage": null,
    "source": "Chad Hamm own Instagram post @chadhammcountry https://www.instagram.com/chadhammcountry/p/DhnpZtegFNY/ posted December 31, 2026: NEW YEAR - NEW WEEKLY SCHEDULE, Tootsies Orchid Lounge in 2027, SATURDAY 2-6 PM. Saturday January 2, 2027. No stage given for Saturday."
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "tootsies",
+   "band": "Chad Hamm",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "https://www.instagram.com/chadhammcountry/p/DhnpZtegFNY/ (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-06",
+   "bar": "jbjs",
+   "band": "Chris Rains",
+   "start": "18:00",
+   "end": "20:00",
+   "stage": "Main Stage",
+   "source": "https://jamjuice.com/api/embed/organizations/69d54190c06349ba162ae753/bookings (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-06",
+   "bar": "tootsies",
+   "band": "Chad Hamm",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "https://www.instagram.com/chadhammcountry/p/DhnpZtegFNY/ (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "acme",
+   "band": "Music City Toppers",
+   "start": "19:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "https://www.acmefeedandseed.com/calendar/zrrgyzwjtxjjy8l-zwcnp-75xd9-8enxm-bkgxe-fm43a-htkr8-kfd4b-eyrdn (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "boogiebar",
+   "band": "Hailey Dawn",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": "main stage",
+   "source": "https://jamjuice.com/api/embed/organizations/69c2cfb8c12fc93411dfbda9/bookings (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "boogiebar",
+   "band": "Donny Lee",
+   "start": "18:30",
+   "end": "21:30",
+   "stage": null,
+   "source": "https://donnyleemusic.com/shows (seen Jan 1, 2027 morning PT); no usable end time given, so end is start plus 3 hours"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "bootbarn",
+   "band": "Matthew Barringer",
+   "start": "14:45",
+   "end": "18:15",
+   "stage": "Main Floor",
+   "source": "https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "bootbarn",
+   "band": "Mike Kindel",
+   "start": "16:30",
+   "end": "20:15",
+   "stage": "Rooftop",
+   "source": "https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "bootbarn",
+   "band": "Jered Ames",
+   "start": "18:45",
+   "end": "22:15",
+   "stage": "Main Floor",
+   "source": "https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "bootbarn",
+   "band": "Tanglewood",
+   "start": "20:45",
+   "end": "00:30",
+   "stage": "Rooftop",
+   "source": "https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "bootbarn",
+   "band": "Mike Coll",
+   "start": "22:45",
+   "end": "02:30",
+   "stage": "Main Floor",
+   "source": "https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "bootleggers",
+   "band": "Mark Hatt",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "https://www.bootleggersnashville.com/event-details/mark-hatt-2027-01-07-10-00 (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "bootleggers",
+   "band": "Rocky Bottom",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "https://www.bootleggersnashville.com/event-details/rocky-bottom-2027-01-07-14-00 (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "bootleggers",
+   "band": "Katie Marie Band",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "https://www.bootleggersnashville.com/event-details/katie-marie-band-2027-01-07-18-00 (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "bootleggers",
+   "band": "Levi Orr Band",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "https://www.bootleggersnashville.com/event-details/levi-orr-band-2027-01-07-22-00 (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "chiefs",
+   "band": "Michael Leatherman",
+   "start": "17:00",
+   "end": "20:00",
+   "stage": "Friendly Shadows – 2nd Floor",
+   "source": "https://michaelleatherman.com/events (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "goodnight",
+   "band": "Sara Spicer",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "https://api.strumn.com/api/v1/public/events?widget=true&dateFrom=01/01/2027&dateTo=01/08/2027&venueId=125 (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "goodnight",
+   "band": "Jabe Burgess",
+   "start": "14:30",
+   "end": "18:00",
+   "stage": null,
+   "source": "https://api.strumn.com/api/v1/public/events?widget=true&dateFrom=01/01/2027&dateTo=01/08/2027&venueId=125 (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "goodnight",
+   "band": "FOXHOLE FRIENDS",
+   "start": "18:30",
+   "end": "22:00",
+   "stage": null,
+   "source": "https://api.strumn.com/api/v1/public/events?widget=true&dateFrom=01/01/2027&dateTo=01/08/2027&venueId=125 (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "goodnight",
+   "band": "Maniac",
+   "start": "22:30",
+   "end": "03:00",
+   "stage": null,
+   "source": "https://api.strumn.com/api/v1/public/events?widget=true&dateFrom=01/01/2027&dateTo=01/08/2027&venueId=125 (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "jbjs",
+   "band": "Sara Avalos",
+   "start": "12:00",
+   "end": "16:00",
+   "stage": "Main Stage",
+   "source": "https://jamjuice.com/api/embed/organizations/69d54190c06349ba162ae753/bookings (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "jbjs",
+   "band": "Millie",
+   "start": "16:00",
+   "end": "20:00",
+   "stage": "Main Stage",
+   "source": "https://jamjuice.com/api/embed/organizations/69d54190c06349ba162ae753/bookings (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "jbjs",
+   "band": "Hand Over Face",
+   "start": "20:00",
+   "end": "00:00",
+   "stage": "Main Stage",
+   "source": "https://jamjuice.com/api/embed/organizations/69d54190c06349ba162ae753/bookings (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "kanebrown",
+   "band": "Cami Nyx",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "https://api.strumn.com/api/v1/public/events?widget=true&dateFrom=01/01/2027&dateTo=01/08/2027&venueId=198 (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "kanebrown",
+   "band": "Jake Holder and The Misfits",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "https://api.strumn.com/api/v1/public/events?widget=true&dateFrom=01/01/2027&dateTo=01/08/2027&venueId=198 (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "kanebrown",
+   "band": "Logan Layman",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "https://api.strumn.com/api/v1/public/events?widget=true&dateFrom=01/01/2027&dateTo=01/08/2027&venueId=198 (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "kanebrown",
+   "band": "Carli Loo",
+   "start": "22:00",
+   "end": "02:30",
+   "stage": null,
+   "source": "https://api.strumn.com/api/v1/public/events?widget=true&dateFrom=01/01/2027&dateTo=01/08/2027&venueId=198 (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "legends",
+   "band": "CJ Monaghan",
+   "start": "10:00",
+   "end": "14:15",
+   "stage": null,
+   "source": "https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "legends",
+   "band": "Garrett Browning",
+   "start": "14:45",
+   "end": "18:15",
+   "stage": null,
+   "source": "https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "legends",
+   "band": "Luke Maurer",
+   "start": "18:45",
+   "end": "22:15",
+   "stage": null,
+   "source": "https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "olered",
+   "band": "Charity Bowden",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "https://olered.com/nashville/events/booking_01m9thx0sqfz40ye19sb02bebm/ (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "olered",
+   "band": "Alex Graham",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "https://olered.com/nashville/events/booking_01m9tj14fbx2j236k6prznqt6f/ (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "olered",
+   "band": "Isaac Cole",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "https://olered.com/nashville/events/booking_01m9x0nfd71v5rjj5r9ax476xr/ (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "olered",
+   "band": "Matt Ferranti",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "https://olered.com/nashville/events/booking_01m9tk2qfv5cv7xtcwwzqe6d4f/ (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "redneckriviera",
+   "band": "Jake Holder",
+   "start": "10:00",
+   "end": "13:00",
+   "stage": null,
+   "source": "https://redneckrivieranashville.com/event/jake-holder-2/ (seen Jan 1, 2027 morning PT); no usable end time given, so end is start plus 3 hours"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "redneckriviera",
+   "band": "Dueling Pianos",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": null,
+   "source": "https://redneckrivieranashville.com/event/dueling-pianos-3/ (seen Jan 1, 2027 morning PT); no usable end time given, so end is start plus 3 hours"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "redneckriviera",
+   "band": "Mark Charming",
+   "start": "16:00",
+   "end": "19:00",
+   "stage": null,
+   "source": "https://redneckrivieranashville.com/event/mark-charming-3/ (seen Jan 1, 2027 morning PT); no usable end time given, so end is start plus 3 hours"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "redneckriviera",
+   "band": "Mo Hoffmeyer",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "https://redneckrivieranashville.com/event/mo-hoffmeyer-6/ (seen Jan 1, 2027 morning PT); no usable end time given, so end is start plus 3 hours"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "redneckriviera",
+   "band": "Christopher Griffiths",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "https://redneckrivieranashville.com/event/christopher-griffths/ (seen Jan 1, 2027 morning PT); no usable end time given, so end is start plus 3 hours"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "roberts",
+   "band": "Moot Davis w/The Legendary Rich Gilbert",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "https://thelegendaryrichgilbert.com/shows (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "stillery",
+   "band": "Gabe Marshall",
+   "start": "17:30",
+   "end": "20:30",
+   "stage": null,
+   "source": "https://www.thestillery.com/event/gabe-marshall-19/ (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "tinroof",
+   "band": "Colby Deitz (The OTHER’d)",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "https://api.strumn.com/api/v1/public/events?widget=true&dateFrom=01/01/2027&dateTo=01/08/2027&venueId=185 (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "tinroof",
+   "band": "Ivey Andrews",
+   "start": "14:30",
+   "end": "18:00",
+   "stage": null,
+   "source": "https://api.strumn.com/api/v1/public/events?widget=true&dateFrom=01/01/2027&dateTo=01/08/2027&venueId=185 (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "tinroof",
+   "band": "Jake Holder and The Misfits",
+   "start": "18:30",
+   "end": "22:00",
+   "stage": null,
+   "source": "https://api.strumn.com/api/v1/public/events?widget=true&dateFrom=01/01/2027&dateTo=01/08/2027&venueId=185 (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "tinroof",
+   "band": "Vikki Nova",
+   "start": "22:30",
+   "end": "02:30",
+   "stage": null,
+   "source": "https://api.strumn.com/api/v1/public/events?widget=true&dateFrom=01/01/2027&dateTo=01/08/2027&venueId=185 (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "whiskeybent",
+   "band": "Jon Sachar Band - Trio",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "https://whiskeybentnash.com/live-music (seen Jan 1, 2027 morning PT); no usable end time given, so end is start plus 3 hours"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "whiskeybent",
+   "band": "Tyler Stokes - Duo",
+   "start": "14:00",
+   "end": "17:00",
+   "stage": null,
+   "source": "https://whiskeybentnash.com/live-music (seen Jan 1, 2027 morning PT); no usable end time given, so end is start plus 3 hours"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "whiskeybent",
+   "band": "Will Clark Band",
+   "start": "18:00",
+   "end": "21:00",
+   "stage": null,
+   "source": "https://whiskeybentnash.com/live-music (seen Jan 1, 2027 morning PT); no usable end time given, so end is start plus 3 hours"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "whiskeybent",
+   "band": "Jessie Cain Band",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "https://whiskeybentnash.com/live-music (seen Jan 1, 2027 morning PT); no usable end time given, so end is start plus 3 hours"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "whiskeyrow",
+   "band": "Noah Garner",
+   "start": "11:00",
+   "end": "14:30",
+   "stage": "1st Floor",
+   "source": "https://api.strumn.com/api/v1/public/events?widget=true&dateFrom=01/01/2027&dateTo=01/08/2027&venueId=75,105,78 (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "whiskeyrow",
+   "band": "Sheyna Gee",
+   "start": "15:00",
+   "end": "18:30",
+   "stage": "1st Floor",
+   "source": "https://api.strumn.com/api/v1/public/events?widget=true&dateFrom=01/01/2027&dateTo=01/08/2027&venueId=75,105,78 (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "whiskeyrow",
+   "band": "Eva Maxine",
+   "start": "19:00",
+   "end": "22:00",
+   "stage": "1st Floor",
+   "source": "https://api.strumn.com/api/v1/public/events?widget=true&dateFrom=01/01/2027&dateTo=01/08/2027&venueId=75,105,78 (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "whiskeyrow",
+   "band": "Revelry",
+   "start": "22:30",
+   "end": "02:30",
+   "stage": "1st Floor",
+   "source": "https://api.strumn.com/api/v1/public/events?widget=true&dateFrom=01/01/2027&dateTo=01/08/2027&venueId=75,105,78 (seen Jan 1, 2027 morning PT)"
+  },
+  {
+   "date": "2027-01-07",
+   "bar": "legends",
+   "band": "Zach Zurcher",
+   "start": "22:45",
+   "end": "01:45",
+   "stage": null,
+   "source": "https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (seen Jan 1, 2027 morning PT); no usable end time given, so end is start plus 3 hours"
   }
  ],
  "closures": [
@@ -65772,6 +66250,13 @@
    "closed_from": "10:00",
    "closed_to": "03:00",
    "source": "Nudie's Honky Tonk own Instagram Reel (@nudieshonky_tonk, posted Dec 25, 2026): We might be closed today, but we're raising one to you. Merry Christmas from all of us at Nudie's. See y'all back on Broadway tomorrow. Seen Dec 25, 2026 morning. Omits empty Live bands all day placeholders."
+  },
+  {
+   "bar": "wildhorse",
+   "date": "2027-01-07",
+   "closed_from": "11:00",
+   "closed_to": "01:00",
+   "source": "Category 10 Nashville official calendar https://www.category10.com/nashville/calendar/ (Thu Jan 7, 2027 day view): Closed for Private Event 11:00 AM - 1:00 AM; seen Jan 1, 2027 morning PT"
   }
  ]
 }
