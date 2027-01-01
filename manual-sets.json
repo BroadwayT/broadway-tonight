@@ -65787,6 +65787,15 @@
    "end": "01:45",
    "stage": null,
    "source": "https://broadwayentertainmentbooking.com/wp-json/wst-events/v1/get (seen Jan 1, 2027 morning PT); no usable end time given, so end is start plus 3 hours"
+  },
+  {
+   "date": "2027-01-01",
+   "bar": "nudies",
+   "band": "Blaine Holcomb",
+   "start": "15:00",
+   "end": "19:00",
+   "stage": "Rooftop",
+   "source": "https://www.instagram.com/p/DhjD-zNT6aF/ (@blaineholcomb schedule post, Dec 29 2026)"
   }
  ],
  "closures": [
