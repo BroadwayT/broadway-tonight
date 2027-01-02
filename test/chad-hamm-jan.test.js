@@ -50,7 +50,7 @@ test('manual-sets.json lists Chad Hamm Tootsie\'s January 2027 standing schedule
   assert.equal(new Set(keys).size, keys.length);
   const otherJan = MANUAL.filter(m => /chad hamm/i.test(m.band || '') && String(m.date || '').startsWith('2027-01-') && (m.date < '2027-01-02' || m.date > '2027-01-31' || m.bar !== 'tootsies' || m.start !== '14:00'));
   assert.deepEqual(otherJan.map(m => [m.date, m.bar, m.start, m.end, m.stage]), [['2027-01-01', 'tootsies', '14:00', '18:00', 'Back Room']]);
-  const otherTootsies = MANUAL.filter(m => m.bar === 'tootsies' && String(m.date || '') >= '2027-01-02' && String(m.date || '') <= '2027-01-31' && m.start === '14:00' && m.band !== 'Chad Hamm');
+  const otherTootsies = MANUAL.filter(m => m.bar === 'tootsies' && String(m.date || '') >= '2027-01-02' && String(m.date || '') <= '2027-01-31' && m.start === '14:00' && m.band !== 'Chad Hamm' && (m.stage == null || m.stage === '' || m.stage === 'Front Room' || m.stage === 'Back Room'));
   assert.deepEqual(otherTootsies, []);
 });
 
@@ -71,8 +71,9 @@ test('applyManual replaces the Tootsie\'s 2 PM Live bands all day placeholder wi
     assert.equal(chad.length, 1, date + ' ' + JSON.stringify(list));
     assert.deepEqual([chad[0].set_start, chad[0].set_end, chad[0].stage, chad[0].source], ['14:00', '18:00', stage, 'manual']);
     const twoPm = list.filter(r => r.set_start === '14:00');
-    assert.equal(twoPm.length, 1, date + ' ' + JSON.stringify(twoPm));
-    assert.equal(twoPm.some(isPlaceholder), false, date + ' ' + JSON.stringify(twoPm));
+    const chadSlot = twoPm.filter(r => r.band === 'Chad Hamm' || r.stage === stage || !r.stage);
+    assert.equal(chadSlot.filter(r => r.band === 'Chad Hamm').length, 1, date + ' ' + JSON.stringify(twoPm));
+    assert.equal(chadSlot.some(isPlaceholder), false, date + ' ' + JSON.stringify(twoPm));
   }
 });
 

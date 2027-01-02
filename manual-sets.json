@@ -66541,6 +66541,600 @@
    "end": "18:00",
    "stage": "Main Stage",
    "source": "John Stone's own shows page https://johnstonecountry.com/shows standing schedule (Kid Rock's Tue 6-10, Wed 6-10, Fri 2-6, Sat 2-6), matching the Honky Tonk School sheet"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "honkytonkcentral",
+   "band": "Rod/ Ryan/ Neely",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "honkytonkcentral",
+   "band": "Lanndon L",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "honkytonkcentral",
+   "band": "Morgan Frazier",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "honkytonkcentral",
+   "band": "Pj",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "honkytonkcentral",
+   "band": "Brooke Alyea Band",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "honkytonkcentral",
+   "band": "Brandon Pretty",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "honkytonkcentral",
+   "band": "Nate/ Keira",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "honkytonkcentral",
+   "band": "Smitty",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "3rd Floor",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "honkytonkcentral",
+   "band": "Josh Sampson band",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "honkytonkcentral",
+   "band": "Neely",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "honkytonkcentral",
+   "band": "Lanndon",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "honkytonkcentral",
+   "band": "Chris Essex",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "honkytonkcentral",
+   "band": "Pj",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "honkytonkcentral",
+   "band": "Smitty",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "honkytonkcentral",
+   "band": "Brooke Alyea Band",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "honkytonkcentral",
+   "band": "John Matthew",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "tootsies",
+   "band": "Thomas Scott band",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "tootsies",
+   "band": "Jake Maurer",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "tootsies",
+   "band": "Noah Johnson",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "tootsies",
+   "band": "James/Zac/Lukas",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "tootsies",
+   "band": "Rod Jansen",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "tootsies",
+   "band": "Avery Band",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "tootsies",
+   "band": "Chris Essex",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "tootsies",
+   "band": "Dale band",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "tootsies",
+   "band": "Anita",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "tootsies",
+   "band": "Jackson Capps",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "tootsies",
+   "band": "Jacob Martin",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "tootsies",
+   "band": "Maria wis-Hawkins",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "tootsies",
+   "band": "David Ray",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "tootsies",
+   "band": "Noah Johnson",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": null,
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "tootsies",
+   "band": "Zac/Lukas/Alex",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "tootsies",
+   "band": "Bobby Jo",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "tootsies",
+   "band": "Jenny Wynn",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "tootsies",
+   "band": "Joey Falcone",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "tootsies",
+   "band": "Macy Tabor",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "tootsies",
+   "band": "Micheal Pope",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "tootsies",
+   "band": "Derek Allen",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "tootsies",
+   "band": "Jacob Martin",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "rippys",
+   "band": "Ahren/John/Calico",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "rippys",
+   "band": "Averi/Cody Lee/Kieran",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "rippys",
+   "band": "Baylee/Seabass/Jax",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "rippys",
+   "band": "Lucas/Alexis/Jacob A",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": "Side Room",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "rippys",
+   "band": "Cameron O/Anthony/Eric",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "Side Room",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "rippys",
+   "band": "Lucas/John/Lily",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "rippys",
+   "band": "Zach/John/Ahren",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "rippys",
+   "band": "John/Ahren/Rigo",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "rippys",
+   "band": "Jody/Will/James",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "rippys",
+   "band": "Dylan Stulley/Justin B",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "rippys",
+   "band": "Ken/Cameron L/Milo",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": "Side Room",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "rippys",
+   "band": "layla/Milo/Alex",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": "Side Room",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "rippys",
+   "band": "Anthony/Cameron/Eric",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "Side Room",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "kidrock",
+   "band": "Dean James",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "Main Stage",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "kidrock",
+   "band": "Mantz",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "Main Stage",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "kidrock",
+   "band": "Rob Fercenz",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "kidrock",
+   "band": "Derek Allen",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "2nd Floor",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "kidrock",
+   "band": "Emi band",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "kidrock",
+   "band": "Abby K",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "kidrock",
+   "band": "Lilly Ohearn/ Jeff Duke",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "kidrock",
+   "band": "Darren T",
+   "start": "10:00",
+   "end": "14:00",
+   "stage": "Main Stage",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "kidrock",
+   "band": "Jackson",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "Main Stage",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "kidrock",
+   "band": "Dean James",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "Main Stage",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "kidrock",
+   "band": "Mantz",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "Main Stage",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "kidrock",
+   "band": "Freel",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "kidrock",
+   "band": "Erik F",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "kidrock",
+   "band": "Yankee drawl",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "kidrock",
+   "band": "Daniel Winfree",
+   "start": "22:00",
+   "end": "02:00",
+   "stage": "Rooftop",
+   "source": "Honky Tonk School sheet, fetched 2027-01-02"
   }
  ],
  "closures": [
