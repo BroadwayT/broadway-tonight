@@ -67225,6 +67225,69 @@
    "end": "14:00",
    "stage": null,
    "source": "Tawnya Reynolds artist website shows list https://tawnyareynoldsmusic.com/home (AJ's Good Time Bar, Nashville, TN). Site printed 11:00 PM for Jan 5, Jan 12, and Jan 19, a typo for her usual Tuesday 11 AM AJ's slot, confirmed by the owner. Jan 26 listed 12:00 PM."
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "ajs",
+   "band": "Blair Joseph",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "AJ's Good Time Bar weekly schedule pattern (same slot every week since at least Jun 2026, AJ's Instagram schedules)"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "ajs",
+   "band": "Good Company",
+   "start": "14:00",
+   "end": "18:00",
+   "stage": null,
+   "source": "AJ's Good Time Bar weekly schedule pattern (same slot every week since at least Jun 2026, AJ's Instagram schedules)"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "ajs",
+   "band": "Easton Hamlin",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "AJ's Good Time Bar weekly schedule pattern (same slot every week since at least Jun 2026, AJ's Instagram schedules)"
+  },
+  {
+   "date": "2027-01-02",
+   "bar": "ajs",
+   "band": "Trey Calloway",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "AJ's Good Time Bar weekly schedule pattern (same slot every week since at least Jun 2026, AJ's Instagram schedules)"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "ajs",
+   "band": "Russell Brown",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "AJ's Good Time Bar weekly schedule pattern (same slot every week since at least Jun 2026, AJ's Instagram schedules)"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "ajs",
+   "band": "Addison Simmons",
+   "start": "18:00",
+   "end": "22:00",
+   "stage": null,
+   "source": "AJ's Good Time Bar weekly schedule pattern (same slot every week since at least Jun 2026, AJ's Instagram schedules)"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "ajs",
+   "band": "90's Proof",
+   "start": "22:00",
+   "end": "01:00",
+   "stage": null,
+   "source": "AJ's Good Time Bar weekly schedule pattern (same slot every week since at least Jun 2026, AJ's Instagram schedules)"
   }
  ],
  "closures": [
