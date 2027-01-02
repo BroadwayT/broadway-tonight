@@ -67126,6 +67126,69 @@
    "end": "02:00",
    "stage": "Rooftop",
    "source": "Honky Tonk School sheet, fetched 2027-01-02"
+  },
+  {
+   "date": "2027-01-03",
+   "bar": "ajs",
+   "band": "The Bruisers",
+   "start": "14:30",
+   "end": "17:45",
+   "stage": null,
+   "source": "Bandsintown (AJ's Good Time Bar, 421 Broadway)"
+  },
+  {
+   "date": "2027-01-06",
+   "bar": "ajs",
+   "band": "The Bruisers",
+   "start": "14:30",
+   "end": "17:45",
+   "stage": null,
+   "source": "Bandsintown (AJ's Good Time Bar, 421 Broadway)"
+  },
+  {
+   "date": "2027-01-10",
+   "bar": "ajs",
+   "band": "The Bruisers",
+   "start": "14:30",
+   "end": "17:45",
+   "stage": null,
+   "source": "Bandsintown (AJ's Good Time Bar, 421 Broadway)"
+  },
+  {
+   "date": "2027-01-13",
+   "bar": "ajs",
+   "band": "The Bruisers",
+   "start": "14:30",
+   "end": "17:45",
+   "stage": null,
+   "source": "Bandsintown (AJ's Good Time Bar, 421 Broadway)"
+  },
+  {
+   "date": "2027-01-06",
+   "bar": "ajs",
+   "band": "James Carothers",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Bandsintown"
+  },
+  {
+   "date": "2027-01-13",
+   "bar": "ajs",
+   "band": "James Carothers",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Bandsintown"
+  },
+  {
+   "date": "2027-01-20",
+   "bar": "ajs",
+   "band": "James Carothers",
+   "start": "11:00",
+   "end": "14:00",
+   "stage": null,
+   "source": "Bandsintown"
   }
  ],
  "closures": [
