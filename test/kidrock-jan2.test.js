@@ -71,7 +71,8 @@ test('applyManual replaces the overlapping Kid Rock\'s Live bands all day placeh
     assert.equal(slotRows.some(isPlaceholder), false, band + ' ' + JSON.stringify(list));
   }
   assert.equal(list.filter(r => r.set_start === '10:00').length, 1, JSON.stringify(list));
-  assert.equal(list.filter(r => r.set_start === '18:00').length, 1, JSON.stringify(list));
+  assert.equal(list.filter(r => r.band === 'Orio').length, 1, JSON.stringify(list));
+  assert.equal(list.filter(r => r.set_start === '18:00' && isPlaceholder(r)).length, 0, JSON.stringify(list));
 });
 
 test.after(() => {
