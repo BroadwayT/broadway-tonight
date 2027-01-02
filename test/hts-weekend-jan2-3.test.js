@@ -25,7 +25,7 @@ function isPlaceholder(r) {
 }
 
 test('manual-sets.json adds the Honky Tonk School weekend rows once and leaves existing named sets in place', () => {
-  assert.equal(ADDED.length, 66, JSON.stringify(ADDED.map(m => [m.date, m.bar, m.start, m.stage, m.band])));
+  assert.equal(ADDED.length, 65, JSON.stringify(ADDED.map(m => [m.date, m.bar, m.start, m.stage, m.band])));
   const keys = ADDED.map(m => [m.date, m.bar, m.band, m.start, m.stage || ''].join('|'));
   assert.equal(new Set(keys).size, keys.length);
   assert.equal(ADDED.every(m => m.date === '2027-01-02' || m.date === '2027-01-03'), true);

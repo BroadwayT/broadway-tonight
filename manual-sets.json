@@ -66545,7 +66545,7 @@
   {
    "date": "2027-01-02",
    "bar": "honkytonkcentral",
-   "band": "Rod/ Ryan/ Neely",
+   "band": "Rod / Ryan / Neely",
    "start": "10:00",
    "end": "14:00",
    "stage": null,
@@ -66554,7 +66554,7 @@
   {
    "date": "2027-01-02",
    "bar": "honkytonkcentral",
-   "band": "Lanndon L",
+   "band": "Landon Lingerfelt band",
    "start": "14:00",
    "end": "18:00",
    "stage": null,
@@ -66617,7 +66617,7 @@
   {
    "date": "2027-01-03",
    "bar": "honkytonkcentral",
-   "band": "Josh Sampson band",
+   "band": "Josh Sampson band + Neely",
    "start": "10:00",
    "end": "14:00",
    "stage": null,
@@ -66626,16 +66626,7 @@
   {
    "date": "2027-01-03",
    "bar": "honkytonkcentral",
-   "band": "Neely",
-   "start": "10:00",
-   "end": "14:00",
-   "stage": null,
-   "source": "Honky Tonk School sheet, fetched 2027-01-02"
-  },
-  {
-   "date": "2027-01-03",
-   "bar": "honkytonkcentral",
-   "band": "Lanndon",
+   "band": "Landon Lingerfelt band",
    "start": "14:00",
    "end": "18:00",
    "stage": null,
@@ -66788,8 +66779,8 @@
   {
    "date": "2027-01-03",
    "bar": "tootsies",
-   "band": "Maria wis-Hawkins",
-   "start": "10:00",
+   "band": "Marie Wise-Hawkins",
+   "start": "09:30",
    "end": "14:00",
    "stage": null,
    "source": "Honky Tonk School sheet, fetched 2027-01-02"
@@ -67076,7 +67067,7 @@
   {
    "date": "2027-01-03",
    "bar": "kidrock",
-   "band": "Jackson",
+   "band": "Jackson Capps",
    "start": "14:00",
    "end": "18:00",
    "stage": "Main Stage",
