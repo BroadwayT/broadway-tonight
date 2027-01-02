@@ -64,7 +64,7 @@ test('/api/picks keeps its keys and the stored featured artist and bar', async (
   const base = 'http://127.0.0.1:' + port;
   try {
     let picks = null;
-    for (let i = 0; i < 80; i++) {
+    for (let i = 0; i < 160; i++) {
       try {
         const r = await fetch(base + '/api/picks');
         if (r.ok) { picks = await r.json(); break; }

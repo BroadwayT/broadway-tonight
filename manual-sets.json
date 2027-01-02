@@ -64521,6 +64521,7 @@
    "band": "Morgan Alexander",
    "start": "19:00",
    "end": "22:00",
+   "stage": "The Honky-Tonk",
    "source": "Category 10 own calendar https://www.category10.com/nashville/events/booking_01m8ydz6fpkj8djgs60zyma4ts/: [2027-01-05 on bar calendar](https://www.category10.com/nashville/calendar/): The Honky-Tonk, Morgan Alexander, 19:00-22:00; seen Dec 30, 2026 morning"
   },
   {
@@ -66255,6 +66256,66 @@
    "end": "18:00",
    "stage": "Front Room",
    "source": "Chad Hamm's own Instagram DM to Broadway Tonight, Jan 1, 2027 6:04 PM PT: new 2027 Tootsie's schedule WED 2-6 front room, FRI 2-6 back room, SAT 2-6 front room, SUN 2-6 front room. Matches his Dec 31, 2026 IG post https://www.instagram.com/p/DhnpZtegFNY/"
+  },
+  {
+   "date": "2027-01-11",
+   "bar": "olered",
+   "band": "Morgan Alexander",
+   "start": "11:00",
+   "end": "15:00",
+   "source": "Morgan Alexander's official website https://www.morganalexandermusic.com/shows (Bandsintown tour widget), seen Jan 1, 2027: https://www.bandsintown.com/e/109331709"
+  },
+  {
+   "date": "2027-01-18",
+   "bar": "olered",
+   "band": "Morgan Alexander",
+   "start": "11:00",
+   "end": "15:00",
+   "source": "Morgan Alexander's official website https://www.morganalexandermusic.com/shows (Bandsintown tour widget), seen Jan 1, 2027: https://www.bandsintown.com/e/109331714"
+  },
+  {
+   "date": "2027-01-25",
+   "bar": "olered",
+   "band": "Morgan Alexander",
+   "start": "11:00",
+   "end": "15:00",
+   "source": "Morgan Alexander's official website https://www.morganalexandermusic.com/shows (Bandsintown tour widget), seen Jan 1, 2027: https://www.bandsintown.com/e/109331721"
+  },
+  {
+   "date": "2027-01-12",
+   "bar": "wildhorse",
+   "band": "Morgan Alexander",
+   "start": "19:00",
+   "end": "22:00",
+   "stage": "The Honky-Tonk",
+   "source": "Morgan Alexander's official website https://www.morganalexandermusic.com/shows (Bandsintown tour widget), seen Jan 1, 2027: https://www.bandsintown.com/e/109331712"
+  },
+  {
+   "date": "2027-01-26",
+   "bar": "wildhorse",
+   "band": "Morgan Alexander",
+   "start": "19:00",
+   "end": "22:00",
+   "stage": "The Honky-Tonk",
+   "source": "Morgan Alexander's official website https://www.morganalexandermusic.com/shows (Bandsintown tour widget), seen Jan 1, 2027: https://www.bandsintown.com/e/109331723"
+  },
+  {
+   "date": "2027-01-21",
+   "bar": "wildhorse",
+   "band": "Morgan Alexander",
+   "start": "15:30",
+   "end": "19:30",
+   "stage": "Hurricane Hall",
+   "source": "Morgan Alexander's official website https://www.morganalexandermusic.com/shows (Bandsintown tour widget), seen Jan 1, 2027: https://www.bandsintown.com/e/109331715"
+  },
+  {
+   "date": "2027-01-23",
+   "bar": "wildhorse",
+   "band": "Morgan Alexander",
+   "start": "14:30",
+   "end": "18:30",
+   "stage": "Hurricane Hall",
+   "source": "Morgan Alexander's official website https://www.morganalexandermusic.com/shows (Bandsintown tour widget), seen Jan 1, 2027: https://www.bandsintown.com/e/109331718"
   }
  ],
  "closures": [
